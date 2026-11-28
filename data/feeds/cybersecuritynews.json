@@ -10,87 +10,23 @@
       "final_url": "https://cybersecuritynews.com/feed/",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "Cyber Security News",
-      "article_count": 10,
+      "article_count": 2,
       "articles": [
         {
-          "title": "Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System",
-          "url": "https://cybersecuritynews.com/freezer-control-cyberattack/",
-          "published": "Fri, 27 Nov 2026 14:52:38 +0000",
-          "published_utc": "2026-11-27T14:52:38+00:00",
-          "summary": "<p>Hackers changed a freezer chamber’s temperature setting to 100°C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia. When a service technician tried to sign in to the cooling control system, his access was blocked. Instead of the controls, his screen showed a photo of Italian minister Matteo Salvini with a caption that translates [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/freezer-control-cyberattack/\">Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176155"
+          "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
+          "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
+          "published": "Sat, 28 Nov 2026 10:09:43 +0000",
+          "published_utc": "2026-11-28T10:09:43+00:00",
+          "summary": "<p>A critical Erlang/OTP flaw, CVE-2026-124286 (CVSS 9.1), disclosed on November 24, 2026, allows attackers to impersonate trusted servers and intercept or modify TLS-protected traffic. The flaw affects TLS 1.2 clients, even those with server identity verification enabled, but does not impact TLS 1.3 connections. During the TLS handshake, clients use server certificates to verify the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-erlang-otp-flaw/\">Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=175906"
         },
         {
-          "title": "12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password",
-          "url": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
-          "published": "Fri, 27 Nov 2026 14:48:39 +0000",
-          "published_utc": "2026-11-27T14:48:39+00:00",
-          "summary": "<p>A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without logging in. The vulnerability, tracked as CVE-2026-99362, affects the Linux kernel’s NFS server when NFSv4.1 or NFSv4.2 is enabled and an attacker can reach TCP port 2049. The affected code dates back [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nfs2root-linux-vulnerability/\">12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176143"
-        },
-        {
-          "title": "Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data",
-          "url": "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/",
-          "published": "Fri, 27 Nov 2026 14:01:11 +0000",
-          "published_utc": "2026-11-27T14:01:11+00:00",
-          "summary": "<p>Hackers broke into Cloud One, the U.S. Air Force’s main cloud computing platform, putting sensitive military, personnel, and logistics data at risk. Three people familiar with the breach told Reuters about the intrusion. Two said it was discovered during upgrade work within roughly a month of the November 27 report. It was not determined who [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/\">Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176104"
-        },
-        {
-          "title": "New SYS010 Malware Uses Fake Facebook Ads to Steal Meta Business Accounts and Gmail Data",
-          "url": "https://cybersecuritynews.com/new-sys010-malware/",
-          "published": "Fri, 27 Nov 2026 12:29:38 +0000",
-          "published_utc": "2026-11-27T12:29:38+00:00",
-          "summary": "<p>Fake Facebook ads offering free animated Windows wallpapers are spreading SYS010, an information stealer that targets Meta Business accounts and webmail. The download delivers a working wallpaper app, but it also runs malware in the background. On selected computers, the malware forces browsers to install extensions that can steal session cookies and collect Facebook advertising [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-sys010-malware/\">New SYS010 Malware Uses Fake Facebook Ads to Steal Meta Business Accounts and Gmail Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176077"
-        },
-        {
-          "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
-          "url": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/",
-          "published": "Fri, 27 Nov 2026 12:19:36 +0000",
-          "published_utc": "2026-11-27T12:19:36+00:00",
-          "summary": "<p>Hackers using Remus Stealer can read unread Gmail messages without stealing the victim’s Google password. The Windows malware installs a Chrome extension disguised as Google Sheets, then uses the Gmail session already open in the browser. The victim does not have to open a message for the extension to collect it, putting private conversations, sign-in [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/\">Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176015"
-        },
-        {
-          "title": "Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’",
-          "url": "https://cybersecuritynews.com/black-friday-or-black-fraud-day/",
-          "published": "Fri, 27 Nov 2026 09:28:51 +0000",
-          "published_utc": "2026-11-27T09:28:51+00:00",
-          "summary": "<p>Black Friday 2026 has arrived, bringing massive discounts, exclusive offers, and limited-time deals across e-commerce platforms worldwide. However, behind the excitement of discounted smartphones, laptops, gaming consoles, and luxury products lies a rapidly expanding cybercrime ecosystem. Cybercriminals are increasingly combining artificial intelligence, brand impersonation, social engineering, malicious advertising, and sophisticated phishing techniques to exploit consumers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/black-friday-or-black-fraud-day/\">Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176014"
-        },
-        {
-          "title": "3,089 Telegram Job Posts Uncovered in Suspected Spy Recruitment Campaigns",
-          "url": "https://cybersecuritynews.com/telegram-job-posts/",
-          "published": "Fri, 27 Nov 2026 09:22:53 +0000",
-          "published_utc": "2026-11-27T09:22:53+00:00",
-          "summary": "<p>A Telegram account offered readers in a Hebrew-language sports group 1,500 shekels for one night’s work. The same ad appeared at precisely 9:43:01 p.m. on 51 days. The account later promoted what looked like a part-time job with a U.S. environmental consultancy. The two offers helped researchers connect ordinary-looking gig ads to a wider set [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/telegram-job-posts/\">3,089 Telegram Job Posts Uncovered in Suspected Spy Recruitment Campaigns</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175927"
-        },
-        {
-          "title": "Tor Browser Flaw Could Reveal Users’ Real IP Addresses With Just One Click on Malicious Websites",
-          "url": "https://cybersecuritynews.com/tor-browser-flaw/",
-          "published": "Fri, 27 Nov 2026 09:09:49 +0000",
-          "published_utc": "2026-11-27T09:09:49+00:00",
-          "summary": "<p>A malicious website could expose a Tor Browser user&#8217;s public IP address with a single click, according to research published by security firm Calif on November 26, 2026. Researcher Carlos Roque demonstrated the attack against Tor Browser 15.0.22 on Linux with default settings. The Tor Project had already shipped the fix in Tor Browser 15.0.23 [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/tor-browser-flaw/\">Tor Browser Flaw Could Reveal Users&#8217; Real IP Addresses With Just One Click on Malicious Websites</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175868"
-        },
-        {
-          "title": "Top 10 Best Security Service Edge (SSE) Solutions in 2026 [Ranked & Scored]",
-          "url": "https://cybersecuritynews.com/best-sse-solutions/",
-          "published": "Fri, 27 Nov 2026 07:29:51 +0000",
-          "published_utc": "2026-11-27T07:29:51+00:00",
-          "summary": "<p>Security Service Edge is the security portion of SASE SWG, CASB, ZTNA, and increasingly DLP and browser isolation, all delivered from the cloud and most organisations deploy it well before they take on the networking half. The solutions below separate on service convergence under one policy engine, data-protection depth, and threat-prevention model. Zscaler takes 1; [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-sse-solutions/\">Top 10 Best Security Service Edge (SSE) Solutions in 2026 [Ranked &#038; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175339"
-        },
-        {
-          "title": "Top 10 Best SASE (Secure Access Service Edge) Solutions in 2026 [Ranked & Scored]",
-          "url": "https://cybersecuritynews.com/best-sase-solutions-2/",
-          "published": "Fri, 27 Nov 2026 07:27:39 +0000",
-          "published_utc": "2026-11-27T07:27:39+00:00",
-          "summary": "<p>SASE fuses SD-WAN networking with a cloud security stack in one fabric, yet the term papers over a genuine divide: some vendors grew up in networking and bolted security on, others grew up in security and tacked on the network, and a handful engineered the whole thing single-pass from day one. The solutions below separate [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-sase-solutions-2/\">Top 10 Best SASE (Secure Access Service Edge) Solutions in 2026 [Ranked &amp; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175232"
+          "title": "Kenya eCitizen Data Breach – Hackers Reportedly Leak Identity Records of 32 Million Kenyans",
+          "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
+          "published": "Sat, 28 Nov 2026 09:14:31 +0000",
+          "published_utc": "2026-11-28T09:14:31+00:00",
+          "summary": "<p>Hackers have reportedly begun publishing identity records from Kenya’s eCitizen platform on the dark web. Nation’s review of the leaked eCitizen files found that the attackers had accessed data on 32,128,394 Kenyans. The figure reflects the reported scale of access. It does not mean every record has been published, and Kenyan authorities have not confirmed [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kenya-ecitizen-data-breach/\">Kenya eCitizen Data Breach &#8211; Hackers Reportedly Leak Identity Records of 32 Million Kenyans</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=176271"
         }
       ],
       "error": ""
@@ -103,87 +39,23 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 10,
+      "article_count": 2,
       "articles": [
         {
-          "title": "Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System",
-          "url": "https://cybersecuritynews.com/freezer-control-cyberattack/",
-          "published": "Fri, 27 Nov 2026 14:52:38 +0000",
-          "published_utc": "2026-11-27T14:52:38+00:00",
-          "summary": "<p>Hackers changed a freezer chamber’s temperature setting to 100°C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia. When a service technician tried to sign in to the cooling control system, his access was blocked. Instead of the controls, his screen showed a photo of Italian minister Matteo Salvini with a caption that translates [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/freezer-control-cyberattack/\">Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176155"
+          "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
+          "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
+          "published": "Sat, 28 Nov 2026 10:09:43 +0000",
+          "published_utc": "2026-11-28T10:09:43+00:00",
+          "summary": "<p>A critical Erlang/OTP flaw, CVE-2026-124286 (CVSS 9.1), disclosed on November 24, 2026, allows attackers to impersonate trusted servers and intercept or modify TLS-protected traffic. The flaw affects TLS 1.2 clients, even those with server identity verification enabled, but does not impact TLS 1.3 connections. During the TLS handshake, clients use server certificates to verify the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-erlang-otp-flaw/\">Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=175906"
         },
         {
-          "title": "12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password",
-          "url": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
-          "published": "Fri, 27 Nov 2026 14:48:39 +0000",
-          "published_utc": "2026-11-27T14:48:39+00:00",
-          "summary": "<p>A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without logging in. The vulnerability, tracked as CVE-2026-99362, affects the Linux kernel’s NFS server when NFSv4.1 or NFSv4.2 is enabled and an attacker can reach TCP port 2049. The affected code dates back [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nfs2root-linux-vulnerability/\">12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176143"
-        },
-        {
-          "title": "Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data",
-          "url": "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/",
-          "published": "Fri, 27 Nov 2026 14:01:11 +0000",
-          "published_utc": "2026-11-27T14:01:11+00:00",
-          "summary": "<p>Hackers broke into Cloud One, the U.S. Air Force’s main cloud computing platform, putting sensitive military, personnel, and logistics data at risk. Three people familiar with the breach told Reuters about the intrusion. Two said it was discovered during upgrade work within roughly a month of the November 27 report. It was not determined who [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/\">Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176104"
-        },
-        {
-          "title": "New SYS010 Malware Uses Fake Facebook Ads to Steal Meta Business Accounts and Gmail Data",
-          "url": "https://cybersecuritynews.com/new-sys010-malware/",
-          "published": "Fri, 27 Nov 2026 12:29:38 +0000",
-          "published_utc": "2026-11-27T12:29:38+00:00",
-          "summary": "<p>Fake Facebook ads offering free animated Windows wallpapers are spreading SYS010, an information stealer that targets Meta Business accounts and webmail. The download delivers a working wallpaper app, but it also runs malware in the background. On selected computers, the malware forces browsers to install extensions that can steal session cookies and collect Facebook advertising [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-sys010-malware/\">New SYS010 Malware Uses Fake Facebook Ads to Steal Meta Business Accounts and Gmail Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176077"
-        },
-        {
-          "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
-          "url": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/",
-          "published": "Fri, 27 Nov 2026 12:19:36 +0000",
-          "published_utc": "2026-11-27T12:19:36+00:00",
-          "summary": "<p>Hackers using Remus Stealer can read unread Gmail messages without stealing the victim’s Google password. The Windows malware installs a Chrome extension disguised as Google Sheets, then uses the Gmail session already open in the browser. The victim does not have to open a message for the extension to collect it, putting private conversations, sign-in [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/\">Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176015"
-        },
-        {
-          "title": "Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’",
-          "url": "https://cybersecuritynews.com/black-friday-or-black-fraud-day/",
-          "published": "Fri, 27 Nov 2026 09:28:51 +0000",
-          "published_utc": "2026-11-27T09:28:51+00:00",
-          "summary": "<p>Black Friday 2026 has arrived, bringing massive discounts, exclusive offers, and limited-time deals across e-commerce platforms worldwide. However, behind the excitement of discounted smartphones, laptops, gaming consoles, and luxury products lies a rapidly expanding cybercrime ecosystem. Cybercriminals are increasingly combining artificial intelligence, brand impersonation, social engineering, malicious advertising, and sophisticated phishing techniques to exploit consumers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/black-friday-or-black-fraud-day/\">Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176014"
-        },
-        {
-          "title": "3,089 Telegram Job Posts Uncovered in Suspected Spy Recruitment Campaigns",
-          "url": "https://cybersecuritynews.com/telegram-job-posts/",
-          "published": "Fri, 27 Nov 2026 09:22:53 +0000",
-          "published_utc": "2026-11-27T09:22:53+00:00",
-          "summary": "<p>A Telegram account offered readers in a Hebrew-language sports group 1,500 shekels for one night’s work. The same ad appeared at precisely 9:43:01 p.m. on 51 days. The account later promoted what looked like a part-time job with a U.S. environmental consultancy. The two offers helped researchers connect ordinary-looking gig ads to a wider set [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/telegram-job-posts/\">3,089 Telegram Job Posts Uncovered in Suspected Spy Recruitment Campaigns</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175927"
-        },
-        {
-          "title": "Tor Browser Flaw Could Reveal Users’ Real IP Addresses With Just One Click on Malicious Websites",
-          "url": "https://cybersecuritynews.com/tor-browser-flaw/",
-          "published": "Fri, 27 Nov 2026 09:09:49 +0000",
-          "published_utc": "2026-11-27T09:09:49+00:00",
-          "summary": "<p>A malicious website could expose a Tor Browser user&#8217;s public IP address with a single click, according to research published by security firm Calif on November 26, 2026. Researcher Carlos Roque demonstrated the attack against Tor Browser 15.0.22 on Linux with default settings. The Tor Project had already shipped the fix in Tor Browser 15.0.23 [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/tor-browser-flaw/\">Tor Browser Flaw Could Reveal Users&#8217; Real IP Addresses With Just One Click on Malicious Websites</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175868"
-        },
-        {
-          "title": "Top 10 Best Security Service Edge (SSE) Solutions in 2026 [Ranked & Scored]",
-          "url": "https://cybersecuritynews.com/best-sse-solutions/",
-          "published": "Fri, 27 Nov 2026 07:29:51 +0000",
-          "published_utc": "2026-11-27T07:29:51+00:00",
-          "summary": "<p>Security Service Edge is the security portion of SASE SWG, CASB, ZTNA, and increasingly DLP and browser isolation, all delivered from the cloud and most organisations deploy it well before they take on the networking half. The solutions below separate on service convergence under one policy engine, data-protection depth, and threat-prevention model. Zscaler takes 1; [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-sse-solutions/\">Top 10 Best Security Service Edge (SSE) Solutions in 2026 [Ranked &#038; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175339"
-        },
-        {
-          "title": "Top 10 Best SASE (Secure Access Service Edge) Solutions in 2026 [Ranked & Scored]",
-          "url": "https://cybersecuritynews.com/best-sase-solutions-2/",
-          "published": "Fri, 27 Nov 2026 07:27:39 +0000",
-          "published_utc": "2026-11-27T07:27:39+00:00",
-          "summary": "<p>SASE fuses SD-WAN networking with a cloud security stack in one fabric, yet the term papers over a genuine divide: some vendors grew up in networking and bolted security on, others grew up in security and tacked on the network, and a handful engineered the whole thing single-pass from day one. The solutions below separate [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-sase-solutions-2/\">Top 10 Best SASE (Secure Access Service Edge) Solutions in 2026 [Ranked &amp; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175232"
+          "title": "Kenya eCitizen Data Breach – Hackers Reportedly Leak Identity Records of 32 Million Kenyans",
+          "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
+          "published": "Sat, 28 Nov 2026 09:14:31 +0000",
+          "published_utc": "2026-11-28T09:14:31+00:00",
+          "summary": "<p>Hackers have reportedly begun publishing identity records from Kenya’s eCitizen platform on the dark web. Nation’s review of the leaked eCitizen files found that the attackers had accessed data on 32,128,394 Kenyans. The figure reflects the reported scale of access. It does not mean every record has been published, and Kenyan authorities have not confirmed [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kenya-ecitizen-data-breach/\">Kenya eCitizen Data Breach &#8211; Hackers Reportedly Leak Identity Records of 32 Million Kenyans</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=176271"
         }
       ],
       "error": ""

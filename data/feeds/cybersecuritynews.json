@@ -5,31 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "SUCCESS",
-      "http_status": 200,
+      "status": "FAILED",
+      "http_status": 202,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "feed_title": "Cyber Security News",
-      "article_count": 2,
-      "articles": [
-        {
-          "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
-          "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
-          "published": "Sat, 28 Nov 2026 10:09:43 +0000",
-          "published_utc": "2026-11-28T10:09:43+00:00",
-          "summary": "<p>A critical Erlang/OTP flaw, CVE-2026-124286 (CVSS 9.1), disclosed on November 24, 2026, allows attackers to impersonate trusted servers and intercept or modify TLS-protected traffic. The flaw affects TLS 1.2 clients, even those with server identity verification enabled, but does not impact TLS 1.3 connections. During the TLS handshake, clients use server certificates to verify the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-erlang-otp-flaw/\">Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=175906"
-        },
-        {
-          "title": "Kenya eCitizen Data Breach – Hackers Reportedly Leak Identity Records of 32 Million Kenyans",
-          "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
-          "published": "Sat, 28 Nov 2026 09:14:31 +0000",
-          "published_utc": "2026-11-28T09:14:31+00:00",
-          "summary": "<p>Hackers have reportedly begun publishing identity records from Kenya’s eCitizen platform on the dark web. Nation’s review of the leaked eCitizen files found that the attackers had accessed data on 32,128,394 Kenyans. The figure reflects the reported scale of access. It does not mean every record has been published, and Kenyan authorities have not confirmed [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kenya-ecitizen-data-breach/\">Kenya eCitizen Data Breach &#8211; Hackers Reportedly Leak Identity Records of 32 Million Kenyans</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=176271"
-        }
-      ],
-      "error": ""
+      "content_type": "text/html",
+      "feed_title": "",
+      "article_count": 0,
+      "articles": [],
+      "error": "HTTP 202"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",

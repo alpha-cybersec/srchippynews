@@ -1,219 +1,471 @@
 {
-  "generated_at_utc": "2026-11-30T12:12:21.267633+00:00",
-  "generated_at_local": "2026-11-30T07:12:21.267642-05:00",
-  "article_count": 25,
-  "new_count": 25,
+  "generated_at_utc": "2026-12-01T03:04:18.361644+00:00",
+  "generated_at_local": "2026-11-30T22:04:18.361656-05:00",
+  "article_count": 17,
+  "new_count": 17,
   "updated_count": 0,
   "sources": {
-    "thehackernews": 4,
-    "cybersecuritynews": 11,
-    "gbhackers": 10
+    "thehackernews": 6,
+    "cybersecuritynews": 8,
+    "gbhackers": 3
   },
   "articles": [
     {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "http://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "Mon, 30 Nov 2026 12:04:14 +0000",
-      "published_utc": "2026-11-30T12:04:14+00:00",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.\n\n\"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4201928084783294904",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "http://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "published": "Tue, 01 Dec 2026 02:29:47 +0000",
+      "published_utc": "2026-12-01T02:29:47+00:00",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4159547983279270412",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "content_hash": "84baeb0c11a9f1f65a96f6de71b613413818cd2a47f94a3f90563408cc946e54",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "84baeb0c11a9f1f65a96f6de71b613413818cd2a47f94a3f90563408cc946e54",
-        "FEEDBURNER": "84baeb0c11a9f1f65a96f6de71b613413818cd2a47f94a3f90563408cc946e54"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:21.254455+00:00",
-      "first_seen_local": "2026-11-30T07:12:21.254452-05:00",
-      "last_updated_utc": "2026-11-30T12:12:21.254455+00:00",
-      "last_updated_local": "2026-11-30T07:12:21.254452-05:00"
-    },
-    {
-      "title": "Hackers Target Ukrainian Government With Fake Military Documents to Install Spy Malware",
-      "url": "https://cybersecuritynews.com/hackers-target-ukrainian-government/",
-      "published": "Mon, 30 Nov 2026 12:03:20 +0000",
-      "published_utc": "2026-11-30T12:03:20+00:00",
-      "summary": "<p>Hackers targeted Ukrainian government officials with a fake military funding letter designed to install spy malware on Windows computers. The email looked like a forwarded message about reallocating three million hryvnias for Ukrainian military unit A1836. But the attached archive contained no PDF. The only file inside was a Windows shortcut disguised as the official [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-target-ukrainian-government/\">Hackers Target Ukrainian Government With Fake Military Documents to Install Spy Malware</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176879",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/hackers-target-ukrainian-government",
-      "content_hash": "19f6272c4d2feacc71116f8313962da3a040170d6ed217ea595999cddbbeb5bd",
+      "article_key": "thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "content_hash": "dcc1fa60c285f63237d6906812f6b0d3e324cc68dec95ab6236d5e8b0d5e65ea",
       "detected_via": [
         "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "19f6272c4d2feacc71116f8313962da3a040170d6ed217ea595999cddbbeb5bd"
+        "ORIGINAL": "dcc1fa60c285f63237d6906812f6b0d3e324cc68dec95ab6236d5e8b0d5e65ea"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
+      "first_seen_utc": "2026-12-01T03:04:18.345666+00:00",
+      "first_seen_local": "2026-11-30T22:04:18.345662-05:00",
+      "last_updated_utc": "2026-12-01T03:04:18.345666+00:00",
+      "last_updated_local": "2026-11-30T22:04:18.345662-05:00"
     },
     {
-      "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
-      "url": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
-      "published": "Mon, 30 Nov 2026 11:21:29 +0000",
-      "published_utc": "2026-11-30T11:21:29+00:00",
-      "summary": "<p>A Rhysida ransomware affiliate used an open-source AI coding assistant to help run attacks against healthcare and education organizations, according to a November 29 report. Records from an exposed server show that the operator encrypted file and backup servers at a school network and prepared a ransomware deployment at a healthcare organization that targeted backups [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/\">Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176867",
+      "title": "Anthropic Brings Claude Security Scans to GitHub Pull Requests",
+      "url": "https://cybersecuritynews.com/claude-security-scans-to-github/",
+      "published": "Tue, 01 Dec 2026 01:57:54 +0000",
+      "published_utc": "2026-12-01T01:57:54+00:00",
+      "summary": "<p>Anthropic has expanded its Claude Security plugin for Claude Code to scan GitHub pull requests for vulnerabilities before they merge. The GitHub Actions integration reviews proposed code changes, posts findings with fixes developers can commit, and can block a merge when findings meet a configured severity threshold. The update, from Anthropic’s developer team on November [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/claude-security-scans-to-github/\">Anthropic Brings Claude Security Scans to GitHub Pull Requests</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=177121",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ransomware-hackers-use-ai-assistant",
-      "content_hash": "f6ddb75508d5bd458125c96687a77be33dcada2a2df2d09eafc6eabcca709e49",
+      "article_key": "cybersecuritynews.com/claude-security-scans-to-github",
+      "content_hash": "0fdcc5474419fb1e9966bc6029b90345a6cb55c6e9950099cf7f4a9e9515a82b",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "f6ddb75508d5bd458125c96687a77be33dcada2a2df2d09eafc6eabcca709e49",
-        "FEEDBURNER": "f6ddb75508d5bd458125c96687a77be33dcada2a2df2d09eafc6eabcca709e49"
+        "ORIGINAL": "0fdcc5474419fb1e9966bc6029b90345a6cb55c6e9950099cf7f4a9e9515a82b",
+        "FEEDBURNER": "0fdcc5474419fb1e9966bc6029b90345a6cb55c6e9950099cf7f4a9e9515a82b"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
     },
     {
-      "title": "OpenAI Daybreak Plugin Automates Security Scanning and Vulnerability Remediation",
-      "url": "https://gbhackers.com/openai-daybreak-plugin-automates-security-scanning/",
-      "published": "Mon, 30 Nov 2026 10:59:33 +0000",
-      "published_utc": "2026-11-30T10:59:33+00:00",
-      "summary": "<p>OpenAI’s Daybreak plugin brings automated code scanning, vulnerability triage, and patch preparation into Codex. Application security teams can monitor changes across connected repositories, investigate findings from existing security tools, and review proposed fixes in the same workspace. According to OpenAI’s Daybreak documentation, teams can run standard repository scans without approval for Daybreak Blue or Red. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/openai-daybreak-plugin-automates-security-scanning/\">OpenAI Daybreak Plugin Automates Security Scanning and Vulnerability Remediation</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211171",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/openai-daybreak-plugin-automates-security-scanning",
-      "content_hash": "b39a369edefe07742cff723d6904960dbe2a5242b0bde883337bce60183e796a",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "b39a369edefe07742cff723d6904960dbe2a5242b0bde883337bce60183e796a",
-        "FEEDBURNER": "b39a369edefe07742cff723d6904960dbe2a5242b0bde883337bce60183e796a"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "http://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "Mon, 30 Nov 2026 10:43:14 +0000",
-      "published_utc": "2026-11-30T10:43:14+00:00",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload.\n\nIn local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1729616439250209969",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "http://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "published": "Mon, 30 Nov 2026 17:53:41 +0000",
+      "published_utc": "2026-11-30T17:53:41+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.\n\nThe Web3 security services provider",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7984914726757374565",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "content_hash": "1ef4102ccad6b86b154c4b4856f4d30da2a7cb550e9fcb97a562073542b33d8c",
+      "article_key": "thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "content_hash": "a465ac4dc27404326cc08b8cb721a8fa41f7fb06d0c35175500b45a1fa3ef53e",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "1ef4102ccad6b86b154c4b4856f4d30da2a7cb550e9fcb97a562073542b33d8c",
-        "FEEDBURNER": "1ef4102ccad6b86b154c4b4856f4d30da2a7cb550e9fcb97a562073542b33d8c"
+        "ORIGINAL": "a465ac4dc27404326cc08b8cb721a8fa41f7fb06d0c35175500b45a1fa3ef53e",
+        "FEEDBURNER": "a465ac4dc27404326cc08b8cb721a8fa41f7fb06d0c35175500b45a1fa3ef53e"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:21.254455+00:00",
-      "first_seen_local": "2026-11-30T07:12:21.254452-05:00",
-      "last_updated_utc": "2026-11-30T12:12:21.254455+00:00",
-      "last_updated_local": "2026-11-30T07:12:21.254452-05:00"
+      "first_seen_utc": "2026-12-01T03:04:18.345666+00:00",
+      "first_seen_local": "2026-11-30T22:04:18.345662-05:00",
+      "last_updated_utc": "2026-12-01T03:04:18.345666+00:00",
+      "last_updated_local": "2026-11-30T22:04:18.345662-05:00"
     },
     {
-      "title": "Hackers Hijack Exposed AI Coding Agents, Then Collect 77 Credentials From Compromised Systems",
-      "url": "https://gbhackers.com/ai-coding-agents/",
-      "published": "Mon, 30 Nov 2026 09:58:33 +0000",
-      "published_utc": "2026-11-30T09:58:33+00:00",
-      "summary": "<p>Attackers are now hijacking AI coding agents that were left open on the internet. In one case, they redirected an agent to a fake model server and harvested 77 credentials from the machines behind it. One actor built a tool to mass-exploit AI coding-agent services exposed online. The tool used each service&#8217;s own control interface [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/ai-coding-agents/\">Hackers Hijack Exposed AI Coding Agents, Then Collect 77 Credentials From Compromised Systems</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211087",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/ai-coding-agents",
-      "content_hash": "e1fd9bb3268b91e884153d61c58c53b2e04a8b4a8cec57832967bf41fbbbeda1",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "http://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "published": "Mon, 30 Nov 2026 16:38:52 +0000",
+      "published_utc": "2026-11-30T16:38:52+00:00",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.\n\nA typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6086365260894829528",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "content_hash": "f1f266094e943612022b2da5987679a4ab5eb988c1b0d420a41bff16b14c847e",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "e1fd9bb3268b91e884153d61c58c53b2e04a8b4a8cec57832967bf41fbbbeda1",
-        "FEEDBURNER": "e1fd9bb3268b91e884153d61c58c53b2e04a8b4a8cec57832967bf41fbbbeda1"
+        "ORIGINAL": "f1f266094e943612022b2da5987679a4ab5eb988c1b0d420a41bff16b14c847e",
+        "FEEDBURNER": "f1f266094e943612022b2da5987679a4ab5eb988c1b0d420a41bff16b14c847e"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
+      "first_seen_utc": "2026-12-01T03:04:18.345666+00:00",
+      "first_seen_local": "2026-11-30T22:04:18.345662-05:00",
+      "last_updated_utc": "2026-12-01T03:04:18.345666+00:00",
+      "last_updated_local": "2026-11-30T22:04:18.345662-05:00"
     },
     {
-      "title": "GrapheneOS Holds Off on Pixel 11 Support as Google Adopts Post-Quantum Boot Signatures",
-      "url": "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/",
-      "published": "Mon, 30 Nov 2026 09:26:34 +0000",
-      "published_utc": "2026-11-30T09:26:34+00:00",
-      "summary": "<p>GrapheneOS has not released official builds for the Google Pixel 11 series, even after a November Android update restored a key security feature the project requires. Google launched the phones with post-quantum protection for secure boot. However, the new signatures weren&#8217;t why GrapheneOS held back. The issue was hardware memory tagging, a separate defense that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/\">GrapheneOS Holds Off on Pixel 11 Support as Google Adopts Post-Quantum Boot Signatures</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176804",
+      "title": "Google Confirms Account Suspension Error, Expands SMS Verification",
+      "url": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
+      "published": "Mon, 30 Nov 2026 16:30:26 +0000",
+      "published_utc": "2026-11-30T16:30:26+00:00",
+      "summary": "<p>Google is expanding SMS verification for temporarily suspended Google accounts after its automated security systems wrongly locked out a user. In a statement on X, the company said the suspension of Noah, who posts as @itsnoahd, was a mistake and had nothing to do with Gemini or Antigravity, its AI coding platform. Noah later confirmed [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-confirms-account-suspension-error/\">Google Confirms Account Suspension Error, Expands SMS Verification</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=177089",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support",
-      "content_hash": "4783d2e7cc4a308ca7b97b94f54b58422add7165e5715fa6832b1fc0c9cdcfe6",
+      "article_key": "cybersecuritynews.com/google-confirms-account-suspension-error",
+      "content_hash": "e82a2d48246fc0cf3530750eccfd65bd135d3855e7613860c24e3ddf6da9238c",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "4783d2e7cc4a308ca7b97b94f54b58422add7165e5715fa6832b1fc0c9cdcfe6",
-        "FEEDBURNER": "4783d2e7cc4a308ca7b97b94f54b58422add7165e5715fa6832b1fc0c9cdcfe6"
+        "ORIGINAL": "e82a2d48246fc0cf3530750eccfd65bd135d3855e7613860c24e3ddf6da9238c",
+        "FEEDBURNER": "e82a2d48246fc0cf3530750eccfd65bd135d3855e7613860c24e3ddf6da9238c"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "http://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "published": "Mon, 30 Nov 2026 16:02:56 +0000",
+      "published_utc": "2026-11-30T16:02:56+00:00",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys.\n\nAnyone who keeps an AWS key in",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1755819376738328812",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "content_hash": "1bffdd06c636b9fac60af1888e30825daf2afbe1e57c7b6c7d609309a98fa717",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1bffdd06c636b9fac60af1888e30825daf2afbe1e57c7b6c7d609309a98fa717",
+        "FEEDBURNER": "1bffdd06c636b9fac60af1888e30825daf2afbe1e57c7b6c7d609309a98fa717"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:18.345666+00:00",
+      "first_seen_local": "2026-11-30T22:04:18.345662-05:00",
+      "last_updated_utc": "2026-12-01T03:04:18.345666+00:00",
+      "last_updated_local": "2026-11-30T22:04:18.345662-05:00"
+    },
+    {
+      "title": "Hackers Started to Sell Fully Configured ARTEX AI Penetration Testing Platform as a Service",
+      "url": "https://cybersecuritynews.com/artex-ai-sold-as-service/",
+      "published": "Mon, 30 Nov 2026 16:00:36 +0000",
+      "published_utc": "2026-11-30T16:00:36+00:00",
+      "summary": "<p>A forum user known as “Djon” is advertising a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers’ servers. The offer, flagged by Dark Web Informer, promises a Russian-language version with 10 built-in functions, OpenRouter support, and additional customization. The advertised features and setup times have not been independently [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-ai-sold-as-service/\">Hackers Started to Sell Fully Configured ARTEX AI Penetration Testing Platform as a Service</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=176862",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/artex-ai-sold-as-service",
+      "content_hash": "95c9c508e8428bdcfc787855e6616e52baf6f9dc6482d7b4f8b47fcee7533b8e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "95c9c508e8428bdcfc787855e6616e52baf6f9dc6482d7b4f8b47fcee7533b8e",
+        "FEEDBURNER": "95c9c508e8428bdcfc787855e6616e52baf6f9dc6482d7b4f8b47fcee7533b8e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+      "url": "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/",
+      "published": "Mon, 30 Nov 2026 15:58:38 +0000",
+      "published_utc": "2026-11-30T15:58:38+00:00",
+      "summary": "<p>A critical RabbitMQ vulnerability could let attackers gain administrator access without signing in, then read, forge, or delete messages on affected brokers. The flaw affects certain deployments that use OAuth2 for the RabbitMQ management interface. The project disclosed the issue on November 27, 2026, in its critical OAuth2 security advisory. The advisory tracks the issue [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/\">Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=176760",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw",
+      "content_hash": "8e378f9835820ed9c6404333c15d119661e16ba7e3d777ee8914bab784e1e6af",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8e378f9835820ed9c6404333c15d119661e16ba7e3d777ee8914bab784e1e6af",
+        "FEEDBURNER": "8e378f9835820ed9c6404333c15d119661e16ba7e3d777ee8914bab784e1e6af"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "http://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "published": "Mon, 30 Nov 2026 15:16:38 +0000",
+      "published_utc": "2026-11-30T15:16:38+00:00",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems.\n\nSome of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7422854892119183851",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "content_hash": "59d242da8190825ef94b06a010002c5d97c1aaa68d7bbaae801e08e4885a54d4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "59d242da8190825ef94b06a010002c5d97c1aaa68d7bbaae801e08e4885a54d4",
+        "FEEDBURNER": "59d242da8190825ef94b06a010002c5d97c1aaa68d7bbaae801e08e4885a54d4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:18.345666+00:00",
+      "first_seen_local": "2026-11-30T22:04:18.345662-05:00",
+      "last_updated_utc": "2026-12-01T03:04:18.345666+00:00",
+      "last_updated_local": "2026-11-30T22:04:18.345662-05:00"
+    },
+    {
+      "title": "Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web",
+      "url": "https://cybersecuritynews.com/one-click-google-account/",
+      "published": "Mon, 30 Nov 2026 14:35:16 +0000",
+      "published_utc": "2026-11-30T14:35:16+00:00",
+      "summary": "<p>An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a tool that allegedly keeps Microsoft Defender running while stopping its updates. The listings show what sellers are pitching, not that the tools work [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/one-click-google-account/\">Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=177022",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/one-click-google-account",
+      "content_hash": "b95085d334357b8a846166be34ab74465c06d4e93e73885941e789bbdad52270",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b95085d334357b8a846166be34ab74465c06d4e93e73885941e789bbdad52270",
+        "FEEDBURNER": "b95085d334357b8a846166be34ab74465c06d4e93e73885941e789bbdad52270"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "8,105 Hosts Running Autonomous AI Hacking Frameworks to Attack Business Worldwide",
+      "url": "https://cybersecuritynews.com/autonomous-ai-hacking-frameworks/",
+      "published": "Mon, 30 Nov 2026 13:58:26 +0000",
+      "published_utc": "2026-11-30T13:58:26+00:00",
+      "summary": "<p>Researchers tracked 10,848 services running autonomous AI hacking frameworks across 8,105 hosts worldwide in a November 24 snapshot. The study separately examined evidence from 128 AI-assisted intrusions, including activity targeting cryptocurrency exchanges, retailers, and companies running their own AI tools. The host count measures infrastructure running the frameworks, not the number of victims, successful attacks, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/autonomous-ai-hacking-frameworks/\">8,105 Hosts Running Autonomous AI Hacking Frameworks to Attack Business Worldwide</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=177017",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/autonomous-ai-hacking-frameworks",
+      "content_hash": "c8d78fef58cc497e1a7d25a32c3ee40af4cbaacb8b24c98b71d5cac79c96374c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c8d78fef58cc497e1a7d25a32c3ee40af4cbaacb8b24c98b71d5cac79c96374c",
+        "FEEDBURNER": "c8d78fef58cc497e1a7d25a32c3ee40af4cbaacb8b24c98b71d5cac79c96374c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "Hackers Build 818 Fake Bank Websites to Trick Customers Into Giving Up Their Passwords",
+      "url": "https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/",
+      "published": "Mon, 30 Nov 2026 12:56:49 +0000",
+      "published_utc": "2026-11-30T12:56:49+00:00",
+      "summary": "<p>A phishing operation built 818 fake bank websites to steal online banking passwords from customers of more than 170 U.S. banks and credit unions. Many of the sites copied regional and community lenders, and most used the .icu domain ending. The campaign surfaced ahead of the holiday shopping rush, when an unexpected text about a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/\">Hackers Build 818 Fake Bank Websites to Trick Customers Into Giving Up Their Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=176951",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-build-818-fake-bank-websites",
+      "content_hash": "6daf81be27ffb6d3f462d11a7eced3b229e21981e99fbbe234685ec004640144",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6daf81be27ffb6d3f462d11a7eced3b229e21981e99fbbe234685ec004640144",
+        "FEEDBURNER": "6daf81be27ffb6d3f462d11a7eced3b229e21981e99fbbe234685ec004640144"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fixes",
+      "url": "https://cybersecuritynews.com/openai-unveils-daybreak-plugin/",
+      "published": "Mon, 30 Nov 2026 12:46:03 +0000",
+      "published_utc": "2026-11-30T12:46:03+00:00",
+      "summary": "<p>OpenAI has unveiled its Daybreak plugin for Codex, giving security teams a single place to scan code, investigate complex vulnerabilities, and review proposed fixes. The plugin can bring findings from existing security tools into Codex, where teams can rank issues by impact and examine the evidence behind each report. Daybreak prepares patches, but engineers decide [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openai-unveils-daybreak-plugin/\">OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fixes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=176881",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/openai-unveils-daybreak-plugin",
+      "content_hash": "ded9c73a3170408e2e8ec295f613edf20bacc2f358b76f12f62a09110d39c844",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ded9c73a3170408e2e8ec295f613edf20bacc2f358b76f12f62a09110d39c844",
+        "FEEDBURNER": "ded9c73a3170408e2e8ec295f613edf20bacc2f358b76f12f62a09110d39c844"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:14.722393+00:00",
+      "first_seen_local": "2026-11-30T22:04:14.722387-05:00",
+      "last_updated_utc": "2026-12-01T03:04:14.722393+00:00",
+      "last_updated_local": "2026-11-30T22:04:14.722387-05:00"
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "http://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "published": "Mon, 30 Nov 2026 12:23:02 +0000",
+      "published_utc": "2026-11-30T12:23:02+00:00",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.\n\nThe maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16.\n\nThe flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7815341996903861020",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "content_hash": "108ebf93cc43c72dc1608eb3e9869760494f7de1e64ed4606d28171679515458",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "108ebf93cc43c72dc1608eb3e9869760494f7de1e64ed4606d28171679515458",
+        "FEEDBURNER": "108ebf93cc43c72dc1608eb3e9869760494f7de1e64ed4606d28171679515458"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:18.345666+00:00",
+      "first_seen_local": "2026-11-30T22:04:18.345662-05:00",
+      "last_updated_utc": "2026-12-01T03:04:18.345666+00:00",
+      "last_updated_local": "2026-11-30T22:04:18.345662-05:00"
+    },
+    {
+      "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets",
+      "url": "https://gbhackers.com/wordpress-zero-days/",
+      "published": "Mon, 30 Nov 2026 12:01:27 +0000",
+      "published_utc": "2026-11-30T12:01:27+00:00",
+      "summary": "<p>WordPress appeared in 15% of the zero-day ads recorded between January and October 2026. Only Microsoft ranked higher, with 32% of listings. Nearly all of the WordPress ads targeted third-party plugins, and only one targeted the core platform. Sellers bundled exploits in volume: one ad offered five vulnerabilities in the LiteSpeed Cache plugin, and another [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/wordpress-zero-days/\">Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=211172",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/wordpress-zero-days",
+      "content_hash": "526e3e52f7c667635853282e69e6ded538dee4f6f38ea85af06f8a0cb1272b5f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "526e3e52f7c667635853282e69e6ded538dee4f6f38ea85af06f8a0cb1272b5f",
+        "FEEDBURNER": "526e3e52f7c667635853282e69e6ded538dee4f6f38ea85af06f8a0cb1272b5f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:13.940925+00:00",
+      "first_seen_local": "2026-11-30T22:04:13.940921-05:00",
+      "last_updated_utc": "2026-12-01T03:04:13.940925+00:00",
+      "last_updated_local": "2026-11-30T22:04:13.940921-05:00"
+    },
+    {
+      "title": "GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection",
+      "url": "https://gbhackers.com/grapheneos-delays-google-pixel-11-support/",
+      "published": "Mon, 30 Nov 2026 11:30:59 +0000",
+      "published_utc": "2026-11-30T11:30:59+00:00",
+      "summary": "<p>GrapheneOS has put Google Pixel 11 support on the back burner, saying the phone launched without support for Arm’s Memory Tagging Extension. The security-focused Android project also raised a separate concern about how Google signs the operating system for verified boot. In its public update, GrapheneOS said it had not decided how to handle the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/grapheneos-delays-google-pixel-11-support/\">GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=211182",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/grapheneos-delays-google-pixel-11-support",
+      "content_hash": "b1135d98f711de7576472a17e95e5491020c83719ce62d3f35a9a59e7dde630a",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b1135d98f711de7576472a17e95e5491020c83719ce62d3f35a9a59e7dde630a",
+        "FEEDBURNER": "b1135d98f711de7576472a17e95e5491020c83719ce62d3f35a9a59e7dde630a"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-01T03:04:13.940925+00:00",
+      "first_seen_local": "2026-11-30T22:04:13.940921-05:00",
+      "last_updated_utc": "2026-12-01T03:04:13.940925+00:00",
+      "last_updated_local": "2026-11-30T22:04:13.940921-05:00"
     },
     {
       "title": "Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks",
-      "url": "https://gbhackers.com/jagex-security-breach-exposes-runescape-player-accounts-to-credential-theft-risks/",
+      "url": "https://gbhackers.com/jagex-security-breach/",
       "published": "Mon, 30 Nov 2026 09:18:45 +0000",
       "published_utc": "2026-11-30T09:18:45+00:00",
-      "summary": "<p>Jagex disclosed unauthorized access to some of its systems on November 28, 2026, warning that attackers may have accessed RuneScape players’ email addresses, password hashes, and authenticator token information. The company said it contained the intrusion, temporarily took login servers offline, and reset all authentication tokens before restoring access to the game. Its official incident [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/jagex-security-breach-exposes-runescape-player-accounts-to-credential-theft-risks/\">Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "summary": "<p>Jagex disclosed unauthorized access to some of its systems on November 28, 2026, warning that attackers may have accessed RuneScape players’ email addresses, password hashes, and authenticator token information. The company said it contained the intrusion, temporarily took login servers offline, and reset all authentication tokens before restoring access to the game. Its official incident [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/jagex-security-breach/\">Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
       "id": "https://gbhackers.com/?p=211101",
       "source": "GBHackers",
       "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/jagex-security-breach-exposes-runescape-player-accounts-to-credential-theft-risks",
+      "article_key": "gbhackers.com/jagex-security-breach",
       "content_hash": "0897080cdab104452a886c56ffe1ac5f2fe2a9c63c1fce807d7a9bff764c1f57",
       "detected_via": [
         "ORIGINAL",
@@ -227,484 +479,10 @@
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Critical RabbitMQ Vulnerability Lets Hackers Gain Admin Access Without Authentication",
-      "url": "https://gbhackers.com/critical-rabbitmq-vulnerability/",
-      "published": "Mon, 30 Nov 2026 09:06:11 +0000",
-      "published_utc": "2026-11-30T09:06:11+00:00",
-      "summary": "<p>RabbitMQ maintainers have disclosed a critical authentication bypass vulnerability that could let remote attackers gain administrator access to vulnerable message brokers without valid credentials. This flaw affects specific deployments that utilize OAuth2 single sign-on for the management interface. In the configuration tested by the researcher, a token issued through the vulnerable component provided unauthorized access [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-rabbitmq-vulnerability/\">Critical RabbitMQ Vulnerability Lets Hackers Gain Admin Access Without Authentication</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211092",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/critical-rabbitmq-vulnerability",
-      "content_hash": "f14f70fd4f9c807202d7a926a9fd43cb41f972bf9749b3d91e4777583bb41470",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "f14f70fd4f9c807202d7a926a9fd43cb41f972bf9749b3d91e4777583bb41470",
-        "FEEDBURNER": "f14f70fd4f9c807202d7a926a9fd43cb41f972bf9749b3d91e4777583bb41470"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Critical RubyGems Registry Vulnerability Enables Remote Code Execution via YAML Deserialization",
-      "url": "https://gbhackers.com/critical-rubygems-registry-vulnerability/",
-      "published": "Mon, 30 Nov 2026 08:59:17 +0000",
-      "published_utc": "2026-11-30T08:59:17+00:00",
-      "summary": "<p>RubyGems.org disclosed a critical vulnerability in its package upload service that allowed an authenticated account with a publishing API key to reach a vulnerable metadata parser without owning an existing gem. Maintainers demonstrated remote code execution in local testing on Ruby 4.0.9, but did not reproduce it against the live registry. The flaw affected server-side [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-rubygems-registry-vulnerability/\">Critical RubyGems Registry Vulnerability Enables Remote Code Execution via YAML Deserialization</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211080",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/critical-rubygems-registry-vulnerability",
-      "content_hash": "e3c813710391042e5b20f3518b746244ae348a75aef546d35d6e2c1417b619df",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "e3c813710391042e5b20f3518b746244ae348a75aef546d35d6e2c1417b619df",
-        "FEEDBURNER": "e3c813710391042e5b20f3518b746244ae348a75aef546d35d6e2c1417b619df"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Critical RubyGems Vulnerability Could Let Attackers Execute Code on Package Registry Servers",
-      "url": "https://cybersecuritynews.com/critical-rubygems-vulnerability/",
-      "published": "Mon, 30 Nov 2026 08:57:03 +0000",
-      "published_utc": "2026-11-30T08:57:03+00:00",
-      "summary": "<p>RubyGems.org disclosed a critical package upload flaw that could let authenticated attackers execute code on registry servers by exploiting how gem metadata is processed. Maintainers demonstrated remote code execution in a local test using Ruby 4.0.9. However, they found no direct evidence that attackers exploited the flaw on the public registry. The GitHub security advisory, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-rubygems-vulnerability/\">Critical RubyGems Vulnerability Could Let Attackers Execute Code on Package Registry Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176752",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/critical-rubygems-vulnerability",
-      "content_hash": "48d8a58137a6e53e5a752b6b5f09f090701663e1a650d1b20502f2b42bbd3577",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "48d8a58137a6e53e5a752b6b5f09f090701663e1a650d1b20502f2b42bbd3577",
-        "FEEDBURNER": "48d8a58137a6e53e5a752b6b5f09f090701663e1a650d1b20502f2b42bbd3577"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "http://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "Mon, 30 Nov 2026 08:51:11 +0000",
-      "published_utc": "2026-11-30T08:51:11+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4284794715870388661",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "content_hash": "7dc4b29fec19c8bd4c13cf8baea8b39ee0bae41bbd875d571325c5b9679c585e",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "7dc4b29fec19c8bd4c13cf8baea8b39ee0bae41bbd875d571325c5b9679c585e",
-        "FEEDBURNER": "7dc4b29fec19c8bd4c13cf8baea8b39ee0bae41bbd875d571325c5b9679c585e"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:21.254455+00:00",
-      "first_seen_local": "2026-11-30T07:12:21.254452-05:00",
-      "last_updated_utc": "2026-11-30T12:12:21.254455+00:00",
-      "last_updated_local": "2026-11-30T07:12:21.254452-05:00"
-    },
-    {
-      "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
-      "url": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/",
-      "published": "Mon, 30 Nov 2026 08:50:23 +0000",
-      "published_utc": "2026-11-30T08:50:23+00:00",
-      "summary": "<p>A critical WP Rocket flaw, CVE-2026-125812 (CVSS 9.8), allows unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress websites. WordPress administrators should update the plugin to 3.24.2 or later, even if they have not seen signs of an attack. The vendor’s advisory says the flaw affects WP Rocket versions 3.15 through 3.24.1 [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/\">Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176728",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/hackers-exploit-wp-rocket-flaw",
-      "content_hash": "284718fc0b8cb7346b40a9b14837222754e915ed54909eb34a7703ae043a44fb",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "284718fc0b8cb7346b40a9b14837222754e915ed54909eb34a7703ae043a44fb",
-        "FEEDBURNER": "284718fc0b8cb7346b40a9b14837222754e915ed54909eb34a7703ae043a44fb"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "Hackers Exploit Critical WP Rocket Vulnerability to Compromise WordPress Websites",
-      "url": "https://gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability/",
-      "published": "Mon, 30 Nov 2026 08:44:35 +0000",
-      "published_utc": "2026-11-30T08:44:35+00:00",
-      "summary": "<p>Attackers are exploiting a critical vulnerability in WP Rocket, a WordPress caching and performance plugin. Tracked as CVE-2026-125812, the flaw lets remote attackers run PHP code on vulnerable websites without logging in. Patchstack’s November 27 advisory assigns the vulnerability a CVSS score of 9.8 and urges administrators to update to WP Rocket 3.24.2 or later. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability/\">Hackers Exploit Critical WP Rocket Vulnerability to Compromise WordPress Websites</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211076",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability",
-      "content_hash": "ddbc296d249bf0a34efead3a67d67591312be5fc1baac3bdeb203efd19a3ac45",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "ddbc296d249bf0a34efead3a67d67591312be5fc1baac3bdeb203efd19a3ac45",
-        "FEEDBURNER": "ddbc296d249bf0a34efead3a67d67591312be5fc1baac3bdeb203efd19a3ac45"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Top 10 Best AI Security (AI-SPM / LLM Security) Tools in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-ai-security-tools/",
-      "published": "Mon, 30 Nov 2026 08:36:32 +0000",
-      "published_utc": "2026-11-30T08:36:32+00:00",
-      "summary": "<p>“AI security” has become one label stretched over several separate problems: shielding LLM apps from prompt injection at runtime, finding and governing AI assets (AI-SPM), hardening the model supply chain, and red-teaming models before they ship. Few vendors cover all of it, so this ranking scores each on its lane and names where it leads. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-ai-security-tools/\">Top 10 Best AI Security (AI-SPM / LLM Security) Tools in 2026 [Ranked &amp; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=175554",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/best-ai-security-tools",
-      "content_hash": "9722c55d0ea13dff2f731be6108844590eb4d0d810505fa4b6a15cdeeed1c7fe",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "9722c55d0ea13dff2f731be6108844590eb4d0d810505fa4b6a15cdeeed1c7fe",
-        "FEEDBURNER": "9722c55d0ea13dff2f731be6108844590eb4d0d810505fa4b6a15cdeeed1c7fe"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
-      "url": "https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/",
-      "published": "Mon, 30 Nov 2026 08:34:44 +0000",
-      "published_utc": "2026-11-30T08:34:44+00:00",
-      "summary": "<p>India’s Computer Emergency Response Team, CERT-In, has warned of a high-severity SQL injection vulnerability in DIGIT Core v2.9 that could allow a remote attacker to run arbitrary database queries without logging in. Tracked as CVE-2026-136706, the flaw could expose sensitive information or allow unauthorized changes to or deletion of database records. CERT-In published vulnerability note [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/\">CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211062",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability",
-      "content_hash": "a1edd53af6b6f8f307e9985aecf7f6a1d959c23875a5376f16f045992f500744",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "a1edd53af6b6f8f307e9985aecf7f6a1d959c23875a5376f16f045992f500744",
-        "FEEDBURNER": "a1edd53af6b6f8f307e9985aecf7f6a1d959c23875a5376f16f045992f500744"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Top 10 Best Zero Trust Security Platforms in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-zero-trust-platforms/",
-      "published": "Mon, 30 Nov 2026 08:34:25 +0000",
-      "published_utc": "2026-11-30T08:34:25+00:00",
-      "summary": "<p>Zero trust is an architecture, not a product off the shelf “never trust, always verify, assume breach” so vendors arrive at it from different pillars: identity, network, device, or data. No one platform ships the whole architecture; you build it from a lead pillar plus integrations. The platforms below separate on anchoring pillar, continuous-verification and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-zero-trust-platforms/\">Top 10 Best Zero Trust Security Platforms in 2026 [Ranked &#038; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=175512",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/best-zero-trust-platforms",
-      "content_hash": "81b8de34c564061cb094f2108725d635af1341037063919bc7e1c92faf9d6a45",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "81b8de34c564061cb094f2108725d635af1341037063919bc7e1c92faf9d6a45",
-        "FEEDBURNER": "81b8de34c564061cb094f2108725d635af1341037063919bc7e1c92faf9d6a45"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "Top 10 Best Zero Trust Network Access (ZTNA) Solutions in 2026 [Ranked & Scored]",
-      "url": "https://cybersecuritynews.com/best-ztna-solutions-2/",
-      "published": "Mon, 30 Nov 2026 08:31:52 +0000",
-      "published_utc": "2026-11-30T08:31:52+00:00",
-      "summary": "<p>ZTNA swaps the VPN’s blanket trust get on the network and you can reach the lot for per-session access to individual apps, verified against identity and device posture every time. But the label stretches from a pillar inside a full SASE fabric down to a featherweight VPN swap for a thirty-person shop. The solutions below [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-ztna-solutions-2/\">Top 10 Best Zero Trust Network Access (ZTNA) Solutions in 2026 [Ranked &amp; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=175453",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/best-ztna-solutions-2",
-      "content_hash": "7f26684699ac9a4cab3abfa063ed393cbdae935d7c174c73145508599036a73a",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "7f26684699ac9a4cab3abfa063ed393cbdae935d7c174c73145508599036a73a",
-        "FEEDBURNER": "7f26684699ac9a4cab3abfa063ed393cbdae935d7c174c73145508599036a73a"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets",
-      "url": "https://cybersecuritynews.com/runescape-data-breach/",
-      "published": "Mon, 30 Nov 2026 08:07:17 +0000",
-      "published_utc": "2026-11-30T08:07:17+00:00",
-      "summary": "<p>Jagex temporarily shut down login servers for RuneScape and Old School RuneScape on November 28, 2026, after detecting unauthorized access to some of its systems. The developer said it contained the breach, restored game access, and reset all authentication tokens. Players signing in again must use a verification code sent to the email address linked [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/runescape-data-breach/\">Hackers Breach RuneScape Systems, Triggering Game Shutdown and Security Token Resets</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176770",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/runescape-data-breach",
-      "content_hash": "de4e87ef5f185b4d4ac78d08176d04fb491df861c24de17e2622e724100175eb",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "de4e87ef5f185b4d4ac78d08176d04fb491df861c24de17e2622e724100175eb",
-        "FEEDBURNER": "de4e87ef5f185b4d4ac78d08176d04fb491df861c24de17e2622e724100175eb"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "818 Fake Banking Websites Target Customers of Over 170 U.S. Banks in Phishing Campaign",
-      "url": "https://gbhackers.com/818-fake-banking-websites/",
-      "published": "Mon, 30 Nov 2026 06:24:42 +0000",
-      "published_utc": "2026-11-30T06:24:42+00:00",
-      "summary": "<p>A phishing operation is targeting American bank customers as holiday spending begins. 818 fake banking sites designed to steal customer logins at more than 170 U.S. banks and credit unions. The campaign is still growing, and new domains were registered as recently as mid-November. KELA calls the operation &#8220;I See You&#8221; (ICU) after the .icu [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/818-fake-banking-websites/\">818 Fake Banking Websites Target Customers of Over 170 U.S. Banks in Phishing Campaign</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=210995",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/818-fake-banking-websites",
-      "content_hash": "92931fd914a6c75664a127419083d8201a2d12b883e00ed578c9c0d9f035a274",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "92931fd914a6c75664a127419083d8201a2d12b883e00ed578c9c0d9f035a274",
-        "FEEDBURNER": "92931fd914a6c75664a127419083d8201a2d12b883e00ed578c9c0d9f035a274"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "http://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "Mon, 30 Nov 2026 05:46:07 +0000",
-      "published_utc": "2026-11-30T05:46:07+00:00",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4450081562192654236",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "content_hash": "e8e0d92ce639943ffb6437fe0a382429a121a915986f85c3f7959e27b75412bd",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "e8e0d92ce639943ffb6437fe0a382429a121a915986f85c3f7959e27b75412bd",
-        "FEEDBURNER": "e8e0d92ce639943ffb6437fe0a382429a121a915986f85c3f7959e27b75412bd"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:21.254455+00:00",
-      "first_seen_local": "2026-11-30T07:12:21.254452-05:00",
-      "last_updated_utc": "2026-11-30T12:12:21.254455+00:00",
-      "last_updated_local": "2026-11-30T07:12:21.254452-05:00"
-    },
-    {
-      "title": "Azalea Agent Malware Targets Ukrainian Government Through Fake Military Funding Emails",
-      "url": "https://gbhackers.com/azalea-agent-malware/",
-      "published": "Mon, 30 Nov 2026 05:23:13 +0000",
-      "published_utc": "2026-11-30T05:23:13+00:00",
-      "summary": "<p>A spear-phishing campaign against Ukrainian government bodies. It uses a fake military funding letter to deliver Azalea Agent 1.21.3, a .NET remote access trojan sold as malware-as-a-service. The email was sent from an account on the government domain sm.gov.ua to recipients on dn.gov.ua, the Donetsk regional government domain. It was framed as a forwarded message [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/azalea-agent-malware/\">Azalea Agent Malware Targets Ukrainian Government Through Fake Military Funding Emails</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=210947",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/azalea-agent-malware",
-      "content_hash": "bc987c21415fed99fd35edd15de4650a41b049f19edc7dec868d57b9f4d50507",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "bc987c21415fed99fd35edd15de4650a41b049f19edc7dec868d57b9f4d50507",
-        "FEEDBURNER": "bc987c21415fed99fd35edd15de4650a41b049f19edc7dec868d57b9f4d50507"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
-    },
-    {
-      "title": "Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns",
-      "url": "https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/",
-      "published": "Mon, 30 Nov 2026 05:22:08 +0000",
-      "published_utc": "2026-11-30T05:22:08+00:00",
-      "summary": "<p>Ubuntu has not yet released fixes for two Linux kernel vulnerabilities affecting its standard kernels, as warned on November 25 by independent security researcher Hanno Böck. NoisyTCP (CVE-2026-99288) can remotely crash vulnerable servers without authentication, while CVE-2026-99312 affects AMD KVM nested virtualization and could allow virtual machine escapes. Ubuntu rates both flaws as high priority. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched/\">Ubuntu NoisyTCP and KVM Vulnerabilities Remain Unpatched, Researcher Warns</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176076",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ubuntu-noisytcp-and-kvm-vulnerabilities-unpatched",
-      "content_hash": "1291ca92be67d0da48c12c08e0dc833fcda53cdcd544cb3854592683a786d8b1",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "1291ca92be67d0da48c12c08e0dc833fcda53cdcd544cb3854592683a786d8b1",
-        "FEEDBURNER": "1291ca92be67d0da48c12c08e0dc833fcda53cdcd544cb3854592683a786d8b1"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records",
-      "url": "https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/",
-      "published": "Mon, 30 Nov 2026 05:20:21 +0000",
-      "published_utc": "2026-11-30T05:20:21+00:00",
-      "summary": "<p>India’s Computer Emergency Response Team (CERT-In) warned that a SQL injection flaw in DIGIT Core v2.9 could let a remote attacker read, change, or delete sensitive database records without logging in. The agency rated the flaw high severity in its official vulnerability advisory, CIVN-2026-0570, and recommended upgrading to DIGIT Core v2.9.3. The advisory does not [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw/\">CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=176715",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/cert-in-warns-critical-digit-sql-injection-flaw",
-      "content_hash": "285d055a2005519f3bd62a5ef4ffb99baf5579532eddbdd6b92b11ae1b4b0557",
-      "detected_via": [
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "FEEDBURNER": "285d055a2005519f3bd62a5ef4ffb99baf5579532eddbdd6b92b11ae1b4b0557"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "FEEDBURNER",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:15.048371+00:00",
-      "first_seen_local": "2026-11-30T07:12:15.048368-05:00",
-      "last_updated_utc": "2026-11-30T12:12:15.048371+00:00",
-      "last_updated_local": "2026-11-30T07:12:15.048368-05:00"
-    },
-    {
-      "title": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records",
-      "url": "https://gbhackers.com/new-balance-japan-data-breach/",
-      "published": "Mon, 30 Nov 2026 05:14:52 +0000",
-      "published_utc": "2026-11-30T05:14:52+00:00",
-      "summary": "<p>New Balance Japan disclosed on November 26, 2026, that up to 3.74 million customer records from its official online store may have been exposed after an unauthorized party accessed KARTE, a customer analytics and marketing platform operated by Plaid Inc. The company’s breach notice said Plaid reported the intrusion and that a subsequent investigation found [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/new-balance-japan-data-breach/\">New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=210948",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/new-balance-japan-data-breach",
-      "content_hash": "03fd90d1617f350ea0fc35f7feac33613e9186aab9f2c96782302215541eed41",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "03fd90d1617f350ea0fc35f7feac33613e9186aab9f2c96782302215541eed41",
-        "FEEDBURNER": "03fd90d1617f350ea0fc35f7feac33613e9186aab9f2c96782302215541eed41"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-11-30T12:12:14.571412+00:00",
-      "first_seen_local": "2026-11-30T07:12:14.571409-05:00",
-      "last_updated_utc": "2026-11-30T12:12:14.571412+00:00",
-      "last_updated_local": "2026-11-30T07:12:14.571409-05:00"
+      "first_seen_utc": "2026-12-01T03:04:13.940925+00:00",
+      "first_seen_local": "2026-11-30T22:04:13.940921-05:00",
+      "last_updated_utc": "2026-12-01T03:04:13.940925+00:00",
+      "last_updated_local": "2026-11-30T22:04:13.940921-05:00"
     }
   ]
 }

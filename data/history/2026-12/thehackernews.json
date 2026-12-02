@@ -2,8 +2,174 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 12,
+  "article_count": 18,
   "articles": [
+    {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "http://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "published": "Wed, 02 Dec 2026 15:30:43 +0000",
+      "published_utc": "2026-12-02T15:30:43+00:00",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.\n\nTwo of them could be",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3122556197989461057",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "content_hash": "5c1534b9b6a9dad3d056ac32e657184d98a223e7e4dc14acac86627b1276b37b",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5c1534b9b6a9dad3d056ac32e657184d98a223e7e4dc14acac86627b1276b37b"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
+      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
+      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
+      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+    },
+    {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "http://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "published": "Wed, 02 Dec 2026 14:57:04 +0000",
+      "published_utc": "2026-12-02T14:57:04+00:00",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4271504324752428754",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "content_hash": "12cce4186b49e3e60e4cde6fa296346f5831b2e39cc46b8b28b978a95bf31878",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "12cce4186b49e3e60e4cde6fa296346f5831b2e39cc46b8b28b978a95bf31878",
+        "FEEDBURNER": "12cce4186b49e3e60e4cde6fa296346f5831b2e39cc46b8b28b978a95bf31878"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
+      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
+      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
+      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "http://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "published": "Wed, 02 Dec 2026 13:30:23 +0000",
+      "published_utc": "2026-12-02T13:30:23+00:00",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2317407910211953523",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "content_hash": "2bc9e9432248cc5c5fd4ee3302176159bbf5833119a377e5d7e7451f0f2f57ce",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2bc9e9432248cc5c5fd4ee3302176159bbf5833119a377e5d7e7451f0f2f57ce",
+        "FEEDBURNER": "2bc9e9432248cc5c5fd4ee3302176159bbf5833119a377e5d7e7451f0f2f57ce"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
+      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
+      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
+      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+    },
+    {
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "url": "http://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "published": "Wed, 02 Dec 2026 11:30:00 +0000",
+      "published_utc": "2026-12-02T11:30:00+00:00",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.\n\nPeople get so wrapped up in the complexity of these technologies that they",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4090216418527695993",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "content_hash": "a4d57516cd1ab02e4422c97c62dd20e73ed688a653b6144b05cde1b0ceb3fbc9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a4d57516cd1ab02e4422c97c62dd20e73ed688a653b6144b05cde1b0ceb3fbc9",
+        "FEEDBURNER": "a4d57516cd1ab02e4422c97c62dd20e73ed688a653b6144b05cde1b0ceb3fbc9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
+      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
+      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
+      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "http://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "published": "Wed, 02 Dec 2026 09:26:17 +0000",
+      "published_utc": "2026-12-02T09:26:17+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4531403451516238946",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "content_hash": "dc25682fc5db0dbc54959e92573b1f473aa2ae02ec8e0ffdc8d22ccb82596f81",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "dc25682fc5db0dbc54959e92573b1f473aa2ae02ec8e0ffdc8d22ccb82596f81",
+        "FEEDBURNER": "dc25682fc5db0dbc54959e92573b1f473aa2ae02ec8e0ffdc8d22ccb82596f81"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
+      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
+      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
+      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "http://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "published": "Wed, 02 Dec 2026 06:22:12 +0000",
+      "published_utc": "2026-12-02T06:22:12+00:00",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7405493165233112194",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "content_hash": "aacb1201b88b9bfff7cfd128d2ed82dbe648a44208a914fcff56c96bd1c429f8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "aacb1201b88b9bfff7cfd128d2ed82dbe648a44208a914fcff56c96bd1c429f8",
+        "FEEDBURNER": "aacb1201b88b9bfff7cfd128d2ed82dbe648a44208a914fcff56c96bd1c429f8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
+      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
+      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
+      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+    },
     {
       "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
       "url": "http://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",

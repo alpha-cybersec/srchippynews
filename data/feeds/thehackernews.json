@@ -10,103 +10,55 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 12,
+      "article_count": 6,
       "articles": [
         {
-          "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-          "url": "http://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-          "published": "Tue, 01 Dec 2026 16:50:26 +0000",
-          "published_utc": "2026-12-01T16:50:26+00:00",
-          "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5415534810360679961"
+          "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+          "url": "http://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+          "published": "Wed, 02 Dec 2026 15:30:43 +0000",
+          "published_utc": "2026-12-02T15:30:43+00:00",
+          "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.\n\nTwo of them could be",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3122556197989461057"
         },
         {
-          "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-          "url": "http://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-          "published": "Tue, 01 Dec 2026 16:31:45 +0000",
-          "published_utc": "2026-12-01T16:31:45+00:00",
-          "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-549556701732017825"
+          "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+          "url": "http://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "published": "Wed, 02 Dec 2026 14:57:04 +0000",
+          "published_utc": "2026-12-02T14:57:04+00:00",
+          "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4271504324752428754"
         },
         {
-          "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-          "url": "http://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-          "published": "Tue, 01 Dec 2026 15:40:23 +0000",
-          "published_utc": "2026-12-01T15:40:23+00:00",
-          "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3322016396163020547"
+          "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+          "url": "http://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+          "published": "Wed, 02 Dec 2026 13:30:23 +0000",
+          "published_utc": "2026-12-02T13:30:23+00:00",
+          "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2317407910211953523"
         },
         {
-          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-          "url": "http://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-          "published": "Tue, 01 Dec 2026 12:36:27 +0000",
-          "published_utc": "2026-12-01T12:36:27+00:00",
-          "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6915689001545635904"
+          "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+          "url": "http://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+          "published": "Wed, 02 Dec 2026 11:30:00 +0000",
+          "published_utc": "2026-12-02T11:30:00+00:00",
+          "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.\n\nPeople get so wrapped up in the complexity of these technologies that they",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4090216418527695993"
         },
         {
-          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-          "url": "http://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-          "published": "Tue, 01 Dec 2026 11:33:30 +0000",
-          "published_utc": "2026-12-01T11:33:30+00:00",
-          "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.\n\nHiring more",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8879658603686596100"
+          "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+          "url": "http://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+          "published": "Wed, 02 Dec 2026 09:26:17 +0000",
+          "published_utc": "2026-12-02T09:26:17+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4531403451516238946"
         },
         {
-          "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-          "url": "http://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-          "published": "Tue, 01 Dec 2026 10:23:27 +0000",
-          "published_utc": "2026-12-01T10:23:27+00:00",
-          "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.\n\nIn the tested setup, that code ran as root inside",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5767983755140797813"
-        },
-        {
-          "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-          "url": "http://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-          "published": "Tue, 01 Dec 2026 09:37:01 +0000",
-          "published_utc": "2026-12-01T09:37:01+00:00",
-          "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4495390046055188306"
-        },
-        {
-          "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-          "url": "http://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-          "published": "Tue, 01 Dec 2026 07:38:25 +0000",
-          "published_utc": "2026-12-01T07:38:25+00:00",
-          "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-796999635496708790"
-        },
-        {
-          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-          "url": "http://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-          "published": "Tue, 01 Dec 2026 06:26:48 +0000",
-          "published_utc": "2026-12-01T06:26:48+00:00",
-          "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2181405218348549233"
-        },
-        {
-          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-          "url": "http://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-          "published": "Tue, 01 Dec 2026 06:20:22 +0000",
-          "published_utc": "2026-12-01T06:20:22+00:00",
-          "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9043777331460120094"
-        },
-        {
-          "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-          "url": "http://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-          "published": "Tue, 01 Dec 2026 05:27:31 +0000",
-          "published_utc": "2026-12-01T05:27:31+00:00",
-          "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.\n\n\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4038311166019130049"
-        },
-        {
-          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-          "url": "http://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-          "published": "Tue, 01 Dec 2026 05:10:24 +0000",
-          "published_utc": "2026-12-01T05:10:24+00:00",
-          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7775112261874042799"
+          "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+          "url": "http://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+          "published": "Wed, 02 Dec 2026 06:22:12 +0000",
+          "published_utc": "2026-12-02T06:22:12+00:00",
+          "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7405493165233112194"
         }
       ],
       "error": ""
@@ -119,103 +71,47 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 12,
+      "article_count": 5,
       "articles": [
         {
-          "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-          "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-          "published": "Tue, 01 Dec 2026 22:20:26 +0530",
-          "published_utc": "2026-12-01T16:50:26+00:00",
-          "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-          "id": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+          "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+          "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+          "published": "Wed, 02 Dec 2026 20:27:04 +0530",
+          "published_utc": "2026-12-02T14:57:04+00:00",
+          "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+          "id": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
         },
         {
-          "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-          "published": "Tue, 01 Dec 2026 22:01:45 +0530",
-          "published_utc": "2026-12-01T16:31:45+00:00",
-          "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-          "id": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+          "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+          "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+          "published": "Wed, 02 Dec 2026 19:00:23 +0530",
+          "published_utc": "2026-12-02T13:30:23+00:00",
+          "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+          "id": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
         },
         {
-          "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-          "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-          "published": "Tue, 01 Dec 2026 21:10:23 +0530",
-          "published_utc": "2026-12-01T15:40:23+00:00",
-          "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-          "id": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+          "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+          "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+          "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+          "published_utc": "2026-12-02T11:30:00+00:00",
+          "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.\n\nPeople get so wrapped up in the complexity of these technologies that they",
+          "id": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
         },
         {
-          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-          "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-          "published": "Tue, 01 Dec 2026 18:06:27 +0530",
-          "published_utc": "2026-12-01T12:36:27+00:00",
-          "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
-          "id": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+          "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+          "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+          "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+          "published_utc": "2026-12-02T09:26:17+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+          "id": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
         },
         {
-          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-          "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-          "published": "Tue, 01 Dec 2026 17:03:30 +0530",
-          "published_utc": "2026-12-01T11:33:30+00:00",
-          "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.\n\nHiring more",
-          "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
-        },
-        {
-          "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-          "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-          "published": "Tue, 01 Dec 2026 15:53:27 +0530",
-          "published_utc": "2026-12-01T10:23:27+00:00",
-          "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.\n\nIn the tested setup, that code ran as root inside",
-          "id": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
-        },
-        {
-          "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-          "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-          "published": "Tue, 01 Dec 2026 15:07:01 +0530",
-          "published_utc": "2026-12-01T09:37:01+00:00",
-          "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
-          "id": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
-        },
-        {
-          "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-          "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-          "published": "Tue, 01 Dec 2026 13:08:25 +0530",
-          "published_utc": "2026-12-01T07:38:25+00:00",
-          "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
-          "id": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
-        },
-        {
-          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-          "published": "Tue, 01 Dec 2026 11:56:48 +0530",
-          "published_utc": "2026-12-01T06:26:48+00:00",
-          "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
-          "id": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
-        },
-        {
-          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-          "published": "Tue, 01 Dec 2026 11:50:22 +0530",
-          "published_utc": "2026-12-01T06:20:22+00:00",
-          "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-          "id": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-        },
-        {
-          "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-          "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-          "published": "Tue, 01 Dec 2026 10:57:31 +0530",
-          "published_utc": "2026-12-01T05:27:31+00:00",
-          "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.\n\n\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
-          "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
-        },
-        {
-          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-          "published": "Tue, 01 Dec 2026 10:40:24 +0530",
-          "published_utc": "2026-12-01T05:10:24+00:00",
-          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-          "id": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+          "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+          "published": "Wed, 02 Dec 2026 11:52:12 +0530",
+          "published_utc": "2026-12-02T06:22:12+00:00",
+          "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+          "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
         }
       ],
       "error": ""

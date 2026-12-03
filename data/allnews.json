@@ -1,459 +1,934 @@
 {
-  "generated_at_utc": "2026-12-02T16:43:57.748852+00:00",
-  "generated_at_local": "2026-12-02T11:43:57.748859-05:00",
-  "article_count": 16,
-  "new_count": 16,
+  "generated_at_utc": "2026-12-03T18:45:04.273384+00:00",
+  "generated_at_local": "2026-12-03T13:45:04.273394-05:00",
+  "article_count": 33,
+  "new_count": 33,
   "updated_count": 0,
   "sources": {
-    "thehackernews": 6,
+    "thehackernews": 13,
+    "cybersecuritynews": 10,
     "gbhackers": 10
   },
   "articles": [
     {
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "url": "http://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "published": "Wed, 02 Dec 2026 15:30:43 +0000",
-      "published_utc": "2026-12-02T15:30:43+00:00",
-      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.\n\nTwo of them could be",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3122556197989461057",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "http://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "published": "Thu, 03 Dec 2026 18:23:43 +0000",
+      "published_utc": "2026-12-03T18:23:43+00:00",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9158463407269577724",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "content_hash": "5c1534b9b6a9dad3d056ac32e657184d98a223e7e4dc14acac86627b1276b37b",
+      "article_key": "thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "content_hash": "cd392d8bf52d52eb6682485a82cd9e50f38074b25e6e43372785cdbf22895c3a",
       "detected_via": [
         "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "5c1534b9b6a9dad3d056ac32e657184d98a223e7e4dc14acac86627b1276b37b"
+        "ORIGINAL": "cd392d8bf52d52eb6682485a82cd9e50f38074b25e6e43372785cdbf22895c3a"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
-      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
-      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
-      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
     },
     {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "url": "http://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "published": "Wed, 02 Dec 2026 14:57:04 +0000",
-      "published_utc": "2026-12-02T14:57:04+00:00",
-      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4271504324752428754",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "http://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "published": "Thu, 03 Dec 2026 17:45:35 +0000",
+      "published_utc": "2026-12-03T17:45:35+00:00",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2143557661954464709",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "content_hash": "12cce4186b49e3e60e4cde6fa296346f5831b2e39cc46b8b28b978a95bf31878",
+      "article_key": "thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "content_hash": "5f9b0b2cb8cf2454fb39462964b62e163e9660666029036ba31bbb505fbacd0a",
       "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
+        "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "12cce4186b49e3e60e4cde6fa296346f5831b2e39cc46b8b28b978a95bf31878",
-        "FEEDBURNER": "12cce4186b49e3e60e4cde6fa296346f5831b2e39cc46b8b28b978a95bf31878"
+        "ORIGINAL": "5f9b0b2cb8cf2454fb39462964b62e163e9660666029036ba31bbb505fbacd0a"
       },
-      "feed_comparison": "MATCH",
+      "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
-      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
-      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
-      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
     },
     {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "url": "http://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "published": "Wed, 02 Dec 2026 13:30:23 +0000",
-      "published_utc": "2026-12-02T13:30:23+00:00",
-      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\n\nThe vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2317407910211953523",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "http://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "published": "Thu, 03 Dec 2026 17:43:10 +0000",
+      "published_utc": "2026-12-03T17:43:10+00:00",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5811591951678757074",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "content_hash": "2bc9e9432248cc5c5fd4ee3302176159bbf5833119a377e5d7e7451f0f2f57ce",
+      "article_key": "thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "content_hash": "31e3a6ae9856b5e3ca80024a238bbad8ae7c8e8575218543b0384929722138bb",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "2bc9e9432248cc5c5fd4ee3302176159bbf5833119a377e5d7e7451f0f2f57ce",
-        "FEEDBURNER": "2bc9e9432248cc5c5fd4ee3302176159bbf5833119a377e5d7e7451f0f2f57ce"
+        "ORIGINAL": "31e3a6ae9856b5e3ca80024a238bbad8ae7c8e8575218543b0384929722138bb",
+        "FEEDBURNER": "31e3a6ae9856b5e3ca80024a238bbad8ae7c8e8575218543b0384929722138bb"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
-      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
-      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
-      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
     },
     {
-      "title": "Google Rolls Out New Android Security Features to Block Scam Calls and Social Engineering Attacks",
-      "url": "https://gbhackers.com/google-rolls-out-new-android-security-features/",
-      "published": "Wed, 02 Dec 2026 12:57:17 +0000",
-      "published_utc": "2026-12-02T12:57:17+00:00",
-      "summary": "<p>Google announced new security features for Android that enhance scam detection and prevent users from enabling developer options while on calls with unknown contacts. The update also gives people at risk of targeted attacks greater control over Advanced Protection. It extends the core security suite to managed devices through Android Enterprise. Google New Android Security [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/google-rolls-out-new-android-security-features/\">Google Rolls Out New Android Security Features to Block Scam Calls and Social Engineering Attacks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211884",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/google-rolls-out-new-android-security-features",
-      "content_hash": "d8892d9574f5c685a208575cb0bb3e78b9fefcfad4152b09e097eb0462f506a3",
+      "title": "GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit",
+      "url": "https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/",
+      "published": "Thu, 03 Dec 2026 17:27:37 +0000",
+      "published_utc": "2026-12-03T17:27:37+00:00",
+      "summary": "<p>An unofficial GTA VI PC port has stopped development after its founder said an unnamed company was seeking more than $600,000 in damages over his use of an alleged Claude AI flaw. The founder, who goes by Orkan, said on Discord that the flaw gave him “essentially ‘unlimited’” access to Claude Opus 5.5 and that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gta-vi-pc-port-developer-arrested/\">GTA VI PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178835",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/gta-vi-pc-port-developer-arrested",
+      "content_hash": "38abd6c54b78140c767d528be8b32dbf4c87d29e207d2e8913fb8612aa053738",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "d8892d9574f5c685a208575cb0bb3e78b9fefcfad4152b09e097eb0462f506a3",
-        "FEEDBURNER": "d8892d9574f5c685a208575cb0bb3e78b9fefcfad4152b09e097eb0462f506a3"
+        "ORIGINAL": "38abd6c54b78140c767d528be8b32dbf4c87d29e207d2e8913fb8612aa053738",
+        "FEEDBURNER": "38abd6c54b78140c767d528be8b32dbf4c87d29e207d2e8913fb8612aa053738"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
     },
     {
-      "title": "One Malicious Link Could Give Hackers Control of Your AI-Connected Accounts",
-      "url": "https://gbhackers.com/malicious-link-attacks/",
-      "published": "Wed, 02 Dec 2026 12:57:02 +0000",
-      "published_utc": "2026-12-02T12:57:02+00:00",
-      "summary": "<p>A flaws in the Model Context Protocol (MCP) servers of three major online services: a social network, a payment platform, and a cloud collaboration provider. Together these services serve hundreds of millions of users. A single crafted link could let an attacker impersonate the victim without further authentication. The companies were notified through coordinated disclosure, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-link-attacks/\">One Malicious Link Could Give Hackers Control of Your AI-Connected Accounts</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211867",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/malicious-link-attacks",
-      "content_hash": "89f9c7cbf7beea0f164cd4080bf4b3e925ed366af46b55ab8940f1b08fcf519d",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "89f9c7cbf7beea0f164cd4080bf4b3e925ed366af46b55ab8940f1b08fcf519d",
-        "FEEDBURNER": "89f9c7cbf7beea0f164cd4080bf4b3e925ed366af46b55ab8940f1b08fcf519d"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
-    },
-    {
-      "title": "FBI Warns Fake Investors Are Draining Cryptocurrency Wallets of US Tech Startups",
-      "url": "https://gbhackers.com/us-tech-startups/",
-      "published": "Wed, 02 Dec 2026 12:19:35 +0000",
-      "published_utc": "2026-12-02T12:19:35+00:00",
-      "summary": "<p>The FBI has warned that criminals posing as European venture capitalists are targeting US technology startups. They use a long, convincing negotiation to trick founders into handing over cryptocurrency. The Internet Crime Complaint Center (IC3) published the alert on 1 December 2026. The messages are detailed and written in the language a real venture capitalist [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/us-tech-startups/\">FBI Warns Fake Investors Are Draining Cryptocurrency Wallets of US Tech Startups</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211847",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/us-tech-startups",
-      "content_hash": "1266ff5214aff45d6a34e169104d4d4881a77ded5ddbd0595c0745e1511da1b0",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "1266ff5214aff45d6a34e169104d4d4881a77ded5ddbd0595c0745e1511da1b0",
-        "FEEDBURNER": "1266ff5214aff45d6a34e169104d4d4881a77ded5ddbd0595c0745e1511da1b0"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
-    },
-    {
-      "title": "WardenStealer Malware Steals AI Credentials to Enable Account Hijacking",
-      "url": "https://gbhackers.com/wardenstealer-malware/",
-      "published": "Wed, 02 Dec 2026 11:44:20 +0000",
-      "published_utc": "2026-12-02T11:44:20+00:00",
-      "summary": "<p>A new Rust-based Windows infostealer called WardenStealer targets credentials and session material behind popular AI platforms. It was first observed in November 2026, and reporting ties active infections to August 2026. It collects authentication tokens, cookies, API keys, and local AI application files. These give access to ChatGPT, Claude, Codex, GitHub Copilot, and Cursor. Many [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/wardenstealer-malware/\">WardenStealer Malware Steals AI Credentials to Enable Account Hijacking</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211818",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/wardenstealer-malware",
-      "content_hash": "3f41dc4236ba558a8dace4fd2122a02a9a9f89ce58b99d4f73bf3e2e72cd0bbe",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "3f41dc4236ba558a8dace4fd2122a02a9a9f89ce58b99d4f73bf3e2e72cd0bbe",
-        "FEEDBURNER": "3f41dc4236ba558a8dace4fd2122a02a9a9f89ce58b99d4f73bf3e2e72cd0bbe"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
-    },
-    {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "http://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "published": "Wed, 02 Dec 2026 11:30:00 +0000",
-      "published_utc": "2026-12-02T11:30:00+00:00",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.\n\nPeople get so wrapped up in the complexity of these technologies that they",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4090216418527695993",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "http://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "published": "Thu, 03 Dec 2026 17:24:41 +0000",
+      "published_utc": "2026-12-03T17:24:41+00:00",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7368860103280288866",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "content_hash": "a4d57516cd1ab02e4422c97c62dd20e73ed688a653b6144b05cde1b0ceb3fbc9",
+      "article_key": "thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "content_hash": "621023d229203dfedafa2d0a96c2c0256cc93b67574f524f6ef98e2cb47d9df3",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "a4d57516cd1ab02e4422c97c62dd20e73ed688a653b6144b05cde1b0ceb3fbc9",
-        "FEEDBURNER": "a4d57516cd1ab02e4422c97c62dd20e73ed688a653b6144b05cde1b0ceb3fbc9"
+        "ORIGINAL": "621023d229203dfedafa2d0a96c2c0256cc93b67574f524f6ef98e2cb47d9df3",
+        "FEEDBURNER": "621023d229203dfedafa2d0a96c2c0256cc93b67574f524f6ef98e2cb47d9df3"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
-      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
-      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
-      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
     },
     {
-      "title": "BreachForums Hacked by Rival Forum, Exposing 711,500 Email Addresses, Password Hashes and Private Messages",
-      "url": "https://gbhackers.com/breachforums-hacked-by-rival-forum/",
-      "published": "Wed, 02 Dec 2026 09:54:27 +0000",
-      "published_utc": "2026-12-02T09:54:27+00:00",
-      "summary": "<p>A rival hacking forum breached a recent incarnation of BreachForums in December 2026. It published its data online, exposing approximately 711,500 unique email addresses. Have I Been Pwned added the incident to its database on December 2. The exposed data included private messages, while registered account records contained usernames and passwords stored as Argon2 hashes. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/breachforums-hacked-by-rival-forum/\">BreachForums Hacked by Rival Forum, Exposing 711,500 Email Addresses, Password Hashes and Private Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211805",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/breachforums-hacked-by-rival-forum",
-      "content_hash": "a51652ee0896054699597c5c732bd09cacf32f115a046b2c6ecf7d2d35fde0c2",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "a51652ee0896054699597c5c732bd09cacf32f115a046b2c6ecf7d2d35fde0c2",
-        "FEEDBURNER": "a51652ee0896054699597c5c732bd09cacf32f115a046b2c6ecf7d2d35fde0c2"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "http://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "published": "Wed, 02 Dec 2026 09:26:17 +0000",
-      "published_utc": "2026-12-02T09:26:17+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\nCampaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4531403451516238946",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "http://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "published": "Thu, 03 Dec 2026 17:04:49 +0000",
+      "published_utc": "2026-12-03T17:04:49+00:00",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8462487804554188590",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "content_hash": "dc25682fc5db0dbc54959e92573b1f473aa2ae02ec8e0ffdc8d22ccb82596f81",
+      "article_key": "thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "content_hash": "e7b0aeac5d577fec83b32b165d935d3c481e00bcdcea31781c765e2e4dd76139",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "dc25682fc5db0dbc54959e92573b1f473aa2ae02ec8e0ffdc8d22ccb82596f81",
-        "FEEDBURNER": "dc25682fc5db0dbc54959e92573b1f473aa2ae02ec8e0ffdc8d22ccb82596f81"
+        "ORIGINAL": "e7b0aeac5d577fec83b32b165d935d3c481e00bcdcea31781c765e2e4dd76139",
+        "FEEDBURNER": "e7b0aeac5d577fec83b32b165d935d3c481e00bcdcea31781c765e2e4dd76139"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
-      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
-      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
-      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
     },
     {
-      "title": "OpenSSL 4.1.1 Released With Fixes for 16 Vulnerabilities, Including TLS Verification Bypass and Buffer Overflow",
-      "url": "https://gbhackers.com/openssl-4-1-1-released/",
-      "published": "Wed, 02 Dec 2026 09:23:45 +0000",
-      "published_utc": "2026-12-02T09:23:45+00:00",
-      "summary": "<p>The OpenSSL Project released version 4.1.1 on December 1, 2026, addressing 16 vulnerabilities related to TLS, QUIC, certificate handling, and authenticated encryption. The highest severity rating in this release is Moderate. The fixes include a TLS server name verification bypass that could let an attacker impersonate a server, and a heap buffer overflow that may [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/openssl-4-1-1-released/\">OpenSSL 4.1.1 Released With Fixes for 16 Vulnerabilities, Including TLS Verification Bypass and Buffer Overflow</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211793",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/openssl-4-1-1-released",
-      "content_hash": "41b8e84439b0a736cc1925bd6d1a8c4cffc63f940d716f9e572bec0c72459b49",
+      "title": "Reclaiming SOC Capacity: How to Get More Value from Threat Intelligence",
+      "url": "https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/",
+      "published": "Thu, 03 Dec 2026 16:20:21 +0000",
+      "published_utc": "2026-12-03T16:20:21+00:00",
+      "summary": "<p>Threat intelligence is supposed to help security teams stay ahead of attackers, reduce investigation time, and make better use of their resources. Yet having access to more threat data does not necessarily translate into greater operational efficiency.&#160; If analysts still spend significant portions of their working day manually checking indicators, gathering context, and investigating already-known [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence/\">Reclaiming SOC Capacity: How to Get More Value from Threat Intelligence </a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178625",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/reclaiming-soc-capacity-how-to-get-more-value-from-threat-intelligence",
+      "content_hash": "00b58e9b12d0a2e1b05a08b9e766fe3f7f38fc6c03d515eb4b718fbeb3801813",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "41b8e84439b0a736cc1925bd6d1a8c4cffc63f940d716f9e572bec0c72459b49",
-        "FEEDBURNER": "41b8e84439b0a736cc1925bd6d1a8c4cffc63f940d716f9e572bec0c72459b49"
+        "ORIGINAL": "00b58e9b12d0a2e1b05a08b9e766fe3f7f38fc6c03d515eb4b718fbeb3801813",
+        "FEEDBURNER": "00b58e9b12d0a2e1b05a08b9e766fe3f7f38fc6c03d515eb4b718fbeb3801813"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
     },
     {
-      "title": "OpenAI and AWS Bring GPT-6 Cyber to Amazon Bedrock to Detect and Fix Security Vulnerabilities",
-      "url": "https://gbhackers.com/openai-and-aws-bring-gpt-6-cyber/",
-      "published": "Wed, 02 Dec 2026 09:13:04 +0000",
-      "published_utc": "2026-12-02T09:13:04+00:00",
-      "summary": "<p>OpenAI and Amazon Web Services have expanded their partnership to introduce GPT-6 Cyber on Amazon Bedrock. This new model will provide eligible enterprises with tools to identify software vulnerabilities and assess potential fixes. Announced at AWS reInvent, the agreement also includes plans for integration with AWS Continuum, up to $25 million in cloud credits for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/openai-and-aws-bring-gpt-6-cyber/\">OpenAI and AWS Bring GPT-6 Cyber to Amazon Bedrock to Detect and Fix Security Vulnerabilities</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211787",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/openai-and-aws-bring-gpt-6-cyber",
-      "content_hash": "13315463e3b43cbdc99d594e4127c372bbaf6ac3629231ab918e7a57346432a2",
+      "title": "Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails",
+      "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/",
+      "published": "Thu, 03 Dec 2026 15:32:43 +0000",
+      "published_utc": "2026-12-03T15:32:43+00:00",
+      "summary": "<p>Microsoft has patched three zero-click flaws in Microsoft 365 Copilot that could let an outside attacker steal confidential company data without the recipient opening a malicious email. Cato AI Labs, which calls the findings ReLeak, showed that Copilot could pull the message into a normal work request, follow instructions inside it, and send private information [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/\">Microsoft 365 Copilot 0-Click Flaws Let Hackers Steal Data Through Unopened Emails</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178732",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/microsoft-365-copilot-0-click-flaws",
+      "content_hash": "5fcb288129d3ef70b574e326ec5319d39c77db96d96d886db0c1cab560bbd597",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "13315463e3b43cbdc99d594e4127c372bbaf6ac3629231ab918e7a57346432a2",
-        "FEEDBURNER": "13315463e3b43cbdc99d594e4127c372bbaf6ac3629231ab918e7a57346432a2"
+        "ORIGINAL": "5fcb288129d3ef70b574e326ec5319d39c77db96d96d886db0c1cab560bbd597",
+        "FEEDBURNER": "5fcb288129d3ef70b574e326ec5319d39c77db96d96d886db0c1cab560bbd597"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
     },
     {
-      "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers",
-      "url": "https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/",
-      "published": "Wed, 02 Dec 2026 08:51:28 +0000",
-      "published_utc": "2026-12-02T08:51:28+00:00",
-      "summary": "<p>CISA added a critical Rejetto HTTP File Server vulnerability to its Known Exploited Vulnerabilities catalog on November 30, 2026, giving federal civilian agencies until December 3 to remediate it. The flaw, CVE-2026-61500, was exploited to compromise a file server that attackers then used as a relay in a campaign against Check Point Security Management Servers. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/\">CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211753",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability",
-      "content_hash": "402a2cdf92f0d02bb02bf261b65db15afe4263833e2319cc4400700e9ce60fe7",
+      "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
+      "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads/",
+      "published": "Thu, 03 Dec 2026 15:16:08 +0000",
+      "published_utc": "2026-12-03T15:16:08+00:00",
+      "summary": "<p>On December 3, 2026, the European Commission said Meta may have breached the Digital Services Act (DSA) by failing to protect Facebook and Instagram users from scam ads. Investigators found that millions of deceptive ads generated billions of impressions across the European Union, exposing users to potentially severe financial losses. An impression counts each time [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/facebook-instagram-scam-ads/\">EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178709",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/facebook-instagram-scam-ads",
+      "content_hash": "d99a33f343623f5548f35840b8c386bbad00e6e07a6b5eb9ce49456ede1e6c52",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "402a2cdf92f0d02bb02bf261b65db15afe4263833e2319cc4400700e9ce60fe7",
-        "FEEDBURNER": "402a2cdf92f0d02bb02bf261b65db15afe4263833e2319cc4400700e9ce60fe7"
+        "ORIGINAL": "d99a33f343623f5548f35840b8c386bbad00e6e07a6b5eb9ce49456ede1e6c52",
+        "FEEDBURNER": "d99a33f343623f5548f35840b8c386bbad00e6e07a6b5eb9ce49456ede1e6c52"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
     },
     {
-      "title": "Hackers Can Secretly Control Your Browser and Steal Passwords Without You Knowing",
-      "url": "https://gbhackers.com/browser-security-risks/",
-      "published": "Wed, 02 Dec 2026 08:33:29 +0000",
-      "published_utc": "2026-12-02T08:33:29+00:00",
-      "summary": "<p>A malware family called PavokwiLoader lets attackers run a victim&#8217;s own logged-in browser on a hidden desktop. At the same time, a companion stealer pulls saved passwords and cookies. Malbear Labs published the first public analysis in September 2026 and named the family. Follow-up research then collected 41 more builds from July to November 2026. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/browser-security-risks/\">Hackers Can Secretly Control Your Browser and Steal Passwords Without You Knowing</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211756",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/browser-security-risks",
-      "content_hash": "30345e5dd67679cf892daf897217c8d0f745b7905c3ab507fa6e78cbe16702d5",
+      "title": "China-Linked Hackers Use Hijacked Routers and Proxy Servers to Hide Cyberattacks",
+      "url": "https://cybersecuritynews.com/china-linked-hackers-routers/",
+      "published": "Thu, 03 Dec 2026 14:28:49 +0000",
+      "published_utc": "2026-12-03T14:28:49+00:00",
+      "summary": "<p>China-linked hackers are using hijacked routers and proxy servers to hide where their cyberattacks begin. A case study called ConfettiMagic traced six additional systems associated with LapDogs, a relay network that routes traffic through other devices before it reaches a target. The findings show why blocking a known malicious IP address can interrupt activity without [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/china-linked-hackers-routers/\">China-Linked Hackers Use Hijacked Routers and Proxy Servers to Hide Cyberattacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178606",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/china-linked-hackers-routers",
+      "content_hash": "7e86f3f6e2ce5e319d9d7afc4b1ef50185215149c206a386ea6b65b57fca777b",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "30345e5dd67679cf892daf897217c8d0f745b7905c3ab507fa6e78cbe16702d5",
-        "FEEDBURNER": "30345e5dd67679cf892daf897217c8d0f745b7905c3ab507fa6e78cbe16702d5"
+        "ORIGINAL": "7e86f3f6e2ce5e319d9d7afc4b1ef50185215149c206a386ea6b65b57fca777b",
+        "FEEDBURNER": "7e86f3f6e2ce5e319d9d7afc4b1ef50185215149c206a386ea6b65b57fca777b"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
     },
     {
-      "title": "FlyLegit Botnet Spreads Through Weak Passwords to Hijack Linux Servers",
-      "url": "https://gbhackers.com/flylegit-botnet-targets-linux/",
-      "published": "Wed, 02 Dec 2026 08:11:20 +0000",
-      "published_utc": "2026-12-02T08:11:20+00:00",
-      "summary": "<p>A new DDoS-for-hire botnet called FlyLegit is compromising Linux servers and IoT devices through weak Telnet credentials and flaws in old routers. The name comes from the attackers&#8217; Telegram group, t.me/flylegit, which they use to promote the service and recruit customers. Beyond multiple DDoS methods, the malware supports self-update, bind shell, and reverse shell functions. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/flylegit-botnet-targets-linux/\">FlyLegit Botnet Spreads Through Weak Passwords to Hijack Linux Servers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=211723",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/flylegit-botnet-targets-linux",
-      "content_hash": "72d59af20cc037e0c983ee46e7116c3a2b2702ac5f0277cf0dfa0aec123e8462",
+      "title": "Hackers Use Fake GTA VI Launchers to Steal Passwords and Evade Antivirus Detection",
+      "url": "https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/",
+      "published": "Thu, 03 Dec 2026 14:26:33 +0000",
+      "published_utc": "2026-12-03T14:26:33+00:00",
+      "summary": "<p>A fake Grand Theft Auto VI streaming client promised to let players stream the game from a console to a Windows PC. Instead, the app, marketed as GTA6Cloud, delivered malware that could steal saved passwords, browser sessions and cryptocurrency wallet data. The download page offered both a ZIP archive and a command-based installation option, giving [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-use-fake-gta-vi-launchers/\">Hackers Use Fake GTA VI Launchers to Steal Passwords and Evade Antivirus Detection</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178579",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-use-fake-gta-vi-launchers",
+      "content_hash": "df7316f166a271af18a2222b24e08152beaca524a72cea86397705bf75219e6f",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "72d59af20cc037e0c983ee46e7116c3a2b2702ac5f0277cf0dfa0aec123e8462",
-        "FEEDBURNER": "72d59af20cc037e0c983ee46e7116c3a2b2702ac5f0277cf0dfa0aec123e8462"
+        "ORIGINAL": "df7316f166a271af18a2222b24e08152beaca524a72cea86397705bf75219e6f",
+        "FEEDBURNER": "df7316f166a271af18a2222b24e08152beaca524a72cea86397705bf75219e6f"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:51.400724+00:00",
-      "first_seen_local": "2026-12-02T11:43:51.400721-05:00",
-      "last_updated_utc": "2026-12-02T16:43:51.400724+00:00",
-      "last_updated_local": "2026-12-02T11:43:51.400721-05:00"
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
     },
     {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "url": "http://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "published": "Wed, 02 Dec 2026 06:22:12 +0000",
-      "published_utc": "2026-12-02T06:22:12+00:00",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7405493165233112194",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "http://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "published": "Thu, 03 Dec 2026 14:13:09 +0000",
+      "published_utc": "2026-12-03T14:13:09+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-136332714286730178",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "content_hash": "aacb1201b88b9bfff7cfd128d2ed82dbe648a44208a914fcff56c96bd1c429f8",
+      "article_key": "thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "content_hash": "67d66dd43ecbc3e14c69f3abb95e640a26676288516bb14f74acdb9e46b928ee",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "aacb1201b88b9bfff7cfd128d2ed82dbe648a44208a914fcff56c96bd1c429f8",
-        "FEEDBURNER": "aacb1201b88b9bfff7cfd128d2ed82dbe648a44208a914fcff56c96bd1c429f8"
+        "ORIGINAL": "67d66dd43ecbc3e14c69f3abb95e640a26676288516bb14f74acdb9e46b928ee",
+        "FEEDBURNER": "67d66dd43ecbc3e14c69f3abb95e640a26676288516bb14f74acdb9e46b928ee"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-02T16:43:57.744383+00:00",
-      "first_seen_local": "2026-12-02T11:43:57.744381-05:00",
-      "last_updated_utc": "2026-12-02T16:43:57.744383+00:00",
-      "last_updated_local": "2026-12-02T11:43:57.744381-05:00"
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "Researchers Link China-Linked LapDogs Cyberattack Network to Suspected State Contractor",
+      "url": "https://gbhackers.com/lapdogs-cyberattack-network/",
+      "published": "Thu, 03 Dec 2026 13:36:06 +0000",
+      "published_utc": "2026-12-03T13:36:06+00:00",
+      "summary": "<p>A new academic case study ties the LapDogs Operational Relay Box (ORB) network to a probable private contractor serving China&#8217;s Ministry of State Security. The researchers also uncovered fresh relay infrastructure that appeared after earlier disclosures. Adam Dorian Wong and Cody Welu of Dakota State University published &#8220;Confetti Magic&#8221; on arXiv on 29 November 2026. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/lapdogs-cyberattack-network/\">Researchers Link China-Linked LapDogs Cyberattack Network to Suspected State Contractor</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212385",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/lapdogs-cyberattack-network",
+      "content_hash": "6b73c3f2511b8b3fc6c4eab01fa1d52a28907084f8c6d92f7b8fb8d9c3b56a6c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6b73c3f2511b8b3fc6c4eab01fa1d52a28907084f8c6d92f7b8fb8d9c3b56a6c",
+        "FEEDBURNER": "6b73c3f2511b8b3fc6c4eab01fa1d52a28907084f8c6d92f7b8fb8d9c3b56a6c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
+      "url": "https://cybersecuritynews.com/fake-captcha-checks/",
+      "published": "Thu, 03 Dec 2026 13:34:37 +0000",
+      "published_utc": "2026-12-03T13:34:37+00:00",
+      "summary": "<p>A fake “I’m not a robot” check on a hacked website can trick visitors into installing malware on Windows PCs and Macs. The campaign uses ClickFix, a social engineering technique that makes running a malicious command look like part of a routine security check. The page places the command on the clipboard, but the malware [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-captcha-checks/\">Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178560",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/fake-captcha-checks",
+      "content_hash": "cf2cb98d6e81265ebda1d1a6e71d5882694db026084582b621eadf23bc7307ad",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cf2cb98d6e81265ebda1d1a6e71d5882694db026084582b621eadf23bc7307ad",
+        "FEEDBURNER": "cf2cb98d6e81265ebda1d1a6e71d5882694db026084582b621eadf23bc7307ad"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
+    },
+    {
+      "title": "Multiple MCP Server Vulnerabilities Let Hackers Execute Commands and Access Internal Networks",
+      "url": "https://gbhackers.com/multiple-mcp-server-vulnerabilities/",
+      "published": "Thu, 03 Dec 2026 13:34:30 +0000",
+      "published_utc": "2026-12-03T13:34:30+00:00",
+      "summary": "<p>Security researchers have identified five high-severity vulnerabilities impacting Model Context Protocol (MCP) servers. These vulnerabilities allow attackers to execute arbitrary commands, exploit AWS cloud permissions, and gain access to internal network services through AI-powered applications. The affected systems include the official MCP Git server, the AWS API MCP Server, and Ruflo, an open-source platform for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/multiple-mcp-server-vulnerabilities/\">Multiple MCP Server Vulnerabilities Let Hackers Execute Commands and Access Internal Networks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212390",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/multiple-mcp-server-vulnerabilities",
+      "content_hash": "52babe4feb99c8e4b6da640022639898ecbb512fa449d1601314cede8938ac9e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "52babe4feb99c8e4b6da640022639898ecbb512fa449d1601314cede8938ac9e",
+        "FEEDBURNER": "52babe4feb99c8e4b6da640022639898ecbb512fa449d1601314cede8938ac9e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "vBulletin2Shell Exploit Lets Hackers Gain Remote Code Execution Without Login",
+      "url": "https://gbhackers.com/vbulletin2shell-exploit/",
+      "published": "Thu, 03 Dec 2026 13:12:34 +0000",
+      "published_utc": "2026-12-03T13:12:34+00:00",
+      "summary": "<p>A critical security vulnerability dubbed vBulletin2Shell has been disclosed in vBulletin forum software, allowing unauthenticated attackers to execute arbitrary PHP functions and operating system commands on vulnerable servers through a single HTTP request. Tracked as CVE-2026-137330, the vulnerability carries a CVSS 3.1 score of 9.8 and stems from insecure deserialization of untrusted data (CWE-502). The [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/vbulletin2shell-exploit/\">vBulletin2Shell Exploit Lets Hackers Gain Remote Code Execution Without Login</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212368",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/vbulletin2shell-exploit",
+      "content_hash": "b3dd5e9a11d1db75e0acf9484247c6e74b2fb1354dbe33ef03b29d2e5caa86a7",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b3dd5e9a11d1db75e0acf9484247c6e74b2fb1354dbe33ef03b29d2e5caa86a7",
+        "FEEDBURNER": "b3dd5e9a11d1db75e0acf9484247c6e74b2fb1354dbe33ef03b29d2e5caa86a7"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Fake GTA VI Launchers Secretly Steal Passwords and Report Antivirus Blocks to Hackers",
+      "url": "https://gbhackers.com/fake-gta-vi-launchers/",
+      "published": "Thu, 03 Dec 2026 13:10:23 +0000",
+      "published_utc": "2026-12-03T13:10:23+00:00",
+      "summary": "<p>A months-long malware operation called MoggyDay Hub. It began with a malicious GTA VI streaming client. It grew into a network of fake game launchers, trainers, Minecraft clients, and Windows utilities. These applications deliver credential-stealing malware. They also report antivirus blocking outcomes back to the operator. Game-themed fraud tracked GTA VI hype throughout 2026. Netcraft [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-gta-vi-launchers/\">Fake GTA VI Launchers Secretly Steal Passwords and Report Antivirus Blocks to Hackers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212318",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fake-gta-vi-launchers",
+      "content_hash": "4a70ff2b340a2e8d7d96ef782730ca583ef3d23be0f27b36bf018fed7f5a2c1b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "4a70ff2b340a2e8d7d96ef782730ca583ef3d23be0f27b36bf018fed7f5a2c1b",
+        "FEEDBURNER": "4a70ff2b340a2e8d7d96ef782730ca583ef3d23be0f27b36bf018fed7f5a2c1b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Microsoft AD RMS Attack Allows Hackers to Access Encrypted Documents Across Trusted Domains",
+      "url": "https://gbhackers.com/microsoft-ad-rms-attack/",
+      "published": "Thu, 03 Dec 2026 13:00:25 +0000",
+      "published_utc": "2026-12-03T13:00:25+00:00",
+      "summary": "<p>Security researchers have revealed a new attack technique that targets Microsoft Active Directory Rights Management Services (AD RMS). This method allows attackers to access encrypted documents across trusted domains by exploiting compromised cryptographic keys and forging user identities. The attack expands the consequences of a single compromised AD RMS deployment beyond its organization, potentially exposing [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-ad-rms-attack/\">Microsoft AD RMS Attack Allows Hackers to Access Encrypted Documents Across Trusted Domains</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212347",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/microsoft-ad-rms-attack",
+      "content_hash": "b8870b9c51ceb3a82e72d22c29ec230ebababfdc76c11367ded835d5dbd79548",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b8870b9c51ceb3a82e72d22c29ec230ebababfdc76c11367ded835d5dbd79548",
+        "FEEDBURNER": "b8870b9c51ceb3a82e72d22c29ec230ebababfdc76c11367ded835d5dbd79548"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "http://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "published": "Thu, 03 Dec 2026 12:34:55 +0000",
+      "published_utc": "2026-12-03T12:34:55+00:00",
+      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7547851458645761374",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "content_hash": "01636b6b7f6efcc92316ac884ac6729d188dba4af5e9922efd8e8ed5971c783c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "01636b6b7f6efcc92316ac884ac6729d188dba4af5e9922efd8e8ed5971c783c",
+        "FEEDBURNER": "01636b6b7f6efcc92316ac884ac6729d188dba4af5e9922efd8e8ed5971c783c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "Microsoft, Google, OpenAI and Anthropic Back Urgent Transition to Quantum-Safe Encryption",
+      "url": "https://gbhackers.com/microsoft-google-openai-and-anthropic-quantum-safe-encryption/",
+      "published": "Thu, 03 Dec 2026 12:33:13 +0000",
+      "published_utc": "2026-12-03T12:33:13+00:00",
+      "summary": "<p>Microsoft, Google, OpenAI, and Anthropic joined Amazon, Apple, Cloudflare, and Oracle on December 2 in urging organizations to accelerate the switch to post-quantum cryptography. In a joint industry statement, the eight companies backed algorithms standardized by the National Institute of Standards and Technology. They said they would help businesses and governments put them to work [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-google-openai-and-anthropic-quantum-safe-encryption/\">Microsoft, Google, OpenAI and Anthropic Back Urgent Transition to Quantum-Safe Encryption</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212337",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/microsoft-google-openai-and-anthropic-quantum-safe-encryption",
+      "content_hash": "1fb8ec216068c5f74f641f31ab9ee739d4f5af90d8e8bdf32e1129ff76f157bc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1fb8ec216068c5f74f641f31ab9ee739d4f5af90d8e8bdf32e1129ff76f157bc",
+        "FEEDBURNER": "1fb8ec216068c5f74f641f31ab9ee739d4f5af90d8e8bdf32e1129ff76f157bc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Traffic Analysis",
+      "url": "https://gbhackers.com/wireshark-5-0-0-released/",
+      "published": "Thu, 03 Dec 2026 12:14:22 +0000",
+      "published_utc": "2026-12-03T12:14:22+00:00",
+      "summary": "<p>Wireshark 5.0.0 can now show which application on a Windows, Linux, or macOS machine sent or received a packet. The Wireshark project announced the release on December 2, opening the 5.0 branch with process tracking that helps investigators answer a question an IP address alone cannot resolve. Wireshark 5.0.0 Released Wireshark, TShark, and Dumpcap can [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/wireshark-5-0-0-released/\">Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Traffic Analysis</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212320",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/wireshark-5-0-0-released",
+      "content_hash": "f58488f11623db31f871a9273988788fa10f96956ea2c34e1f9bdd0f344a17d8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f58488f11623db31f871a9273988788fa10f96956ea2c34e1f9bdd0f344a17d8",
+        "FEEDBURNER": "f58488f11623db31f871a9273988788fa10f96956ea2c34e1f9bdd0f344a17d8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Multiple Axios Vulnerabilities Could Let Hackers Steal Credentials and Crash Node.js Applications",
+      "url": "https://gbhackers.com/multiple-axios-vulnerabilities/",
+      "published": "Thu, 03 Dec 2026 12:10:01 +0000",
+      "published_utc": "2026-12-03T12:10:01+00:00",
+      "summary": "<p>Axios maintainers have fixed four high-severity vulnerabilities in the JavaScript HTTP client. One of these vulnerabilities could expose bearer tokens or session cookies if a trusted server redirects a request. The other three vulnerabilities can disrupt a Node.js application for different reasons. One can crash a process during request cleanup, another can leave the process [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/multiple-axios-vulnerabilities/\">Multiple Axios Vulnerabilities Could Let Hackers Steal Credentials and Crash Node.js Applications</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212300",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/multiple-axios-vulnerabilities",
+      "content_hash": "2a10be2ed2c9e1be15228bb96c1d8af79850af998990d7268a056eb5e8ae49a8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2a10be2ed2c9e1be15228bb96c1d8af79850af998990d7268a056eb5e8ae49a8",
+        "FEEDBURNER": "2a10be2ed2c9e1be15228bb96c1d8af79850af998990d7268a056eb5e8ae49a8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
+      "url": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
+      "published": "Thu, 03 Dec 2026 12:04:00 +0000",
+      "published_utc": "2026-12-03T12:04:00+00:00",
+      "summary": "<p>Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, called CaptiveCrunch, reached travelers as they connected to shared networks. A familiar network name was no guarantee of safety: the hackers manipulated traffic on affected guest [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/russian-apt29-linked-hackers/\">Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178483",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/russian-apt29-linked-hackers",
+      "content_hash": "97a1039bc090af3935a14ffb265557eb92ad85ad34d49e392bf7a21d0b823569",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "97a1039bc090af3935a14ffb265557eb92ad85ad34d49e392bf7a21d0b823569",
+        "FEEDBURNER": "97a1039bc090af3935a14ffb265557eb92ad85ad34d49e392bf7a21d0b823569"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
+    },
+    {
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "url": "http://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "published": "Thu, 03 Dec 2026 12:03:32 +0000",
+      "published_utc": "2026-12-03T12:03:32+00:00",
+      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7735326011834860820",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "content_hash": "e522b32bc187a5d6d5bd31dc794d541f4b59a5e1d9a0813155af02ab31b31a6c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e522b32bc187a5d6d5bd31dc794d541f4b59a5e1d9a0813155af02ab31b31a6c",
+        "FEEDBURNER": "e522b32bc187a5d6d5bd31dc794d541f4b59a5e1d9a0813155af02ab31b31a6c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
+      "url": "https://gbhackers.com/fake-captcha-checks/",
+      "published": "Thu, 03 Dec 2026 11:59:51 +0000",
+      "published_utc": "2026-12-03T11:59:51+00:00",
+      "summary": "<p>An active ClickFix campaign that hides its delivery scripts on public blockchains. It targets Windows and macOS users through compromised legitimate websites, including the small-business site 4cprocessing[.]com. Each time a page loads, it queries a smart contract on the BNB Smart Chain testnet through eth_call requests. It rotates through several public RPC nodes, so blocking [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-captcha-checks/\">Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212283",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fake-captcha-checks",
+      "content_hash": "8b2c796d9126b8f98f0eef53077c49f0ac8d0b63368166ff1f0d15e77d21289d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8b2c796d9126b8f98f0eef53077c49f0ac8d0b63368166ff1f0d15e77d21289d",
+        "FEEDBURNER": "8b2c796d9126b8f98f0eef53077c49f0ac8d0b63368166ff1f0d15e77d21289d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
+      "url": "https://cybersecuritynews.com/chinese-speaking-hackers/",
+      "published": "Thu, 03 Dec 2026 11:38:14 +0000",
+      "published_utc": "2026-12-03T11:38:14+00:00",
+      "summary": "<p>Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, and PhantomNet, let the attackers inspect compromised systems, run commands remotely, and collect files. On one system, investigators found evidence that the hackers tried to steal documentation for specialized [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/chinese-speaking-hackers/\">Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178352",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/chinese-speaking-hackers",
+      "content_hash": "05bd48ea9e66a8dfd2aae3f6ef208df2a2daa78f67abd41be2a38a36292c2285",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "05bd48ea9e66a8dfd2aae3f6ef208df2a2daa78f67abd41be2a38a36292c2285",
+        "FEEDBURNER": "05bd48ea9e66a8dfd2aae3f6ef208df2a2daa78f67abd41be2a38a36292c2285"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
+    },
+    {
+      "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
+      "url": "https://cybersecuritynews.com/european-commission-it-outage/",
+      "published": "Thu, 03 Dec 2026 11:05:57 +0000",
+      "published_utc": "2026-12-03T11:05:57+00:00",
+      "summary": "<p>The European Commission’s core internal IT systems went down on Thursday morning, December 3, leaving thousands of employees unable to work. Four EU officials told Euronews that key services were unavailable, including the Commission’s corporate virtual private network (VPN). It remains unclear whether the outage was caused by an internal IT problem, maintenance, or a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/european-commission-it-outage/\">European Commission IT Outage Leaves Thousands of Employees Unable to Work</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=178460",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/european-commission-it-outage",
+      "content_hash": "a69c408f93b2b74b718c7554b4ef7a8d632e91bdf42347f73e2b6f29573e0977",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a69c408f93b2b74b718c7554b4ef7a8d632e91bdf42347f73e2b6f29573e0977",
+        "FEEDBURNER": "a69c408f93b2b74b718c7554b4ef7a8d632e91bdf42347f73e2b6f29573e0977"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.802561+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.802557-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.802561+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.802557-05:00"
+    },
+    {
+      "title": "Hackers Plant Multiple Backdoors in Government Networks to Steal Files and Credentials",
+      "url": "https://gbhackers.com/government-networks-under-attacks/",
+      "published": "Thu, 03 Dec 2026 10:47:59 +0000",
+      "published_utc": "2026-12-03T10:47:59+00:00",
+      "summary": "<p>A Chinese-speaking threat cluster is chaining several modular backdoors (EAGERBEE, ShadowRelay and a rebuilt PhantomNet) to hold long-term access to networks in Russia and Belarus. Telemetry from dozens of infected hosts exposed a previously undocumented EAGERBEE plugin, named HiveMind. It has been in use since at least July 2024 and supports 49 main commands, or [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/government-networks-under-attacks/\">Hackers Plant Multiple Backdoors in Government Networks to Steal Files and Credentials</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=212211",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/government-networks-under-attacks",
+      "content_hash": "55958c5a7b366cedce573327840734a6c5c3678d3e232357c76c8bbb56186f71",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "55958c5a7b366cedce573327840734a6c5c3678d3e232357c76c8bbb56186f71",
+        "FEEDBURNER": "55958c5a7b366cedce573327840734a6c5c3678d3e232357c76c8bbb56186f71"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:44:59.057629+00:00",
+      "first_seen_local": "2026-12-03T13:44:59.057626-05:00",
+      "last_updated_utc": "2026-12-03T18:44:59.057629+00:00",
+      "last_updated_local": "2026-12-03T13:44:59.057626-05:00"
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "http://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "published": "Thu, 03 Dec 2026 09:33:45 +0000",
+      "published_utc": "2026-12-03T09:33:45+00:00",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9178842859130185462",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "content_hash": "cf173668c78da6118d554c550b738249e9ff2059be3ccf4832358c2a0a5d6509",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cf173668c78da6118d554c550b738249e9ff2059be3ccf4832358c2a0a5d6509",
+        "FEEDBURNER": "cf173668c78da6118d554c550b738249e9ff2059be3ccf4832358c2a0a5d6509"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "http://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "published": "Thu, 03 Dec 2026 08:56:46 +0000",
+      "published_utc": "2026-12-03T08:56:46+00:00",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\n\"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4264039829504993234",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "content_hash": "830fbe6e1dee8914c95e7929190dea22753a165eedff1473740abf5af90db2a9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "830fbe6e1dee8914c95e7929190dea22753a165eedff1473740abf5af90db2a9",
+        "FEEDBURNER": "830fbe6e1dee8914c95e7929190dea22753a165eedff1473740abf5af90db2a9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "url": "http://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "published": "Thu, 03 Dec 2026 07:03:36 +0000",
+      "published_utc": "2026-12-03T07:03:36+00:00",
+      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3035723768367912371",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "content_hash": "ea6918a760048fdc1b0086c6ac98b7b571755580ca8528a1bb2c7f5f5d0859f2",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ea6918a760048fdc1b0086c6ac98b7b571755580ca8528a1bb2c7f5f5d0859f2",
+        "FEEDBURNER": "ea6918a760048fdc1b0086c6ac98b7b571755580ca8528a1bb2c7f5f5d0859f2"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "http://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "published": "Thu, 03 Dec 2026 06:44:42 +0000",
+      "published_utc": "2026-12-03T06:44:42+00:00",
+      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6022539767098751386",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "content_hash": "e7b0d679433874eec5d8d48fa4542859a46efe4e78b2833ef1762fe5a19e0530",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e7b0d679433874eec5d8d48fa4542859a46efe4e78b2833ef1762fe5a19e0530",
+        "FEEDBURNER": "e7b0d679433874eec5d8d48fa4542859a46efe4e78b2833ef1762fe5a19e0530"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
+    },
+    {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "url": "http://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "published": "Thu, 03 Dec 2026 05:44:47 +0000",
+      "published_utc": "2026-12-03T05:44:47+00:00",
+      "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.\n\nThe activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5439840701017291167",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "content_hash": "ef90e595eea5c93b56b25a9426885cb6e4efe575037c8e158d76b7225c43b51f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ef90e595eea5c93b56b25a9426885cb6e4efe575037c8e158d76b7225c43b51f",
+        "FEEDBURNER": "ef90e595eea5c93b56b25a9426885cb6e4efe575037c8e158d76b7225c43b51f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-03T18:45:04.267302+00:00",
+      "first_seen_local": "2026-12-03T13:45:04.267299-05:00",
+      "last_updated_utc": "2026-12-03T18:45:04.267302+00:00",
+      "last_updated_local": "2026-12-03T13:45:04.267299-05:00"
     }
   ]
 }

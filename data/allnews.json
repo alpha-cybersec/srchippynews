@@ -1,266 +1,177 @@
 {
-  "generated_at_utc": "2026-12-05T10:31:41.304325+00:00",
-  "generated_at_local": "2026-12-05T05:31:41.304331-05:00",
-  "article_count": 9,
-  "new_count": 9,
+  "generated_at_utc": "2026-12-05T18:54:38.398115+00:00",
+  "generated_at_local": "2026-12-05T13:54:38.398121-05:00",
+  "article_count": 6,
+  "new_count": 6,
   "updated_count": 0,
   "sources": {
-    "gbhackers": 5,
     "cybersecuritynews": 2,
-    "thehackernews": 2
+    "thehackernews": 4
   },
   "articles": [
     {
-      "title": "Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks",
-      "url": "https://gbhackers.com/new-phantomnet-backdoor/",
-      "published": "Sat, 05 Dec 2026 08:46:10 +0000",
-      "published_utc": "2026-12-05T08:46:10+00:00",
-      "summary": "<p>Hackers deployed an updated PhantomNet backdoor in Russia’s HelloNet espionage campaign, using a WebAssembly loader to maintain access and modular plugins to execute commands and transfer files. Kaspersky researchers Anton Kargin and Konstantin Isakov identified the variant at fewer than ten Russian organizations, all in government, science, or education. Enterprise victims were confirmed in the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/new-phantomnet-backdoor/\">Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=212986",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/new-phantomnet-backdoor",
-      "content_hash": "65678d4973972d1f02d259cad9c978d9bc3f9826772c71cd52327b472a66ee26",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "65678d4973972d1f02d259cad9c978d9bc3f9826772c71cd52327b472a66ee26",
-        "FEEDBURNER": "65678d4973972d1f02d259cad9c978d9bc3f9826772c71cd52327b472a66ee26"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:35.861338+00:00",
-      "first_seen_local": "2026-12-05T05:31:35.861336-05:00",
-      "last_updated_utc": "2026-12-05T10:31:35.861338+00:00",
-      "last_updated_local": "2026-12-05T05:31:35.861336-05:00"
-    },
-    {
-      "title": "Hackers Use 1,075 YouTube Videos to Spread Malicious Chrome Extensions Targeting Roblox Players",
-      "url": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/",
-      "published": "Sat, 05 Dec 2026 08:08:38 +0000",
-      "published_utc": "2026-12-05T08:08:38+00:00",
-      "summary": "<p>A newly identified 1,075 YouTube videos promoting malicious Chrome extensions disguised as Roblox utilities. Published across 334 channels, the videos amassed 3.57 million views by November 23, 2026, a measure of campaign reach rather than confirmed infections. In a December 4 report, researcher Alexey Bukhteyev said the videos advertised multi-account managers, shaders, and tools for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/\">Hackers Use 1,075 YouTube Videos to Spread Malicious Chrome Extensions Targeting Roblox Players</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=212979",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/1075-youtube-videos-malicious-chrome-extensions",
-      "content_hash": "55e0b23dc1c889ddfe5f8b7b0975d5ff5e5b2ee9e769b9a763219135370a4920",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "55e0b23dc1c889ddfe5f8b7b0975d5ff5e5b2ee9e769b9a763219135370a4920",
-        "FEEDBURNER": "55e0b23dc1c889ddfe5f8b7b0975d5ff5e5b2ee9e769b9a763219135370a4920"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:35.861338+00:00",
-      "first_seen_local": "2026-12-05T05:31:35.861336-05:00",
-      "last_updated_utc": "2026-12-05T10:31:35.861338+00:00",
-      "last_updated_local": "2026-12-05T05:31:35.861336-05:00"
-    },
-    {
-      "title": "AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks",
-      "url": "https://gbhackers.com/aws-launches-open-source-credential-daemon/",
-      "published": "Sat, 05 Dec 2026 07:47:30 +0000",
-      "published_utc": "2026-12-05T07:47:30+00:00",
-      "summary": "<p>Amazon Web Services released AWS Credential Daemon (credsd) on December 4, 2026, to protect cloud credentials on developer workstations. Licensed under Apache 2.0, the daemon encrypts long-lived secrets at rest, refreshes sign-in sessions in the background, and issues short-lived AWS credentials on demand without returning the underlying secrets. AWS Command Line Interface integration is in [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/aws-launches-open-source-credential-daemon/\">AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=212971",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/aws-launches-open-source-credential-daemon",
-      "content_hash": "4dd255bb948ec59c0712d8aa593dee46050015acd5add7e3c96bb4da593b486a",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "4dd255bb948ec59c0712d8aa593dee46050015acd5add7e3c96bb4da593b486a",
-        "FEEDBURNER": "4dd255bb948ec59c0712d8aa593dee46050015acd5add7e3c96bb4da593b486a"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:35.861338+00:00",
-      "first_seen_local": "2026-12-05T05:31:35.861336-05:00",
-      "last_updated_utc": "2026-12-05T10:31:35.861338+00:00",
-      "last_updated_local": "2026-12-05T05:31:35.861336-05:00"
-    },
-    {
-      "title": "Microsoft Edge to Introduce Merkle Tree Certificates for Post-Quantum Authentication",
-      "url": "https://gbhackers.com/microsoft-edge-merkle-tree-certificates/",
-      "published": "Sat, 05 Dec 2026 07:30:44 +0000",
-      "published_utc": "2026-12-05T07:30:44+00:00",
-      "summary": "<p>Microsoft plans to introduce Merkle Tree Certificates (MTCs) in Edge in early 2027, bringing post-quantum server authentication to HTTPS. In its December 4 announcement, the Edge team also set a March 15, 2027 deadline to stop trusting certificate chains containing a certification authority (CA) certificate with an ECDSA P-256 public key. Edge will display a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-edge-merkle-tree-certificates/\">Microsoft Edge to Introduce Merkle Tree Certificates for Post-Quantum Authentication</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=212965",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/microsoft-edge-merkle-tree-certificates",
-      "content_hash": "7a104db1a205ef0fe331ff7aae770897e1657b8b6e668121c6caa937dda9cbd9",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "7a104db1a205ef0fe331ff7aae770897e1657b8b6e668121c6caa937dda9cbd9",
-        "FEEDBURNER": "7a104db1a205ef0fe331ff7aae770897e1657b8b6e668121c6caa937dda9cbd9"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:35.861338+00:00",
-      "first_seen_local": "2026-12-05T05:31:35.861336-05:00",
-      "last_updated_utc": "2026-12-05T10:31:35.861338+00:00",
-      "last_updated_local": "2026-12-05T05:31:35.861336-05:00"
-    },
-    {
-      "title": "Hackers Exploit GeoVision Camera Software to Deploy XMRig Cryptominer on Windows Systems",
-      "url": "https://gbhackers.com/exploit-geovision-camera-software/",
-      "published": "Sat, 05 Dec 2026 07:07:14 +0000",
-      "published_utc": "2026-12-05T07:07:14+00:00",
-      "summary": "<p>Attackers abused internet-exposed GeoVision camera management software to execute commands on Windows hosts, tamper with Microsoft Defender, and deploy the XMRig cryptominer. Huntress reported malicious activity across 10 customer accounts covering 13 organizations in multiple industries, with most incidents occurring from November 8 through November 10, 2026. Investigators traced execution to GeoStartupAgentService.exe, which spawned malicious [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/exploit-geovision-camera-software/\">Hackers Exploit GeoVision Camera Software to Deploy XMRig Cryptominer on Windows Systems</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=212959",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/exploit-geovision-camera-software",
-      "content_hash": "272140b713418593d3ee27672c9cc7107180f4756518311d040fb7a3c3b32feb",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "272140b713418593d3ee27672c9cc7107180f4756518311d040fb7a3c3b32feb",
-        "FEEDBURNER": "272140b713418593d3ee27672c9cc7107180f4756518311d040fb7a3c3b32feb"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:35.861338+00:00",
-      "first_seen_local": "2026-12-05T05:31:35.861336-05:00",
-      "last_updated_utc": "2026-12-05T10:31:35.861338+00:00",
-      "last_updated_local": "2026-12-05T05:31:35.861336-05:00"
-    },
-    {
-      "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
-      "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
-      "published": "Sat, 05 Dec 2026 06:47:40 +0000",
-      "published_utc": "2026-12-05T06:47:40+00:00",
-      "summary": "<p>The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break. In a Dec. 3 statement, the agency said it would soon publish a tighter phaseout schedule and urged public and private organizations to move their highest-risk systems to post-quantum cryptography first. NIST [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/\">NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=179192",
+      "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
+      "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
+      "published": "Sat, 05 Dec 2026 18:25:15 +0000",
+      "published_utc": "2026-12-05T18:25:15+00:00",
+      "summary": "<p>OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed in the underlying mathematics, rather than being introduced by a software update. They said the findings do not pose an [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/\">OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=179420",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/nist-quantum-vulnerable-encryption",
-      "content_hash": "430bd8b87ee612005b2af8ee98c20a319685d2084b2bbc9493d96a1e3a92b5c1",
+      "article_key": "cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses",
+      "content_hash": "beec0e0f843efaca633f0d5a02624a07497b4d2105207a9202bb822354755426",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "beec0e0f843efaca633f0d5a02624a07497b4d2105207a9202bb822354755426"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-05T18:54:33.493205+00:00",
+      "first_seen_local": "2026-12-05T13:54:33.493197-05:00",
+      "last_updated_utc": "2026-12-05T18:54:33.493205+00:00",
+      "last_updated_local": "2026-12-05T13:54:33.493197-05:00"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "http://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "Sat, 05 Dec 2026 18:12:30 +0000",
+      "published_utc": "2026-12-05T18:12:30+00:00",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.\n\n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8717890069873052366",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "content_hash": "db869d31a216cbf495777421869391a909d788d4f8526979d8cecf44291c34ab",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "db869d31a216cbf495777421869391a909d788d4f8526979d8cecf44291c34ab"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-05T18:54:38.394699+00:00",
+      "first_seen_local": "2026-12-05T13:54:38.394698-05:00",
+      "last_updated_utc": "2026-12-05T18:54:38.394699+00:00",
+      "last_updated_local": "2026-12-05T13:54:38.394698-05:00"
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "http://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "Sat, 05 Dec 2026 17:28:53 +0000",
+      "published_utc": "2026-12-05T17:28:53+00:00",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1586567379930964583",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "content_hash": "7173b9f581385dc5c6c2e50095644b414a38c2a02a356f3c8150861cfa211245",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "430bd8b87ee612005b2af8ee98c20a319685d2084b2bbc9493d96a1e3a92b5c1",
-        "FEEDBURNER": "430bd8b87ee612005b2af8ee98c20a319685d2084b2bbc9493d96a1e3a92b5c1"
+        "ORIGINAL": "7173b9f581385dc5c6c2e50095644b414a38c2a02a356f3c8150861cfa211245",
+        "FEEDBURNER": "7173b9f581385dc5c6c2e50095644b414a38c2a02a356f3c8150861cfa211245"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:36.385107+00:00",
-      "first_seen_local": "2026-12-05T05:31:36.385104-05:00",
-      "last_updated_utc": "2026-12-05T10:31:36.385107+00:00",
-      "last_updated_local": "2026-12-05T05:31:36.385104-05:00"
+      "first_seen_utc": "2026-12-05T18:54:38.394699+00:00",
+      "first_seen_local": "2026-12-05T13:54:38.394698-05:00",
+      "last_updated_utc": "2026-12-05T18:54:38.394699+00:00",
+      "last_updated_local": "2026-12-05T13:54:38.394698-05:00"
     },
     {
-      "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
-      "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
-      "published": "Sat, 05 Dec 2026 06:30:10 +0000",
-      "published_utc": "2026-12-05T06:30:10+00:00",
-      "summary": "<p>The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations. CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, 2026, setting a December 7 remediation deadline for federal agencies covered by its requirements. The entry also requires forensic [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/\">CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=179319",
+      "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+      "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+      "published": "Sat, 05 Dec 2026 11:52:13 +0000",
+      "published_utc": "2026-12-05T11:52:13+00:00",
+      "summary": "<p>Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent. Security firm watchTowr detected exploitation attempts on December 3, 2026, through its Attacker Eye network of decoy systems. Those observations [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/teamcity-vulnerability-exploited/\">Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=179361",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability",
-      "content_hash": "4f5889c0b4bc213fb0350dd277fb4985171eb0f3a4d35535dc50ea4abd653c49",
+      "article_key": "cybersecuritynews.com/teamcity-vulnerability-exploited",
+      "content_hash": "6ec3f7052a02f2f470b6820948fed92f5e37d6f834ee55091f60a39df553c8d0",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "4f5889c0b4bc213fb0350dd277fb4985171eb0f3a4d35535dc50ea4abd653c49",
-        "FEEDBURNER": "4f5889c0b4bc213fb0350dd277fb4985171eb0f3a4d35535dc50ea4abd653c49"
+        "ORIGINAL": "6ec3f7052a02f2f470b6820948fed92f5e37d6f834ee55091f60a39df553c8d0",
+        "FEEDBURNER": "6ec3f7052a02f2f470b6820948fed92f5e37d6f834ee55091f60a39df553c8d0"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:36.385107+00:00",
-      "first_seen_local": "2026-12-05T05:31:36.385104-05:00",
-      "last_updated_utc": "2026-12-05T10:31:36.385107+00:00",
-      "last_updated_local": "2026-12-05T05:31:36.385104-05:00"
+      "first_seen_utc": "2026-12-05T18:54:33.493205+00:00",
+      "first_seen_local": "2026-12-05T13:54:33.493197-05:00",
+      "last_updated_utc": "2026-12-05T18:54:33.493205+00:00",
+      "last_updated_local": "2026-12-05T13:54:33.493197-05:00"
     },
     {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "published": "Sat, 05 Dec 2026 05:55:22 +0000",
-      "published_utc": "2026-12-05T05:55:22+00:00",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.\n\nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-585395098880093428",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "http://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published": "Sat, 05 Dec 2026 11:16:48 +0000",
+      "published_utc": "2026-12-05T11:16:48+00:00",
+      "summary": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5471165744143281569",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "content_hash": "ffb3ed75455d04bd577fecb6ce5ce287e61d6bbfbfab80d9081827a9068ffb92",
+      "article_key": "thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "content_hash": "7477525b96a4e07cad1ce980f6f016db578b6af4245da9f8875125c1bcd8674b",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "ffb3ed75455d04bd577fecb6ce5ce287e61d6bbfbfab80d9081827a9068ffb92",
-        "FEEDBURNER": "ffb3ed75455d04bd577fecb6ce5ce287e61d6bbfbfab80d9081827a9068ffb92"
+        "ORIGINAL": "7477525b96a4e07cad1ce980f6f016db578b6af4245da9f8875125c1bcd8674b",
+        "FEEDBURNER": "7477525b96a4e07cad1ce980f6f016db578b6af4245da9f8875125c1bcd8674b"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:41.300292+00:00",
-      "first_seen_local": "2026-12-05T05:31:41.300290-05:00",
-      "last_updated_utc": "2026-12-05T10:31:41.300292+00:00",
-      "last_updated_local": "2026-12-05T05:31:41.300290-05:00"
+      "first_seen_utc": "2026-12-05T18:54:38.394699+00:00",
+      "first_seen_local": "2026-12-05T13:54:38.394698-05:00",
+      "last_updated_utc": "2026-12-05T18:54:38.394699+00:00",
+      "last_updated_local": "2026-12-05T13:54:38.394698-05:00"
     },
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "published": "Sat, 05 Dec 2026 05:51:09 +0000",
-      "published_utc": "2026-12-05T05:51:09+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-80325 (CVSS score: 9.3)",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6297593826452537624",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "published": "Sat, 05 Dec 2026 11:04:59 +0000",
+      "published_utc": "2026-12-05T11:04:59+00:00",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -\n\n\n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6785701914481705915",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "content_hash": "5f0213f4d57b0ad97c2fd877f4d7500034aa18022384b1153f02979d092c9481",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "content_hash": "777126bf1e96e98f703a5aa227b9dfce58ce57d8eb98403a2b3584c5e82ca868",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "5f0213f4d57b0ad97c2fd877f4d7500034aa18022384b1153f02979d092c9481",
-        "FEEDBURNER": "5f0213f4d57b0ad97c2fd877f4d7500034aa18022384b1153f02979d092c9481"
+        "ORIGINAL": "777126bf1e96e98f703a5aa227b9dfce58ce57d8eb98403a2b3584c5e82ca868",
+        "FEEDBURNER": "777126bf1e96e98f703a5aa227b9dfce58ce57d8eb98403a2b3584c5e82ca868"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-05T10:31:41.300292+00:00",
-      "first_seen_local": "2026-12-05T05:31:41.300290-05:00",
-      "last_updated_utc": "2026-12-05T10:31:41.300292+00:00",
-      "last_updated_local": "2026-12-05T05:31:41.300290-05:00"
+      "first_seen_utc": "2026-12-05T18:54:38.394699+00:00",
+      "first_seen_local": "2026-12-05T13:54:38.394698-05:00",
+      "last_updated_utc": "2026-12-05T18:54:38.394699+00:00",
+      "last_updated_local": "2026-12-05T13:54:38.394698-05:00"
     }
   ]
 }

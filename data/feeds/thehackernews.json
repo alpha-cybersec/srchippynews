@@ -10,8 +10,72 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 1,
+      "article_count": 9,
       "articles": [
+        {
+          "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+          "url": "http://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+          "published": "Tue, 08 Dec 2026 16:41:03 +0000",
+          "published_utc": "2026-12-08T16:41:03+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8423798042593978193"
+        },
+        {
+          "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+          "url": "http://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+          "published": "Tue, 08 Dec 2026 13:31:48 +0000",
+          "published_utc": "2026-12-08T13:31:48+00:00",
+          "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2275832019405584645"
+        },
+        {
+          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+          "url": "http://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+          "published": "Tue, 08 Dec 2026 12:50:20 +0000",
+          "published_utc": "2026-12-08T12:50:20+00:00",
+          "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-633412496536913677"
+        },
+        {
+          "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+          "url": "http://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+          "published": "Tue, 08 Dec 2026 11:39:46 +0000",
+          "published_utc": "2026-12-08T11:39:46+00:00",
+          "summary": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-263003993293559970"
+        },
+        {
+          "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+          "url": "http://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+          "published": "Tue, 08 Dec 2026 11:20:18 +0000",
+          "published_utc": "2026-12-08T11:20:18+00:00",
+          "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7404758831000419160"
+        },
+        {
+          "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+          "url": "http://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+          "published": "Tue, 08 Dec 2026 10:49:13 +0000",
+          "published_utc": "2026-12-08T10:49:13+00:00",
+          "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1579604540743085763"
+        },
+        {
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "url": "http://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "published": "Tue, 08 Dec 2026 08:48:17 +0000",
+          "published_utc": "2026-12-08T08:48:17+00:00",
+          "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.\n\nSo far, \"we have not identified evidence that",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8039225904534273125"
+        },
+        {
+          "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+          "url": "http://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+          "published": "Tue, 08 Dec 2026 07:44:42 +0000",
+          "published_utc": "2026-12-08T07:44:42+00:00",
+          "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8884186169185175615"
+        },
         {
           "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
           "url": "http://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
@@ -31,8 +95,81 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 0,
-      "articles": [],
+      "article_count": 9,
+      "articles": [
+        {
+          "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+          "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+          "published": "Tue, 08 Dec 2026 22:11:03 +0530",
+          "published_utc": "2026-12-08T16:41:03+00:00",
+          "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+          "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+        },
+        {
+          "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+          "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+          "published": "Tue, 08 Dec 2026 19:01:48 +0530",
+          "published_utc": "2026-12-08T13:31:48+00:00",
+          "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+          "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+        },
+        {
+          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+          "published": "Tue, 08 Dec 2026 18:20:20 +0530",
+          "published_utc": "2026-12-08T12:50:20+00:00",
+          "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+          "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+        },
+        {
+          "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+          "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+          "published": "Tue, 08 Dec 2026 17:09:46 +0530",
+          "published_utc": "2026-12-08T11:39:46+00:00",
+          "summary": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:",
+          "id": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+        },
+        {
+          "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+          "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+          "published": "Tue, 08 Dec 2026 16:50:18 +0530",
+          "published_utc": "2026-12-08T11:20:18+00:00",
+          "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+          "id": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+        },
+        {
+          "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+          "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+          "published": "Tue, 08 Dec 2026 16:19:13 +0530",
+          "published_utc": "2026-12-08T10:49:13+00:00",
+          "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+          "id": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+        },
+        {
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "published": "Tue, 08 Dec 2026 14:18:17 +0530",
+          "published_utc": "2026-12-08T08:48:17+00:00",
+          "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.\n\nSo far, \"we have not identified evidence that",
+          "id": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+        },
+        {
+          "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+          "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+          "published": "Tue, 08 Dec 2026 13:14:42 +0530",
+          "published_utc": "2026-12-08T07:44:42+00:00",
+          "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+          "id": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+        },
+        {
+          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+          "published": "Tue, 08 Dec 2026 11:40:57 +0530",
+          "published_utc": "2026-12-08T06:10:57+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
+          "id": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+        }
+      ],
       "error": ""
     }
   }

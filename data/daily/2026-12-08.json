@@ -1,12 +1,64 @@
 {
   "date": "2026-12-08",
-  "article_count": 38,
+  "article_count": 40,
   "sources": {
-    "cybersecuritynews": 17,
+    "cybersecuritynews": 19,
     "thehackernews": 9,
     "gbhackers": 12
   },
   "articles": [
+    {
+      "title": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+      "url": "https://cybersecuritynews.com/microsoft-teams-android-flaw/",
+      "published": "Wed, 09 Dec 2026 03:46:57 +0000",
+      "published_utc": "2026-12-09T03:46:57+00:00",
+      "summary": "<p>Microsoft patched a vulnerability in Teams for Android that could let a signed-in attacker steal another participant’s login tokens through an alert displayed during a meeting. The attacker needs permission to send messages in the meeting, and the target must tap the alert in the Android app. Simply joining a meeting or receiving the alert [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-teams-android-flaw/\">Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=180799",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/microsoft-teams-android-flaw",
+      "content_hash": "baf6848704e4aae1db11b7e5f6e55b0498ffbf0909ef912c6c42f6b2c722c0af",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "baf6848704e4aae1db11b7e5f6e55b0498ffbf0909ef912c6c42f6b2c722c0af"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-09T04:41:32.198716+00:00",
+      "first_seen_local": "2026-12-08T23:41:32.198713-05:00",
+      "last_updated_utc": "2026-12-09T04:41:32.198716+00:00",
+      "last_updated_local": "2026-12-08T23:41:32.198713-05:00"
+    },
+    {
+      "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+      "url": "https://cybersecuritynews.com/nemesiis-vulnerability/",
+      "published": "Wed, 09 Dec 2026 02:56:45 +0000",
+      "published_utc": "2026-12-09T02:56:45+00:00",
+      "summary": "<p>Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration left unchanged. In [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nemesiis-vulnerability/\">Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=180793",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/nemesiis-vulnerability",
+      "content_hash": "1e8c7eefe05bf0133006a8ccca4ca5ebab9e0253c6f2c480775670da7a9a1087",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1e8c7eefe05bf0133006a8ccca4ca5ebab9e0253c6f2c480775670da7a9a1087"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-09T04:41:32.198716+00:00",
+      "first_seen_local": "2026-12-08T23:41:32.198713-05:00",
+      "last_updated_utc": "2026-12-09T04:41:32.198716+00:00",
+      "last_updated_local": "2026-12-08T23:41:32.198713-05:00"
+    },
     {
       "title": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
       "url": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",

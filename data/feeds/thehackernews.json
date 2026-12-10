@@ -10,95 +10,39 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 11,
+      "article_count": 4,
       "articles": [
         {
-          "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-          "url": "http://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-          "published": "Wed, 09 Dec 2026 17:28:54 +0000",
-          "published_utc": "2026-12-09T17:28:54+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5240352855390857807"
+          "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+          "url": "http://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+          "published": "Thu, 10 Dec 2026 07:27:01 +0000",
+          "published_utc": "2026-12-10T07:27:01+00:00",
+          "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\n\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.\n\nThe Apache Software Foundation",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6710442510174356128"
         },
         {
-          "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-          "url": "http://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-          "published": "Wed, 09 Dec 2026 14:54:01 +0000",
-          "published_utc": "2026-12-09T14:54:01+00:00",
-          "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5588304174988616254"
+          "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+          "url": "http://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+          "published": "Thu, 10 Dec 2026 06:41:22 +0000",
+          "published_utc": "2026-12-10T06:41:22+00:00",
+          "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4800163023330146629"
         },
         {
-          "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-          "url": "http://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-          "published": "Wed, 09 Dec 2026 14:27:04 +0000",
-          "published_utc": "2026-12-09T14:27:04+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.\n\nThe malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3736745567504069014"
+          "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+          "url": "http://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+          "published": "Thu, 10 Dec 2026 06:25:53 +0000",
+          "published_utc": "2026-12-10T06:25:53+00:00",
+          "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8322885961337499268"
         },
         {
-          "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-          "url": "http://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-          "published": "Wed, 09 Dec 2026 12:40:00 +0000",
-          "published_utc": "2026-12-09T12:40:00+00:00",
-          "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.\n\nThe escape worked in gVisor's default configuration, and the last fix was shipped last week.\n\nOperators who run untrusted containers on gVisor",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5846984605537046008"
-        },
-        {
-          "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-          "url": "http://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-          "published": "Wed, 09 Dec 2026 11:30:00 +0000",
-          "published_utc": "2026-12-09T11:30:00+00:00",
-          "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1971949100447115889"
-        },
-        {
-          "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-          "url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-          "published": "Wed, 09 Dec 2026 11:26:24 +0000",
-          "published_utc": "2026-12-09T11:26:24+00:00",
-          "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2519528095144727900"
-        },
-        {
-          "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-          "url": "http://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-          "published": "Wed, 09 Dec 2026 11:07:42 +0000",
-          "published_utc": "2026-12-09T11:07:42+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-706147152023033391"
-        },
-        {
-          "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-          "url": "http://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-          "published": "Wed, 09 Dec 2026 07:04:21 +0000",
-          "published_utc": "2026-12-09T07:04:21+00:00",
-          "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7193495056261635743"
-        },
-        {
-          "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-          "url": "http://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-          "published": "Wed, 09 Dec 2026 06:42:54 +0000",
-          "published_utc": "2026-12-09T06:42:54+00:00",
-          "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7166651984380402500"
-        },
-        {
-          "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-          "url": "http://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-          "published": "Wed, 09 Dec 2026 06:22:36 +0000",
-          "published_utc": "2026-12-09T06:22:36+00:00",
-          "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7184813325130720437"
-        },
-        {
-          "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-          "url": "http://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-          "published": "Wed, 09 Dec 2026 06:22:09 +0000",
-          "published_utc": "2026-12-09T06:22:09+00:00",
-          "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8305182086293510829"
+          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+          "url": "http://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+          "published": "Thu, 10 Dec 2026 06:20:08 +0000",
+          "published_utc": "2026-12-10T06:20:08+00:00",
+          "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5143043399775923766"
         }
       ],
       "error": ""
@@ -111,95 +55,39 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 11,
+      "article_count": 4,
       "articles": [
         {
-          "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-          "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-          "published": "Wed, 09 Dec 2026 22:58:54 +0530",
-          "published_utc": "2026-12-09T17:28:54+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-          "id": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+          "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+          "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+          "published": "Thu, 10 Dec 2026 12:57:01 +0530",
+          "published_utc": "2026-12-10T07:27:01+00:00",
+          "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\n\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.\n\nThe Apache Software Foundation",
+          "id": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
         },
         {
-          "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-          "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-          "published": "Wed, 09 Dec 2026 20:24:01 +0530",
-          "published_utc": "2026-12-09T14:54:01+00:00",
-          "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
-          "id": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+          "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+          "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+          "published": "Thu, 10 Dec 2026 12:11:22 +0530",
+          "published_utc": "2026-12-10T06:41:22+00:00",
+          "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+          "id": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
         },
         {
-          "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-          "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-          "published": "Wed, 09 Dec 2026 19:57:04 +0530",
-          "published_utc": "2026-12-09T14:27:04+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.\n\nThe malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
-          "id": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+          "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+          "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+          "published": "Thu, 10 Dec 2026 11:55:53 +0530",
+          "published_utc": "2026-12-10T06:25:53+00:00",
+          "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+          "id": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
         },
         {
-          "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-          "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-          "published": "Wed, 09 Dec 2026 18:10:00 +0530",
-          "published_utc": "2026-12-09T12:40:00+00:00",
-          "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.\n\nThe escape worked in gVisor's default configuration, and the last fix was shipped last week.\n\nOperators who run untrusted containers on gVisor",
-          "id": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
-        },
-        {
-          "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-          "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-          "published": "Wed, 09 Dec 2026 17:00:00 +0530",
-          "published_utc": "2026-12-09T11:30:00+00:00",
-          "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
-          "id": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
-        },
-        {
-          "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-          "published": "Wed, 09 Dec 2026 16:56:24 +0530",
-          "published_utc": "2026-12-09T11:26:24+00:00",
-          "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-          "id": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
-        },
-        {
-          "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-          "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-          "published": "Wed, 09 Dec 2026 16:37:42 +0530",
-          "published_utc": "2026-12-09T11:07:42+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
-          "id": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
-        },
-        {
-          "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-          "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-          "published": "Wed, 09 Dec 2026 12:34:21 +0530",
-          "published_utc": "2026-12-09T07:04:21+00:00",
-          "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.\n\nMicrosoft fixed the flaw, tracked as",
-          "id": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
-        },
-        {
-          "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-          "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-          "published": "Wed, 09 Dec 2026 12:12:54 +0530",
-          "published_utc": "2026-12-09T06:42:54+00:00",
-          "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.\n\nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
-          "id": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-        },
-        {
-          "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-          "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-          "published": "Wed, 09 Dec 2026 11:52:36 +0530",
-          "published_utc": "2026-12-09T06:22:36+00:00",
-          "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-          "id": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
-        },
-        {
-          "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-          "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-          "published": "Wed, 09 Dec 2026 11:52:09 +0530",
-          "published_utc": "2026-12-09T06:22:09+00:00",
-          "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.\n\nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
-          "id": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+          "published": "Thu, 10 Dec 2026 11:50:08 +0530",
+          "published_utc": "2026-12-10T06:20:08+00:00",
+          "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+          "id": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
         }
       ],
       "error": ""

@@ -2,8 +2,120 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 72,
+  "article_count": 76,
   "articles": [
+    {
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "http://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "published": "Thu, 10 Dec 2026 07:27:01 +0000",
+      "published_utc": "2026-12-10T07:27:01+00:00",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.\n\nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.\n\nThe Apache Software Foundation",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6710442510174356128",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "content_hash": "1b7a00a73f4fe4622b5fb77b836b25d4d4d7f6319322a7764640224f828051f3",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1b7a00a73f4fe4622b5fb77b836b25d4d4d7f6319322a7764640224f828051f3",
+        "FEEDBURNER": "1b7a00a73f4fe4622b5fb77b836b25d4d4d7f6319322a7764640224f828051f3"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-10T08:12:05.048120+00:00",
+      "first_seen_local": "2026-12-10T03:12:05.048118-05:00",
+      "last_updated_utc": "2026-12-10T08:12:05.048120+00:00",
+      "last_updated_local": "2026-12-10T03:12:05.048118-05:00"
+    },
+    {
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "http://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "published": "Thu, 10 Dec 2026 06:41:22 +0000",
+      "published_utc": "2026-12-10T06:41:22+00:00",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.\n\nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4800163023330146629",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "content_hash": "21472891c5cd406d0bd88529e2d0bbbaac86837e4cb20b93c4209cd5bed9d632",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "21472891c5cd406d0bd88529e2d0bbbaac86837e4cb20b93c4209cd5bed9d632",
+        "FEEDBURNER": "21472891c5cd406d0bd88529e2d0bbbaac86837e4cb20b93c4209cd5bed9d632"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-10T08:12:05.048120+00:00",
+      "first_seen_local": "2026-12-10T03:12:05.048118-05:00",
+      "last_updated_utc": "2026-12-10T08:12:05.048120+00:00",
+      "last_updated_local": "2026-12-10T03:12:05.048118-05:00"
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "http://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "published": "Thu, 10 Dec 2026 06:25:53 +0000",
+      "published_utc": "2026-12-10T06:25:53+00:00",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.\n\n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8322885961337499268",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "content_hash": "8b2586eb3836393d7c51656d0991d433b50cb5e3de189f2a74415d353f8eab5f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8b2586eb3836393d7c51656d0991d433b50cb5e3de189f2a74415d353f8eab5f",
+        "FEEDBURNER": "8b2586eb3836393d7c51656d0991d433b50cb5e3de189f2a74415d353f8eab5f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-10T08:12:05.048120+00:00",
+      "first_seen_local": "2026-12-10T03:12:05.048118-05:00",
+      "last_updated_utc": "2026-12-10T08:12:05.048120+00:00",
+      "last_updated_local": "2026-12-10T03:12:05.048118-05:00"
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "published": "Thu, 10 Dec 2026 06:20:08 +0000",
+      "published_utc": "2026-12-10T06:20:08+00:00",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5143043399775923766",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "content_hash": "371dbb20eda1077a127fa9ba778f798290a8af35d138dfd998e4f6bd88543dbc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "371dbb20eda1077a127fa9ba778f798290a8af35d138dfd998e4f6bd88543dbc",
+        "FEEDBURNER": "371dbb20eda1077a127fa9ba778f798290a8af35d138dfd998e4f6bd88543dbc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-10T08:12:05.048120+00:00",
+      "first_seen_local": "2026-12-10T03:12:05.048118-05:00",
+      "last_updated_utc": "2026-12-10T08:12:05.048120+00:00",
+      "last_updated_local": "2026-12-10T03:12:05.048118-05:00"
+    },
     {
       "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
       "url": "http://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",

@@ -1,12 +1,696 @@
 {
   "date": "2026-12-10",
-  "article_count": 23,
+  "article_count": 48,
   "sources": {
-    "thehackernews": 4,
-    "cybersecuritynews": 8,
-    "gbhackers": 11
+    "thehackernews": 12,
+    "cybersecuritynews": 17,
+    "gbhackers": 19
   },
   "articles": [
+    {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "http://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "published": "Thu, 10 Dec 2026 18:44:25 +0000",
+      "published_utc": "2026-12-10T18:44:25+00:00",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3452949625640803093",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "content_hash": "b311000abb3d41892b7934190de00e8a148f00d260a375a0b165b3e955990a59",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b311000abb3d41892b7934190de00e8a148f00d260a375a0b165b3e955990a59"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "http://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "published": "Thu, 10 Dec 2026 18:18:28 +0000",
+      "published_utc": "2026-12-10T18:18:28+00:00",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.\n\n\"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9113201234033806477",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "content_hash": "2e95e220bdc7060a85ec2c391d617d09ff596dddb64dc4956462bdb32f647b96",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2e95e220bdc7060a85ec2c391d617d09ff596dddb64dc4956462bdb32f647b96"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "http://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "published": "Thu, 10 Dec 2026 18:07:02 +0000",
+      "published_utc": "2026-12-10T18:07:02+00:00",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.\n\nThere’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5433136778688821507",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "content_hash": "bbcdacfe47753bc78ccac3572e94debf3bc78ecf51d74090006efa2dd3b13d4c",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "bbcdacfe47753bc78ccac3572e94debf3bc78ecf51d74090006efa2dd3b13d4c"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "http://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "published": "Thu, 10 Dec 2026 17:43:18 +0000",
+      "published_utc": "2026-12-10T17:43:18+00:00",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4609833612541485411",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "content_hash": "1ee01575587f08cb1da48e76e6af73a82dfb14468a595f4aa83029288bd628c9",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1ee01575587f08cb1da48e76e6af73a82dfb14468a595f4aa83029288bd628c9"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "url": "http://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "published": "Thu, 10 Dec 2026 16:23:21 +0000",
+      "published_utc": "2026-12-10T16:23:21+00:00",
+      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.\n\nHis exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches.\n\nThe flaws sit in how the kernel handles network",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7023091108936610459",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "content_hash": "eb89718e221735644ee6c4533b5103a1cfef5d75534da25dc0d183caaf873f2d",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "eb89718e221735644ee6c4533b5103a1cfef5d75534da25dc0d183caaf873f2d"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication",
+      "url": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/",
+      "published": "Thu, 10 Dec 2026 16:09:47 +0000",
+      "published_utc": "2026-12-10T16:09:47+00:00",
+      "summary": "<p>Apache has fixed a critical HTTP/2 vulnerability that allows unauthenticated attackers to execute malicious code on servers running certain configurations. Named H2Oodwink and tracked as CVE-2026-137827, the flaw affects Apache HTTP Server versions 2.4.17 through 2.4.71. Apache released version 2.4.72 on December 9, 2026, to address the vulnerability, which requires HTTP/2 and specific hostname lookup [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/\">H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181815",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/h2oodwink-apache-http-2-flaw",
+      "content_hash": "05eb2925f42309dc3b3704caf865761fba70171fc93a841a2a9225610efe2e3e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "05eb2925f42309dc3b3704caf865761fba70171fc93a841a2a9225610efe2e3e",
+        "FEEDBURNER": "05eb2925f42309dc3b3704caf865761fba70171fc93a841a2a9225610efe2e3e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek’s Exploit Capabilities by Nearly 60%",
+      "url": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
+      "published": "Thu, 10 Dec 2026 15:16:09 +0000",
+      "published_utc": "2026-12-10T15:16:09+00:00",
+      "summary": "<p>MopMonk AI, an independent AI security research team, has released MopMonk-DS-1.0-Preview, a large language model built specifically for offensive security. Its focus is binary and web vulnerability exploitation. The model is built on DeepSeek-V4.1-Flash. On ExploitGym, one of the toughest end-to-end exploitation benchmarks available, it solved 211 of 869 real-world exploit targets, a 24.3% pass [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/\">MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek&#8217;s Exploit Capabilities by Nearly 60%</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181414",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit",
+      "content_hash": "b3c30ebb3348783f72d01de5105c9b8c220f75dbf89751bee7edd84a3299a724",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b3c30ebb3348783f72d01de5105c9b8c220f75dbf89751bee7edd84a3299a724",
+        "FEEDBURNER": "b3c30ebb3348783f72d01de5105c9b8c220f75dbf89751bee7edd84a3299a724"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
+      "url": "https://cybersecuritynews.com/nestle-data-breach/",
+      "published": "Thu, 10 Dec 2026 14:51:16 +0000",
+      "published_utc": "2026-12-10T14:51:16+00:00",
+      "summary": "<p>Nestlé confirmed on December 10 that unauthorized third parties accessed company data containing employee information and certain consumer and business partner records. The Swiss food and beverage giant said in its official breach disclosure that it took steps to contain the incident and hired outside cybersecurity specialists to help investigate. The company said it was [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-data-breach/\">Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181764",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/nestle-data-breach",
+      "content_hash": "4f829542e5f8a30ef3190df096c3a517eff3dc996ffdbf14c322c577cd92089c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "4f829542e5f8a30ef3190df096c3a517eff3dc996ffdbf14c322c577cd92089c",
+        "FEEDBURNER": "4f829542e5f8a30ef3190df096c3a517eff3dc996ffdbf14c322c577cd92089c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "published": "Thu, 10 Dec 2026 14:00:57 +0000",
+      "published_utc": "2026-12-10T14:00:57+00:00",
+      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.\n\nThe vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7088963630461699227",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "content_hash": "c10b2319f97b7b1c58a1eb863b2f2eb97aaafff09d9adb78fc76003ba7b0c43f",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c10b2319f97b7b1c58a1eb863b2f2eb97aaafff09d9adb78fc76003ba7b0c43f"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender",
+      "url": "https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/",
+      "published": "Thu, 10 Dec 2026 13:39:57 +0000",
+      "published_utc": "2026-12-10T13:39:57+00:00",
+      "summary": "<p>A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.  A sandbox connector can start the analysis [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/\">How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender </a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=180957",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender",
+      "content_hash": "69a685722c0b08d9f74119e2dae8d281786bda406864343420e5bbb600e4e361",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "69a685722c0b08d9f74119e2dae8d281786bda406864343420e5bbb600e4e361",
+        "FEEDBURNER": "69a685722c0b08d9f74119e2dae8d281786bda406864343420e5bbb600e4e361"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "Cloudflare 1.1.1.1 DNS Service to Stop Working in Belgium, Warns of Internet Access Disruptions",
+      "url": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
+      "published": "Thu, 10 Dec 2026 13:36:29 +0000",
+      "published_utc": "2026-12-10T13:36:29+00:00",
+      "summary": "<p>Cloudflare will stop serving its 1.1.1.1 public DNS resolver to users with IP addresses geolocated to Belgium on January 2, 2027. In its December 10 announcement, the company warned that websites and apps may stop loading for people and businesses that still depend on the resolver, even when their internet connection is working. The cutoff [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/\">Cloudflare 1.1.1.1 DNS Service to Stop Working in Belgium, Warns of Internet Access Disruptions</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181739",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working",
+      "content_hash": "e57d62152e1b780c4f616d169a253aa94878f65cf0cfbb93efeeeedbf80d5e67",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e57d62152e1b780c4f616d169a253aa94878f65cf0cfbb93efeeeedbf80d5e67",
+        "FEEDBURNER": "e57d62152e1b780c4f616d169a253aa94878f65cf0cfbb93efeeeedbf80d5e67"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login",
+      "url": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/",
+      "published": "Thu, 10 Dec 2026 13:30:25 +0000",
+      "published_utc": "2026-12-10T13:30:25+00:00",
+      "summary": "<p>Cisco has confirmed that attackers are exploiting a flaw in Cisco Secure Email Gateway that can let them run commands with root privileges without logging in. The company disclosed the vulnerability, tracked as CVE-2026-131530, on December 9, 2026. A fix is available through an update to the Anti-Spam engine, and Cisco says there is no [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/\">Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181526",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/cisco-email-gateway-flaw-exploited",
+      "content_hash": "06717adfd32032ba61ee2c116695a660a226ab93904dce0e1dc77aa996ab3b79",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "06717adfd32032ba61ee2c116695a660a226ab93904dce0e1dc77aa996ab3b79",
+        "FEEDBURNER": "06717adfd32032ba61ee2c116695a660a226ab93904dce0e1dc77aa996ab3b79"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild",
+      "url": "https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/",
+      "published": "Thu, 10 Dec 2026 13:04:06 +0000",
+      "published_utc": "2026-12-10T13:04:06+00:00",
+      "summary": "<p>Cisco has confirmed active exploitation of CVE-2026-131530, a code injection vulnerability in the Cisco Secure Email Gateway&#8217;s Anti-Spam engine. This flaw allows an unauthenticated remote attacker to execute commands with root privileges on an affected appliance. Cisco disclosed the vulnerability on December 9, 2026, after its Product Security Incident Response Team became aware of the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/\">Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215031",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-cisco-secure-email-gateway-vulnerability",
+      "content_hash": "e87f0e0593ec1fef041966ec56826e494dd944b4defb0c38c1e46fe1f5d11773",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e87f0e0593ec1fef041966ec56826e494dd944b4defb0c38c1e46fe1f5d11773",
+        "FEEDBURNER": "e87f0e0593ec1fef041966ec56826e494dd944b4defb0c38c1e46fe1f5d11773"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "JANET#LEDGER Hackers Use Fake Bank Statements to Hide VIP Keylogger From Windows Security Scans",
+      "url": "https://gbhackers.com/vip-keylogger-deployment/",
+      "published": "Thu, 10 Dec 2026 11:47:00 +0000",
+      "published_utc": "2026-12-10T11:47:00+00:00",
+      "summary": "<p>A phishing campaign that impersonates Halkbank is delivering a VIP Keylogger through an unusual chain of Janet and Lua components. The email claims to come from a Halkbank e-statement mailbox but was sent from the raw IP 36.255.97.185. That IP has no reverse DNS and no recorded SPF, DKIM or DMARC pass. The message is [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/vip-keylogger-deployment/\">JANET#LEDGER Hackers Use Fake Bank Statements to Hide VIP Keylogger From Windows Security Scans</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215007",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/vip-keylogger-deployment",
+      "content_hash": "b11087a40606268b082286ef6339b1ea749c3a9e53ede8979cc1d00b4e7c2546",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b11087a40606268b082286ef6339b1ea749c3a9e53ede8979cc1d00b4e7c2546",
+        "FEEDBURNER": "b11087a40606268b082286ef6339b1ea749c3a9e53ede8979cc1d00b4e7c2546"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "Hackers Turn Legitimate Drupal Website Into Microsoft 365 Phishing Trap in Just Minutes",
+      "url": "https://gbhackers.com/microsoft-365-phishing-trap/",
+      "published": "Thu, 10 Dec 2026 11:19:40 +0000",
+      "published_utc": "2026-12-10T11:19:40+00:00",
+      "summary": "<p>Attackers with a valid Drupal administrator login turned a victim&#8217;s own website into a Microsoft 365 adversary-in-the-middle (AiTM) phishing page in about eight and a half minutes. Before logging in, the attacker scanned the site from three IP addresses. 185.158.138[.]61 sent 14,197 requests across more than 5,000 paths. 176.62.228[.]75 later logged in, and 87.249.157[.]194 probed [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-365-phishing-trap/\">Hackers Turn Legitimate Drupal Website Into Microsoft 365 Phishing Trap in Just Minutes</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=214974",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/microsoft-365-phishing-trap",
+      "content_hash": "1be45ad232cf7903462f85bceaf58c5d5ffa5b8512b4add90fa1665cc537e385",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1be45ad232cf7903462f85bceaf58c5d5ffa5b8512b4add90fa1665cc537e385",
+        "FEEDBURNER": "1be45ad232cf7903462f85bceaf58c5d5ffa5b8512b4add90fa1665cc537e385"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "url": "http://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "published": "Thu, 10 Dec 2026 11:19:29 +0000",
+      "published_utc": "2026-12-10T11:19:29+00:00",
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.\n\nBut this time, it could be an attacker.\n\nHow would your team tell the difference?\n\nIn Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4775894293395393775",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "content_hash": "5bb8f868d8660a9647cf0366d3e01d81744556db54d46ed3d5b242c0e166987b",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5bb8f868d8660a9647cf0366d3e01d81744556db54d46ed3d5b242c0e166987b"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "Critical PaperCut NG/MF Vulnerabilities Allow Hackers to Execute Code and Steal Sensitive Data",
+      "url": "https://gbhackers.com/critical-papercut-ng-mf-vulnerabilities/",
+      "published": "Thu, 10 Dec 2026 11:07:23 +0000",
+      "published_utc": "2026-12-10T11:07:23+00:00",
+      "summary": "<p>PaperCut has disclosed eight vulnerabilities in its NG and MF print management software, including three critical flaws. These vulnerabilities could potentially expose sensitive data or allow attackers to execute code with elevated privileges on Windows workstations. Fixes are available, and the company said it is not aware of any active exploitation of the newly disclosed [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-papercut-ng-mf-vulnerabilities/\">Critical PaperCut NG/MF Vulnerabilities Allow Hackers to Execute Code and Steal Sensitive Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=214973",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-papercut-ng-mf-vulnerabilities",
+      "content_hash": "b2eba615d57b8ba5ec8f0b6f78c0d5d933ac8475b5d96be5108900a97e96531e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b2eba615d57b8ba5ec8f0b6f78c0d5d933ac8475b5d96be5108900a97e96531e",
+        "FEEDBURNER": "b2eba615d57b8ba5ec8f0b6f78c0d5d933ac8475b5d96be5108900a97e96531e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "14 Apache HTTP Server Vulnerabilities Could Let Hackers Execute Remote Code and Bypass Authentication",
+      "url": "https://gbhackers.com/14-apache-http-server-vulnerabilities/",
+      "published": "Thu, 10 Dec 2026 10:51:21 +0000",
+      "published_utc": "2026-12-10T10:51:21+00:00",
+      "summary": "<p>Apache HTTP Server 2.4.72 addresses 14 vulnerabilities, including two that could allow remote code execution and several that could let unauthenticated clients reach protected resources, according to the supplied release advisory. The advisory rates one flaw as critical, four as important, four as moderate, and five as low. The update follows Apache HTTP Server 2.4.71, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/14-apache-http-server-vulnerabilities/\">14 Apache HTTP Server Vulnerabilities Could Let Hackers Execute Remote Code and Bypass Authentication</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=214961",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/14-apache-http-server-vulnerabilities",
+      "content_hash": "c8a0a1d57baf6070cf036a1d4fd6bf5f05930d4c413c2996058ecfc14debf76f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c8a0a1d57baf6070cf036a1d4fd6bf5f05930d4c413c2996058ecfc14debf76f",
+        "FEEDBURNER": "c8a0a1d57baf6070cf036a1d4fd6bf5f05930d4c413c2996058ecfc14debf76f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "http://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "published": "Thu, 10 Dec 2026 10:45:54 +0000",
+      "published_utc": "2026-12-10T10:45:54+00:00",
+      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.\n\n\"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4741317853239006637",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "content_hash": "cedf531c1e19ce298805bd1f7fdd7f4f4093d60a6b679b39213a6bc5f905f904",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cedf531c1e19ce298805bd1f7fdd7f4f4093d60a6b679b39213a6bc5f905f904"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:37.837793+00:00",
+      "first_seen_local": "2026-12-10T20:56:37.837792-05:00",
+      "last_updated_utc": "2026-12-11T01:56:37.837793+00:00",
+      "last_updated_local": "2026-12-10T20:56:37.837792-05:00"
+    },
+    {
+      "title": "Hackers Use Cairn AI to Breach Government Systems and Exploit Zero-Day Vulnerability",
+      "url": "https://gbhackers.com/cairn-ai-cyberattacks/",
+      "published": "Thu, 10 Dec 2026 10:35:10 +0000",
+      "published_utc": "2026-12-10T10:35:10+00:00",
+      "summary": "<p>An unidentified Chinese-speaking threat actor used the open-source Cairn agentic offensive framework to compromise government systems and exploit a previously unknown vulnerability during a campaign targeting more than 50 organizations. Discovered in November 2026, the operation ran from September through November and primarily targeted Taiwan and Southeast Asia. Victims and reconnaissance targets spanned government, cryptocurrency, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cairn-ai-cyberattacks/\">Hackers Use Cairn AI to Breach Government Systems and Exploit Zero-Day Vulnerability</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=214898",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/cairn-ai-cyberattacks",
+      "content_hash": "26105fae4d8d3a0879ff0367e4c7babbab869c75d6c7594917e5ad7c5bce7413",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "26105fae4d8d3a0879ff0367e4c7babbab869c75d6c7594917e5ad7c5bce7413",
+        "FEEDBURNER": "26105fae4d8d3a0879ff0367e4c7babbab869c75d6c7594917e5ad7c5bce7413"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass",
+      "url": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/",
+      "published": "Thu, 10 Dec 2026 10:34:12 +0000",
+      "published_utc": "2026-12-10T10:34:12+00:00",
+      "summary": "<p>The Apache Software Foundation released Apache HTTP Server 2.4.72 on December 9, 2026, fixing 14 vulnerabilities that could enable remote code execution, expose client addresses through reverse DNS lookups, bypass authentication, or crash web server processes. The Apache HTTP Server advisory lists one critical, four important, four moderate, and five low-severity flaws, with exposure depending [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/\">Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181515",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/apache-http-server-discloses-14-flaws",
+      "content_hash": "8efe823fb8789bbbfdde3c742d85a4cfc5397ab0e2105c1442c23eca7334bcd6",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8efe823fb8789bbbfdde3c742d85a4cfc5397ab0e2105c1442c23eca7334bcd6",
+        "FEEDBURNER": "8efe823fb8789bbbfdde3c742d85a4cfc5397ab0e2105c1442c23eca7334bcd6"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "MongoDB Reports 40 Security Flaws Affecting Server Versions 7.0, 8.0, 8.3 and 9.0",
+      "url": "https://gbhackers.com/mongodb-reports-40-security-flaws/",
+      "published": "Thu, 10 Dec 2026 09:59:29 +0000",
+      "published_utc": "2026-12-10T09:59:29+00:00",
+      "summary": "<p>MongoDB has disclosed 40 security vulnerabilities affecting MongoDB Server branches 7.0, 8.0, 8.3, and 9.0. Four flaws score 8.7 under CVSS 4.0 and can disrupt database availability without requiring credentials. The MongoDB security alerts also describe authorization failures, exposure of authentication material, memory corruption, and unintended changes to stored data. The affected releases vary by [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/mongodb-reports-40-security-flaws/\">MongoDB Reports 40 Security Flaws Affecting Server Versions 7.0, 8.0, 8.3 and 9.0</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=214940",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/mongodb-reports-40-security-flaws",
+      "content_hash": "fbfe200daa8e84dbb803aae7f71e5d91114a9b5daa85890698b1cddadab719ab",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "fbfe200daa8e84dbb803aae7f71e5d91114a9b5daa85890698b1cddadab719ab",
+        "FEEDBURNER": "fbfe200daa8e84dbb803aae7f71e5d91114a9b5daa85890698b1cddadab719ab"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild",
+      "url": "https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/",
+      "published": "Thu, 10 Dec 2026 09:45:40 +0000",
+      "published_utc": "2026-12-10T09:45:40+00:00",
+      "summary": "<p>A serious authentication bypass vulnerability in the Fortinet FortiManager administrative interface has reportedly been exploited in the wild. The advisory, dated December 9, 2026, identifies this flaw as CVE-2026-147577 and assigns it a CVSS v3 score of 9.6. Although the same vulnerability also affects FortiAnalyzer, the advisory notes that exploitation has only been observed on [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/\">Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=214916",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-fortinet-fortimanager-vulnerability",
+      "content_hash": "fc995334bbf3b8fd567d4726f3720f858e9d066150e51aee8cbbf45d2f020e1f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "fc995334bbf3b8fd567d4726f3720f858e9d066150e51aee8cbbf45d2f020e1f",
+        "FEEDBURNER": "fc995334bbf3b8fd567d4726f3720f858e9d066150e51aee8cbbf45d2f020e1f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:31.755472+00:00",
+      "first_seen_local": "2026-12-10T20:56:31.755470-05:00",
+      "last_updated_utc": "2026-12-11T01:56:31.755472+00:00",
+      "last_updated_local": "2026-12-10T20:56:31.755470-05:00"
+    },
+    {
+      "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
+      "url": "https://cybersecuritynews.com/bunnings-data-breach/",
+      "published": "Thu, 10 Dec 2026 09:30:56 +0000",
+      "published_utc": "2026-12-10T09:30:56+00:00",
+      "summary": "<p>Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed. The exposed information included names, email addresses and, in some cases, phone numbers. The figure refers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/bunnings-data-breach/\">Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181457",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/bunnings-data-breach",
+      "content_hash": "eb3ee209be952cec2509ceb1909070d49631dc073fd77510e03bdd4b91a9a7ba",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "eb3ee209be952cec2509ceb1909070d49631dc073fd77510e03bdd4b91a9a7ba",
+        "FEEDBURNER": "eb3ee209be952cec2509ceb1909070d49631dc073fd77510e03bdd4b91a9a7ba"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
+    {
+      "title": "35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks",
+      "url": "https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/",
+      "published": "Thu, 10 Dec 2026 09:12:08 +0000",
+      "published_utc": "2026-12-10T09:12:08+00:00",
+      "summary": "<p>The Shadowserver Foundation found 34,836 internet-facing Microsoft Exchange Server instances vulnerable to an actively exploited zero-day in its December 8, 2026, scans. The United States accounted for about 8,000 unique IP addresses, followed by Germany with roughly 6,700. Microsoft has released emergency protection for the flaw, tracked as CVE-2026-145693, but says its December Exchange security [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/\">35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=181335",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day",
+      "content_hash": "c45c08b3423cc48ef665aa88e4163bb685809c0004577d5cc4b0a856de6ab0e5",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c45c08b3423cc48ef665aa88e4163bb685809c0004577d5cc4b0a856de6ab0e5",
+        "FEEDBURNER": "c45c08b3423cc48ef665aa88e4163bb685809c0004577d5cc4b0a856de6ab0e5"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T01:56:32.377516+00:00",
+      "first_seen_local": "2026-12-10T20:56:32.377514-05:00",
+      "last_updated_utc": "2026-12-11T01:56:32.377516+00:00",
+      "last_updated_local": "2026-12-10T20:56:32.377514-05:00"
+    },
     {
       "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
       "url": "http://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",

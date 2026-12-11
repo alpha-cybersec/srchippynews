@@ -1,0 +1,831 @@
+{
+  "date": "2026-12-11",
+  "article_count": 30,
+  "sources": {
+    "thehackernews": 10,
+    "cybersecuritynews": 10,
+    "gbhackers": 10
+  },
+  "articles": [
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "published": "Fri, 11 Dec 2026 16:41:37 +0000",
+      "published_utc": "2026-12-11T16:41:37+00:00",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5232527582545073944",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "content_hash": "662710f8dc9652e541d3b33295a10cf114439c52d36e781fd483fb6a8a4c79d8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "662710f8dc9652e541d3b33295a10cf114439c52d36e781fd483fb6a8a4c79d8",
+        "FEEDBURNER": "662710f8dc9652e541d3b33295a10cf114439c52d36e781fd483fb6a8a4c79d8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
+      "url": "https://cybersecuritynews.com/phantompulse-rat/",
+      "published": "Fri, 11 Dec 2026 16:08:55 +0000",
+      "published_utc": "2026-12-11T16:08:55+00:00",
+      "summary": "<p>PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/phantompulse-rat/\">PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182253",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/phantompulse-rat",
+      "content_hash": "3389b00caba16ed536b5879c0752a48135ade6788c3c70258f7e8b176fb90fb9",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "3389b00caba16ed536b5879c0752a48135ade6788c3c70258f7e8b176fb90fb9"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
+      "url": "https://cybersecuritynews.com/github-data-breach-customer/",
+      "published": "Fri, 11 Dec 2026 15:58:42 +0000",
+      "published_utc": "2026-12-11T15:58:42+00:00",
+      "summary": "<p>GitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details. GitHub said it found no evidence that the attacker accessed customer enterprises, organizations, repositories, or data stored in them. The information came from files GitHub [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/github-data-breach-customer/\">GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182366",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/github-data-breach-customer",
+      "content_hash": "527ace2ea7436fd380afe8ee60fd38dcf9fded14ed88c83b002d70d9032914ca",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "527ace2ea7436fd380afe8ee60fd38dcf9fded14ed88c83b002d70d9032914ca"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+      "url": "https://cybersecuritynews.com/powerful-spyware/",
+      "published": "Fri, 11 Dec 2026 15:42:12 +0000",
+      "published_utc": "2026-12-11T15:42:12+00:00",
+      "summary": "<p>Paragon spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 campaign for prime minister and in the months that followed. The commercial surveillance tool was configured to keep some functions running after the phone restarted or installed an iOS update, raising the possibility that its operator retained access for much [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/powerful-spyware/\">Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182264",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/powerful-spyware",
+      "content_hash": "d8d3aa4f672138fcd3c40b586d16f9d7caab5d1f1ce5c9376be5f0a4930cca37",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "d8d3aa4f672138fcd3c40b586d16f9d7caab5d1f1ce5c9376be5f0a4930cca37"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "http://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "published": "Fri, 11 Dec 2026 13:37:18 +0000",
+      "published_utc": "2026-12-11T13:37:18+00:00",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3630732855749667138",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "content_hash": "c9edc4eab6d12fbf3779f3329a326f55d82398935b8a9c47ec8a5c828b5be241",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c9edc4eab6d12fbf3779f3329a326f55d82398935b8a9c47ec8a5c828b5be241",
+        "FEEDBURNER": "c9edc4eab6d12fbf3779f3329a326f55d82398935b8a9c47ec8a5c828b5be241"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Paragon Spyware Hacks Thai Opposition Leader’s iPhone, Survives iOS Updates and Steals Messages",
+      "url": "https://gbhackers.com/thai-opposition-leaders-targeted/",
+      "published": "Fri, 11 Dec 2026 13:26:01 +0000",
+      "published_utc": "2026-12-11T13:26:01+00:00",
+      "summary": "<p>A high confidence that Paragon&#8217;s mercenary spyware repeatedly infected the iPhone of Natthaphong Ruengpanyawut, leader of Thailand&#8217;s opposition People&#8217;s Party. In its report published December 10, the lab said the implant was configured to persist across restarts and iOS updates. The attacks coincided with key moments in his 2026 campaign for Prime Minister. Natthaphong, a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/thai-opposition-leaders-targeted/\">Paragon Spyware Hacks Thai Opposition Leader&#8217;s iPhone, Survives iOS Updates and Steals Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215377",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/thai-opposition-leaders-targeted",
+      "content_hash": "178409e6db2b1f70e853b1ce9250ddcf999e5f7301a31a65066382336ee19fd8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "178409e6db2b1f70e853b1ce9250ddcf999e5f7301a31a65066382336ee19fd8",
+        "FEEDBURNER": "178409e6db2b1f70e853b1ce9250ddcf999e5f7301a31a65066382336ee19fd8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations",
+      "url": "https://cybersecuritynews.com/artex-ai/",
+      "published": "Fri, 11 Dec 2026 13:10:20 +0000",
+      "published_utc": "2026-12-11T13:10:20+00:00",
+      "summary": "<p>A China-linked hacking group has used the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries and territories, CrowdStrike said in a December 10 update. The group, tracked as VAPOR PANDA, went after government ministries, telecom providers, research organizations and companies in sectors such as defense, semiconductors and critical minerals. The figure [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-ai/\">CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182249",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/artex-ai",
+      "content_hash": "b1c8ee155f1cdc8be7d28b1b6e8b1f09ab4b05a307eb7ba14a6c55be0afe40bb",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "b1c8ee155f1cdc8be7d28b1b6e8b1f09ab4b05a307eb7ba14a6c55be0afe40bb"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+      "url": "https://cybersecuritynews.com/pgadmin-4/",
+      "published": "Fri, 11 Dec 2026 12:49:20 +0000",
+      "published_utc": "2026-12-11T12:49:20+00:00",
+      "summary": "<p>The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands. Other fixes address unauthorized SQL execution, missing multi-factor authentication checks, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pgadmin-4/\">pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182245",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/pgadmin-4",
+      "content_hash": "90a345720a70ed4cd85727d79aaba2eca5e1c1774b15cec93d4879b8ffa3ce0a",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "90a345720a70ed4cd85727d79aaba2eca5e1c1774b15cec93d4879b8ffa3ce0a"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+      "url": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+      "published": "Fri, 11 Dec 2026 12:42:06 +0000",
+      "published_utc": "2026-12-11T12:42:06+00:00",
+      "summary": "<p>Citrix disclosed two critical vulnerabilities in NetScaler Console and NetScaler Console Agent that could let attackers run code remotely, disrupt service, or gain root access. The flaws, tracked as CVE-2026-141122 and CVE-2026-141123, each carry a 9.4 CVSS v4.0 severity score. The Dec. 10 bulletin lists supported NetScaler Console 14.1 builds before 14.1-74.36 as affected and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/\">Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182198",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/critical-citrix-netscaler-console-flaws",
+      "content_hash": "47a00677f1be7a66e3c02ab8f273c5805cd0d7ad43a77231643da4ccb0b683d7",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "47a00677f1be7a66e3c02ab8f273c5805cd0d7ad43a77231643da4ccb0b683d7"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "http://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "published": "Fri, 11 Dec 2026 12:40:00 +0000",
+      "published_utc": "2026-12-11T12:40:00+00:00",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.\n\nThe investigation was part of a 202-minute assessment by Pentera",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2964636397498111442",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "content_hash": "284ac5523b1e99aeb5d6fd4a7954e685287293fd555db45d00e3ec30db3e6d1e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "284ac5523b1e99aeb5d6fd4a7954e685287293fd555db45d00e3ec30db3e6d1e",
+        "FEEDBURNER": "284ac5523b1e99aeb5d6fd4a7954e685287293fd555db45d00e3ec30db3e6d1e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "North Korean Hackers Use Malicious Git Projects to Steal Passwords and Crypto Wallets",
+      "url": "https://gbhackers.com/malicious-git-projects/",
+      "published": "Fri, 11 Dec 2026 12:35:33 +0000",
+      "published_utc": "2026-12-11T12:35:33+00:00",
+      "summary": "<p>A North Korean–linked operator is distributing fake job-test repositories in which a read-only command such as git status is enough to install a cross-platform stealer. The lure arrives as an archive, not a clone, because Git never transfers .git/config during cloning. The shipped .git folder assigns a clean filter named ltr to every file through [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-git-projects/\">North Korean Hackers Use Malicious Git Projects to Steal Passwords and Crypto Wallets</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215331",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/malicious-git-projects",
+      "content_hash": "cb63b320d8497c6bdc30da627af581ba452e5ce134e45ddc6ca92ea5d1f1100e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cb63b320d8497c6bdc30da627af581ba452e5ce134e45ddc6ca92ea5d1f1100e",
+        "FEEDBURNER": "cb63b320d8497c6bdc30da627af581ba452e5ce134e45ddc6ca92ea5d1f1100e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "http://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "published": "Fri, 11 Dec 2026 12:00:03 +0000",
+      "published_utc": "2026-12-11T12:00:03+00:00",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5178764807400938758",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "content_hash": "4040ab139ea251668f44f6fb88332040359acf4b8d1b45e7da790eee34c04562",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "4040ab139ea251668f44f6fb88332040359acf4b8d1b45e7da790eee34c04562",
+        "FEEDBURNER": "4040ab139ea251668f44f6fb88332040359acf4b8d1b45e7da790eee34c04562"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas",
+      "url": "https://cybersecuritynews.com/critical-border-control-flaws/",
+      "published": "Fri, 11 Dec 2026 11:25:59 +0000",
+      "published_utc": "2026-12-11T11:25:59+00:00",
+      "summary": "<p>Critical security flaws in passport, visa, and immigration systems across six countries exposed millions of application records and gave a security researcher access to tools reserved for border officials. In Ethiopia and Ghana, the researcher found that unauthorized users could change visa decisions. In Nigeria, the exposure extended beyond passport applications to passenger records, watchlists, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-border-control-flaws/\">Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182226",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/critical-border-control-flaws",
+      "content_hash": "1d51ecb5ad4856e03fa0263236fa194b38ca74ceffeacd48db33a13e621c4ab2",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "1d51ecb5ad4856e03fa0263236fa194b38ca74ceffeacd48db33a13e621c4ab2"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "‘God Mode’ API Flaws Exposed Millions of Passport and Visa Records Across Six Countries",
+      "url": "https://gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport/",
+      "published": "Fri, 11 Dec 2026 11:16:57 +0000",
+      "published_utc": "2026-12-11T11:16:57+00:00",
+      "summary": "<p>Security researcher Eaton disclosed vulnerabilities that exposed millions of passport, visa, and immigration records across Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Eaton presented the findings at Black Hat Europe in London on December 10, 2026, after more than a year of research and disclosure work. The researcher’s disclosure says all reported flaws have [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport/\">‘God Mode’ API Flaws Exposed Millions of Passport and Visa Records Across Six Countries</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215334",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport",
+      "content_hash": "05a4858a8500a598502e525e0cace7e0ae5619cff9505b6ef7ec66df2d30615e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "05a4858a8500a598502e525e0cace7e0ae5619cff9505b6ef7ec66df2d30615e",
+        "FEEDBURNER": "05a4858a8500a598502e525e0cace7e0ae5619cff9505b6ef7ec66df2d30615e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents",
+      "url": "https://cybersecuritynews.com/gitlab-ai-prompt-injection/",
+      "published": "Fri, 11 Dec 2026 10:57:50 +0000",
+      "published_utc": "2026-12-11T10:57:50+00:00",
+      "summary": "<p>GitLab began embedding hidden instructions for AI coding agents in issue and task pages with its 19.2 release in July 2026. The text does not appear when a developer opens an issue in a browser, but an agent that reads the underlying HTML can pick it up. The original wording told agents to read repository [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gitlab-ai-prompt-injection/\">GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182237",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/gitlab-ai-prompt-injection",
+      "content_hash": "98fb996311aa3826ed33f587887ea328a03ba80cf5444616829d014d66aa5bfc",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "98fb996311aa3826ed33f587887ea328a03ba80cf5444616829d014d66aa5bfc"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "Hackers Use Fake Customer Complaint Emails to Hijack Windows PCs and Steal Sensitive Data",
+      "url": "https://gbhackers.com/fake-customer-complaint-emails/",
+      "published": "Fri, 11 Dec 2026 10:26:40 +0000",
+      "published_utc": "2026-12-11T10:26:40+00:00",
+      "summary": "<p>An opportunistic phishing campaign that uses fake customer complaints to deliver PureHVNC, a commercial remote access trojan. The campaign ran in October and November 2026 and hit organizations in many countries and sectors. It relies on Nvalt, a newly identified Python-based remote monitoring and management (RMM) tool, as an intermediate downloader. The attached PDF shows [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-customer-complaint-emails/\">Hackers Use Fake Customer Complaint Emails to Hijack Windows PCs and Steal Sensitive Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215296",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fake-customer-complaint-emails",
+      "content_hash": "eff365940f79888b915362bad5367fa19d7444932bef51ca09679e4088743186",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "eff365940f79888b915362bad5367fa19d7444932bef51ca09679e4088743186",
+        "FEEDBURNER": "eff365940f79888b915362bad5367fa19d7444932bef51ca09679e4088743186"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "GitLab 19.2 Adds Hidden Prompt Injection Instructions to Every Self-Hosted Instance",
+      "url": "https://gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions/",
+      "published": "Fri, 11 Dec 2026 10:11:02 +0000",
+      "published_utc": "2026-12-11T10:11:02+00:00",
+      "summary": "<p>GitLab 19.2 introduced a hidden block of instructions on work item pages that can steer AI coding agents toward repository files and GitLab’s command-line tool. The block ships by default on self-managed instances and remains present when GitLab Duo is disabled, according to a December 10 report by Mubelotix. The researcher discovered it after a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions/\">GitLab 19.2 Adds Hidden Prompt Injection Instructions to Every Self-Hosted Instance</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215314",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions",
+      "content_hash": "8a17ff0bb13fe6ca545a99ece39a2c8e65d701e08365cfe0b23974ee99dfad94",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8a17ff0bb13fe6ca545a99ece39a2c8e65d701e08365cfe0b23974ee99dfad94",
+        "FEEDBURNER": "8a17ff0bb13fe6ca545a99ece39a2c8e65d701e08365cfe0b23974ee99dfad94"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates",
+      "url": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
+      "published": "Fri, 11 Dec 2026 09:53:22 +0000",
+      "published_utc": "2026-12-11T09:53:22+00:00",
+      "summary": "<p>Hackers have infected internet-facing Citrix NetScaler appliances with FLASHHILL, a bootkit that restores malicious access each time a device restarts and can survive routine firmware upgrades. The malware compromises the software that starts the appliance, allowing attackers to retain a foothold even after administrators install security updates or reset the configuration. The activity was linked [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/\">Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=182179",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-infect-citrix-netscaler-devices",
+      "content_hash": "c014d8d8bc10d2a063c496eab11eed78f6b50d1e28492de780b6d62072bbbc22",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "c014d8d8bc10d2a063c496eab11eed78f6b50d1e28492de780b6d62072bbbc22"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "http://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "published": "Fri, 11 Dec 2026 09:19:37 +0000",
+      "published_utc": "2026-12-11T09:19:37+00:00",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5182300536134598814",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "content_hash": "00f10328508879e84f88c74cdbd139bbb276cd974d3c5a54d5b18ac673ab87e8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "00f10328508879e84f88c74cdbd139bbb276cd974d3c5a54d5b18ac673ab87e8",
+        "FEEDBURNER": "00f10328508879e84f88c74cdbd139bbb276cd974d3c5a54d5b18ac673ab87e8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "New Lattice Malware Lets Hackers Take Remote Control of Windows PCs and Steal Passwords",
+      "url": "https://gbhackers.com/lattice-malware-attack/",
+      "published": "Fri, 11 Dec 2026 08:44:26 +0000",
+      "published_utc": "2026-12-11T08:44:26+00:00",
+      "summary": "<p>A previously undocumented Windows loader called Lattice is delivering remote access Trojans (RATs) to compromised PCs. Malwarebytes researchers say it lets attackers watch screens, copy files, and capture keystrokes. Lattice is written mainly in C and Go and arrives through several wrappers, including MSI, BAT, HTA, Deno and Node.js scripts. Comments in the source code [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/lattice-malware-attack/\">New Lattice Malware Lets Hackers Take Remote Control of Windows PCs and Steal Passwords</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215242",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/lattice-malware-attack",
+      "content_hash": "02cf53c16cb516d54edb615ac7c2b67b29a4a258ff0e4280887c0aa6fdc994e8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "02cf53c16cb516d54edb615ac7c2b67b29a4a258ff0e4280887c0aa6fdc994e8",
+        "FEEDBURNER": "02cf53c16cb516d54edb615ac7c2b67b29a4a258ff0e4280887c0aa6fdc994e8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "Critical Hikvision Vulnerabilities Allow Remote Command Execution Without Authentication",
+      "url": "https://gbhackers.com/critical-hikvision-vulnerabilities/",
+      "published": "Fri, 11 Dec 2026 08:38:49 +0000",
+      "published_utc": "2026-12-11T08:38:49+00:00",
+      "summary": "<p>Hikvision disclosed four vulnerabilities in HikCentral Professional, including a critical flaw that enables remote attackers to execute arbitrary commands without authentication. Another access control issue can grant administrative permissions without requiring a login. The Hikvision Security Response Center detailed these issues in advisory HSRC-202612-01 and recommended that customers obtain patches. Critical Hikvision Vulnerabilities The unauthenticated [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-hikvision-vulnerabilities/\">Critical Hikvision Vulnerabilities Allow Remote Command Execution Without Authentication</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215272",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-hikvision-vulnerabilities",
+      "content_hash": "f128b1856a9ef8c4f0c13595d382e58b619901ba7a6fe892b757a7d2cddbf714",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f128b1856a9ef8c4f0c13595d382e58b619901ba7a6fe892b757a7d2cddbf714",
+        "FEEDBURNER": "f128b1856a9ef8c4f0c13595d382e58b619901ba7a6fe892b757a7d2cddbf714"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
+      "url": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/",
+      "published": "Fri, 11 Dec 2026 08:27:26 +0000",
+      "published_utc": "2026-12-11T08:27:26+00:00",
+      "summary": "<p>The pgAdmin Development Team released version 9.20 of pgAdmin 4 on December 10, 2026. This update addresses 14 vulnerabilities in the open-source graphical management tool for PostgreSQL, identified as CVE-2026-145782 through CVE-2026-145795. These vulnerabilities could allow attackers to bypass authentication, access another user&#8217;s secrets, or execute operating system commands under certain conditions. In addition to [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/\">pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215257",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/pgadmin-4-discloses-14-vulnerabilities",
+      "content_hash": "c39a6842a070dbaeef89a760d4583f9747a3000300e7e28c70ba81aafc6c0f21",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c39a6842a070dbaeef89a760d4583f9747a3000300e7e28c70ba81aafc6c0f21",
+        "FEEDBURNER": "c39a6842a070dbaeef89a760d4583f9747a3000300e7e28c70ba81aafc6c0f21"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "published": "Fri, 11 Dec 2026 08:13:21 +0000",
+      "published_utc": "2026-12-11T08:13:21+00:00",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3227570249010167537",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "content_hash": "959a23345bc2c4fca9856fba5427a4a229d450b8a3929c5540d58a90f9ce0274",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "959a23345bc2c4fca9856fba5427a4a229d450b8a3929c5540d58a90f9ce0274",
+        "FEEDBURNER": "959a23345bc2c4fca9856fba5427a4a229d450b8a3929c5540d58a90f9ce0274"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "SOAR Tools for Startups: 10 Leading Options in 2027",
+      "url": "https://cybersecuritynews.com/soar-tools-for-startups-2027/",
+      "published": "Fri, 11 Dec 2026 07:42:54 +0000",
+      "published_utc": "2026-12-11T07:42:54+00:00",
+      "summary": "<p>Startups rarely think they need SOAR until the one person handling security is drowning in alerts from the EDR, the cloud console, and the identity provider, with no time to investigate any of them properly. Security orchestration, automation, and response is the answer: it automates the repetitive parts of incident response so a tiny team [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/soar-tools-for-startups-2027/\">SOAR Tools for Startups: 10 Leading Options in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=180478",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/soar-tools-for-startups-2027",
+      "content_hash": "b18fc46797bb5c3490bec2838f5d7c059dc5e9e090c325b45b9674fa0c6ceb30",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "b18fc46797bb5c3490bec2838f5d7c059dc5e9e090c325b45b9674fa0c6ceb30"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.729697+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.729695-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.729697+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.729695-05:00"
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "http://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "published": "Fri, 11 Dec 2026 07:19:57 +0000",
+      "published_utc": "2026-12-11T07:19:57+00:00",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5697064314352932326",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "content_hash": "c85476ff72e4783b474cea2b5cf992f387c3151149888003d224070438097cbb",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c85476ff72e4783b474cea2b5cf992f387c3151149888003d224070438097cbb",
+        "FEEDBURNER": "c85476ff72e4783b474cea2b5cf992f387c3151149888003d224070438097cbb"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "http://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "published": "Fri, 11 Dec 2026 07:06:30 +0000",
+      "published_utc": "2026-12-11T07:06:30+00:00",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4719424510054471660",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "content_hash": "a4e3215ec234db758cbfcffaa12fbabdb93e99e6385876488de216b41f096d09",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a4e3215ec234db758cbfcffaa12fbabdb93e99e6385876488de216b41f096d09",
+        "FEEDBURNER": "a4e3215ec234db758cbfcffaa12fbabdb93e99e6385876488de216b41f096d09"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Hackers Upgrade PhantomPulse Malware to Run Hidden PowerShell Commands on Windows",
+      "url": "https://gbhackers.com/phantompulse-malware-attack/",
+      "published": "Fri, 11 Dec 2026 07:05:50 +0000",
+      "published_utc": "2026-12-11T07:05:50+00:00",
+      "summary": "<p>The operators of PHANTOMPULSE, a Windows remote access trojan, have patched the flaw that let defenders hijack its command-and-control (C2) channel. They also added a PowerShell capability that runs inside the implant&#8217;s own process, so powershell.exe never appears in the process tree. Elastic Security Labs documented the changes after its earlier research exposed the weakness. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/phantompulse-malware-attack/\">Hackers Upgrade PhantomPulse Malware to Run Hidden PowerShell Commands on Windows</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215205",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/phantompulse-malware-attack",
+      "content_hash": "939de02740243e28ae9b5368171e50338ac58c3bfefc3dca26bfd5ec6b2ad35b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "939de02740243e28ae9b5368171e50338ac58c3bfefc3dca26bfd5ec6b2ad35b",
+        "FEEDBURNER": "939de02740243e28ae9b5368171e50338ac58c3bfefc3dca26bfd5ec6b2ad35b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "http://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "published": "Fri, 11 Dec 2026 06:35:13 +0000",
+      "published_utc": "2026-12-11T06:35:13+00:00",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.\n\nIt is also",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7422773266713869752",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "content_hash": "c5278c6df288220553ce467f7ca83d331738236bcdb0ff4ad23cbab726265849",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c5278c6df288220553ce467f7ca83d331738236bcdb0ff4ad23cbab726265849",
+        "FEEDBURNER": "c5278c6df288220553ce467f7ca83d331738236bcdb0ff4ad23cbab726265849"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "VAPOR PANDA Uses ARTEX AI to Automate Exploits, Steal Credentials, and Deploy Backdoors",
+      "url": "https://gbhackers.com/vapor-panda-cyberattacks/",
+      "published": "Fri, 11 Dec 2026 06:14:59 +0000",
+      "published_utc": "2026-12-11T06:14:59+00:00",
+      "summary": "<p>The China-nexus adversary VAPOR PANDA has widened its use of the ARTEX agentic offensive framework. It now targets about 290 organizations in nearly 60 countries and territories, which makes it one of the largest agentic framework campaigns to date. The original October 2026 report described activity starting October 17 against more than 200 organizations. That [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/vapor-panda-cyberattacks/\">VAPOR PANDA Uses ARTEX AI to Automate Exploits, Steal Credentials, and Deploy Backdoors</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=215159",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/vapor-panda-cyberattacks",
+      "content_hash": "62565a829bb63e8746126940527fd8367d39766359b9ea7065b5f13e36a8ee18",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "62565a829bb63e8746126940527fd8367d39766359b9ea7065b5f13e36a8ee18",
+        "FEEDBURNER": "62565a829bb63e8746126940527fd8367d39766359b9ea7065b5f13e36a8ee18"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:46.230360+00:00",
+      "first_seen_local": "2026-12-11T12:58:46.230357-05:00",
+      "last_updated_utc": "2026-12-11T17:58:46.230360+00:00",
+      "last_updated_local": "2026-12-11T12:58:46.230357-05:00"
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "http://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "published": "Fri, 11 Dec 2026 05:03:54 +0000",
+      "published_utc": "2026-12-11T05:03:54+00:00",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3511927009589993772",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "content_hash": "b16cb3d18521e21d22d58ede195ef71f9f1211433c98389b56d14db030d23fa6",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b16cb3d18521e21d22d58ede195ef71f9f1211433c98389b56d14db030d23fa6",
+        "FEEDBURNER": "b16cb3d18521e21d22d58ede195ef71f9f1211433c98389b56d14db030d23fa6"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    }
+  ]
+}

@@ -2,8 +2,288 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 84,
+  "article_count": 94,
   "articles": [
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "published": "Fri, 11 Dec 2026 16:41:37 +0000",
+      "published_utc": "2026-12-11T16:41:37+00:00",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5232527582545073944",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "content_hash": "662710f8dc9652e541d3b33295a10cf114439c52d36e781fd483fb6a8a4c79d8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "662710f8dc9652e541d3b33295a10cf114439c52d36e781fd483fb6a8a4c79d8",
+        "FEEDBURNER": "662710f8dc9652e541d3b33295a10cf114439c52d36e781fd483fb6a8a4c79d8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "http://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "published": "Fri, 11 Dec 2026 13:37:18 +0000",
+      "published_utc": "2026-12-11T13:37:18+00:00",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3630732855749667138",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "content_hash": "c9edc4eab6d12fbf3779f3329a326f55d82398935b8a9c47ec8a5c828b5be241",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c9edc4eab6d12fbf3779f3329a326f55d82398935b8a9c47ec8a5c828b5be241",
+        "FEEDBURNER": "c9edc4eab6d12fbf3779f3329a326f55d82398935b8a9c47ec8a5c828b5be241"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "http://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "published": "Fri, 11 Dec 2026 12:40:00 +0000",
+      "published_utc": "2026-12-11T12:40:00+00:00",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.\n\nThe investigation was part of a 202-minute assessment by Pentera",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2964636397498111442",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "content_hash": "284ac5523b1e99aeb5d6fd4a7954e685287293fd555db45d00e3ec30db3e6d1e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "284ac5523b1e99aeb5d6fd4a7954e685287293fd555db45d00e3ec30db3e6d1e",
+        "FEEDBURNER": "284ac5523b1e99aeb5d6fd4a7954e685287293fd555db45d00e3ec30db3e6d1e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "http://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "published": "Fri, 11 Dec 2026 12:00:03 +0000",
+      "published_utc": "2026-12-11T12:00:03+00:00",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5178764807400938758",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "content_hash": "4040ab139ea251668f44f6fb88332040359acf4b8d1b45e7da790eee34c04562",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "4040ab139ea251668f44f6fb88332040359acf4b8d1b45e7da790eee34c04562",
+        "FEEDBURNER": "4040ab139ea251668f44f6fb88332040359acf4b8d1b45e7da790eee34c04562"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "http://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "published": "Fri, 11 Dec 2026 09:19:37 +0000",
+      "published_utc": "2026-12-11T09:19:37+00:00",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5182300536134598814",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "content_hash": "00f10328508879e84f88c74cdbd139bbb276cd974d3c5a54d5b18ac673ab87e8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "00f10328508879e84f88c74cdbd139bbb276cd974d3c5a54d5b18ac673ab87e8",
+        "FEEDBURNER": "00f10328508879e84f88c74cdbd139bbb276cd974d3c5a54d5b18ac673ab87e8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "published": "Fri, 11 Dec 2026 08:13:21 +0000",
+      "published_utc": "2026-12-11T08:13:21+00:00",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3227570249010167537",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "content_hash": "959a23345bc2c4fca9856fba5427a4a229d450b8a3929c5540d58a90f9ce0274",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "959a23345bc2c4fca9856fba5427a4a229d450b8a3929c5540d58a90f9ce0274",
+        "FEEDBURNER": "959a23345bc2c4fca9856fba5427a4a229d450b8a3929c5540d58a90f9ce0274"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "http://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "published": "Fri, 11 Dec 2026 07:19:57 +0000",
+      "published_utc": "2026-12-11T07:19:57+00:00",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5697064314352932326",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "content_hash": "c85476ff72e4783b474cea2b5cf992f387c3151149888003d224070438097cbb",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c85476ff72e4783b474cea2b5cf992f387c3151149888003d224070438097cbb",
+        "FEEDBURNER": "c85476ff72e4783b474cea2b5cf992f387c3151149888003d224070438097cbb"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "http://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "published": "Fri, 11 Dec 2026 07:06:30 +0000",
+      "published_utc": "2026-12-11T07:06:30+00:00",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4719424510054471660",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "content_hash": "a4e3215ec234db758cbfcffaa12fbabdb93e99e6385876488de216b41f096d09",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a4e3215ec234db758cbfcffaa12fbabdb93e99e6385876488de216b41f096d09",
+        "FEEDBURNER": "a4e3215ec234db758cbfcffaa12fbabdb93e99e6385876488de216b41f096d09"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "http://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "published": "Fri, 11 Dec 2026 06:35:13 +0000",
+      "published_utc": "2026-12-11T06:35:13+00:00",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.\n\nIt is also",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7422773266713869752",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "content_hash": "c5278c6df288220553ce467f7ca83d331738236bcdb0ff4ad23cbab726265849",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c5278c6df288220553ce467f7ca83d331738236bcdb0ff4ad23cbab726265849",
+        "FEEDBURNER": "c5278c6df288220553ce467f7ca83d331738236bcdb0ff4ad23cbab726265849"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "http://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "published": "Fri, 11 Dec 2026 05:03:54 +0000",
+      "published_utc": "2026-12-11T05:03:54+00:00",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3511927009589993772",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "content_hash": "b16cb3d18521e21d22d58ede195ef71f9f1211433c98389b56d14db030d23fa6",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b16cb3d18521e21d22d58ede195ef71f9f1211433c98389b56d14db030d23fa6",
+        "FEEDBURNER": "b16cb3d18521e21d22d58ede195ef71f9f1211433c98389b56d14db030d23fa6"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-11T17:58:51.253213+00:00",
+      "first_seen_local": "2026-12-11T12:58:51.253212-05:00",
+      "last_updated_utc": "2026-12-11T17:58:51.253213+00:00",
+      "last_updated_local": "2026-12-11T12:58:51.253212-05:00"
+    },
     {
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
       "url": "http://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",

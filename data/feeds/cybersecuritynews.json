@@ -5,95 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "SUCCESS",
-      "http_status": 200,
+      "status": "FAILED",
+      "http_status": 202,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "feed_title": "Cyber Security News",
-      "article_count": 10,
-      "articles": [
-        {
-          "title": "H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication",
-          "url": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/",
-          "published": "Thu, 10 Dec 2026 16:09:47 +0000",
-          "published_utc": "2026-12-10T16:09:47+00:00",
-          "summary": "<p>Apache has fixed a critical HTTP/2 vulnerability that allows unauthenticated attackers to execute malicious code on servers running certain configurations. Named H2Oodwink and tracked as CVE-2026-137827, the flaw affects Apache HTTP Server versions 2.4.17 through 2.4.71. Apache released version 2.4.72 on December 9, 2026, to address the vulnerability, which requires HTTP/2 and specific hostname lookup [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/\">H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181815"
-        },
-        {
-          "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek’s Exploit Capabilities by Nearly 60%",
-          "url": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
-          "published": "Thu, 10 Dec 2026 15:16:09 +0000",
-          "published_utc": "2026-12-10T15:16:09+00:00",
-          "summary": "<p>MopMonk AI, an independent AI security research team, has released MopMonk-DS-1.0-Preview, a large language model built specifically for offensive security. Its focus is binary and web vulnerability exploitation. The model is built on DeepSeek-V4.1-Flash. On ExploitGym, one of the toughest end-to-end exploitation benchmarks available, it solved 211 of 869 real-world exploit targets, a 24.3% pass [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/\">MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek&#8217;s Exploit Capabilities by Nearly 60%</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181414"
-        },
-        {
-          "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
-          "url": "https://cybersecuritynews.com/nestle-data-breach/",
-          "published": "Thu, 10 Dec 2026 14:51:16 +0000",
-          "published_utc": "2026-12-10T14:51:16+00:00",
-          "summary": "<p>Nestlé confirmed on December 10 that unauthorized third parties accessed company data containing employee information and certain consumer and business partner records. The Swiss food and beverage giant said in its official breach disclosure that it took steps to contain the incident and hired outside cybersecurity specialists to help investigate. The company said it was [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-data-breach/\">Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181764"
-        },
-        {
-          "title": "How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender",
-          "url": "https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/",
-          "published": "Thu, 10 Dec 2026 13:39:57 +0000",
-          "published_utc": "2026-12-10T13:39:57+00:00",
-          "summary": "<p>A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.  A sandbox connector can start the analysis [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/\">How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender </a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=180957"
-        },
-        {
-          "title": "Cloudflare 1.1.1.1 DNS Service to Stop Working in Belgium, Warns of Internet Access Disruptions",
-          "url": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
-          "published": "Thu, 10 Dec 2026 13:36:29 +0000",
-          "published_utc": "2026-12-10T13:36:29+00:00",
-          "summary": "<p>Cloudflare will stop serving its 1.1.1.1 public DNS resolver to users with IP addresses geolocated to Belgium on January 2, 2027. In its December 10 announcement, the company warned that websites and apps may stop loading for people and businesses that still depend on the resolver, even when their internet connection is working. The cutoff [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/\">Cloudflare 1.1.1.1 DNS Service to Stop Working in Belgium, Warns of Internet Access Disruptions</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181739"
-        },
-        {
-          "title": "Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login",
-          "url": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/",
-          "published": "Thu, 10 Dec 2026 13:30:25 +0000",
-          "published_utc": "2026-12-10T13:30:25+00:00",
-          "summary": "<p>Cisco has confirmed that attackers are exploiting a flaw in Cisco Secure Email Gateway that can let them run commands with root privileges without logging in. The company disclosed the vulnerability, tracked as CVE-2026-131530, on December 9, 2026. A fix is available through an update to the Anti-Spam engine, and Cisco says there is no [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/\">Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181526"
-        },
-        {
-          "title": "Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass",
-          "url": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/",
-          "published": "Thu, 10 Dec 2026 10:34:12 +0000",
-          "published_utc": "2026-12-10T10:34:12+00:00",
-          "summary": "<p>The Apache Software Foundation released Apache HTTP Server 2.4.72 on December 9, 2026, fixing 14 vulnerabilities that could enable remote code execution, expose client addresses through reverse DNS lookups, bypass authentication, or crash web server processes. The Apache HTTP Server advisory lists one critical, four important, four moderate, and five low-severity flaws, with exposure depending [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/\">Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181515"
-        },
-        {
-          "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
-          "url": "https://cybersecuritynews.com/bunnings-data-breach/",
-          "published": "Thu, 10 Dec 2026 09:30:56 +0000",
-          "published_utc": "2026-12-10T09:30:56+00:00",
-          "summary": "<p>Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed. The exposed information included names, email addresses and, in some cases, phone numbers. The figure refers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/bunnings-data-breach/\">Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181457"
-        },
-        {
-          "title": "35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks",
-          "url": "https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/",
-          "published": "Thu, 10 Dec 2026 09:12:08 +0000",
-          "published_utc": "2026-12-10T09:12:08+00:00",
-          "summary": "<p>The Shadowserver Foundation found 34,836 internet-facing Microsoft Exchange Server instances vulnerable to an actively exploited zero-day in its December 8, 2026, scans. The United States accounted for about 8,000 unique IP addresses, followed by Germany with roughly 6,700. Microsoft has released emergency protection for the flaw, tracked as CVE-2026-145693, but says its December Exchange security [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/\">35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181335"
-        },
-        {
-          "title": "F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability",
-          "url": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/",
-          "published": "Thu, 10 Dec 2026 07:15:37 +0000",
-          "published_utc": "2026-12-10T07:15:37+00:00",
-          "summary": "<p>F5 has confirmed that attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager (APM). The vulnerability, tracked as CVE-2026-145717, allows a remote attacker to run code without signing in when APM is enabled and a Virtual Desktop Infrastructure (VDI) profile is configured. F5 disclosed the flaw on December 9, 2026, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/\">F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181241"
-        }
-      ],
-      "error": ""
+      "content_type": "text/html",
+      "feed_title": "",
+      "article_count": 0,
+      "articles": [],
+      "error": "HTTP 202"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -106,84 +25,84 @@
       "article_count": 10,
       "articles": [
         {
-          "title": "H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication",
-          "url": "https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/",
-          "published": "Thu, 10 Dec 2026 16:09:47 +0000",
-          "published_utc": "2026-12-10T16:09:47+00:00",
-          "summary": "<p>Apache has fixed a critical HTTP/2 vulnerability that allows unauthenticated attackers to execute malicious code on servers running certain configurations. Named H2Oodwink and tracked as CVE-2026-137827, the flaw affects Apache HTTP Server versions 2.4.17 through 2.4.71. Apache released version 2.4.72 on December 9, 2026, to address the vulnerability, which requires HTTP/2 and specific hostname lookup [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/h2oodwink-apache-http-2-flaw/\">H2Oodwink Apache HTTP/2 Flaw Lets Attackers Execute Malicious Code Without Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181815"
+          "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
+          "url": "https://cybersecuritynews.com/phantompulse-rat/",
+          "published": "Fri, 11 Dec 2026 16:08:55 +0000",
+          "published_utc": "2026-12-11T16:08:55+00:00",
+          "summary": "<p>PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/phantompulse-rat/\">PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182253"
         },
         {
-          "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek’s Exploit Capabilities by Nearly 60%",
-          "url": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
-          "published": "Thu, 10 Dec 2026 15:16:09 +0000",
-          "published_utc": "2026-12-10T15:16:09+00:00",
-          "summary": "<p>MopMonk AI, an independent AI security research team, has released MopMonk-DS-1.0-Preview, a large language model built specifically for offensive security. Its focus is binary and web vulnerability exploitation. The model is built on DeepSeek-V4.1-Flash. On ExploitGym, one of the toughest end-to-end exploitation benchmarks available, it solved 211 of 869 real-world exploit targets, a 24.3% pass [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/\">MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek&#8217;s Exploit Capabilities by Nearly 60%</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181414"
+          "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
+          "url": "https://cybersecuritynews.com/github-data-breach-customer/",
+          "published": "Fri, 11 Dec 2026 15:58:42 +0000",
+          "published_utc": "2026-12-11T15:58:42+00:00",
+          "summary": "<p>GitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details. GitHub said it found no evidence that the attacker accessed customer enterprises, organizations, repositories, or data stored in them. The information came from files GitHub [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/github-data-breach-customer/\">GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182366"
         },
         {
-          "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
-          "url": "https://cybersecuritynews.com/nestle-data-breach/",
-          "published": "Thu, 10 Dec 2026 14:51:16 +0000",
-          "published_utc": "2026-12-10T14:51:16+00:00",
-          "summary": "<p>Nestlé confirmed on December 10 that unauthorized third parties accessed company data containing employee information and certain consumer and business partner records. The Swiss food and beverage giant said in its official breach disclosure that it took steps to contain the incident and hired outside cybersecurity specialists to help investigate. The company said it was [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nestle-data-breach/\">Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181764"
+          "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+          "url": "https://cybersecuritynews.com/powerful-spyware/",
+          "published": "Fri, 11 Dec 2026 15:42:12 +0000",
+          "published_utc": "2026-12-11T15:42:12+00:00",
+          "summary": "<p>Paragon spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 campaign for prime minister and in the months that followed. The commercial surveillance tool was configured to keep some functions running after the phone restarted or installed an iOS update, raising the possibility that its operator retained access for much [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/powerful-spyware/\">Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182264"
         },
         {
-          "title": "How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender",
-          "url": "https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/",
-          "published": "Thu, 10 Dec 2026 13:39:57 +0000",
-          "published_utc": "2026-12-10T13:39:57+00:00",
-          "summary": "<p>A link that looks like a routine document share triggers an alert in Microsoft Defender. Tier 1 needs to find out where it leads and who might have reached the page. That can mean submitting the link in a separate sandbox, then copying the findings back into Defender.  A sandbox connector can start the analysis [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/how-soc-teams-can-go-from-phishing-alert-to-verdict-faster-in-microsoft-defender/\">How SOC Teams Can Go from Phishing Alert to Verdict Faster in Microsoft Defender </a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=180957"
+          "title": "CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations",
+          "url": "https://cybersecuritynews.com/artex-ai/",
+          "published": "Fri, 11 Dec 2026 13:10:20 +0000",
+          "published_utc": "2026-12-11T13:10:20+00:00",
+          "summary": "<p>A China-linked hacking group has used the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries and territories, CrowdStrike said in a December 10 update. The group, tracked as VAPOR PANDA, went after government ministries, telecom providers, research organizations and companies in sectors such as defense, semiconductors and critical minerals. The figure [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-ai/\">CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182249"
         },
         {
-          "title": "Cloudflare 1.1.1.1 DNS Service to Stop Working in Belgium, Warns of Internet Access Disruptions",
-          "url": "https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/",
-          "published": "Thu, 10 Dec 2026 13:36:29 +0000",
-          "published_utc": "2026-12-10T13:36:29+00:00",
-          "summary": "<p>Cloudflare will stop serving its 1.1.1.1 public DNS resolver to users with IP addresses geolocated to Belgium on January 2, 2027. In its December 10 announcement, the company warned that websites and apps may stop loading for people and businesses that still depend on the resolver, even when their internet connection is working. The cutoff [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cloudflare-1-1-1-1-dns-stop-working/\">Cloudflare 1.1.1.1 DNS Service to Stop Working in Belgium, Warns of Internet Access Disruptions</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181739"
+          "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+          "url": "https://cybersecuritynews.com/pgadmin-4/",
+          "published": "Fri, 11 Dec 2026 12:49:20 +0000",
+          "published_utc": "2026-12-11T12:49:20+00:00",
+          "summary": "<p>The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands. Other fixes address unauthorized SQL execution, missing multi-factor authentication checks, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pgadmin-4/\">pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182245"
         },
         {
-          "title": "Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login",
-          "url": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/",
-          "published": "Thu, 10 Dec 2026 13:30:25 +0000",
-          "published_utc": "2026-12-10T13:30:25+00:00",
-          "summary": "<p>Cisco has confirmed that attackers are exploiting a flaw in Cisco Secure Email Gateway that can let them run commands with root privileges without logging in. The company disclosed the vulnerability, tracked as CVE-2026-131530, on December 9, 2026. A fix is available through an update to the Anti-Spam engine, and Cisco says there is no [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/\">Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181526"
+          "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+          "url": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
+          "published": "Fri, 11 Dec 2026 12:42:06 +0000",
+          "published_utc": "2026-12-11T12:42:06+00:00",
+          "summary": "<p>Citrix disclosed two critical vulnerabilities in NetScaler Console and NetScaler Console Agent that could let attackers run code remotely, disrupt service, or gain root access. The flaws, tracked as CVE-2026-141122 and CVE-2026-141123, each carry a 9.4 CVSS v4.0 severity score. The Dec. 10 bulletin lists supported NetScaler Console 14.1 builds before 14.1-74.36 as affected and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/\">Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182198"
         },
         {
-          "title": "Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass",
-          "url": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/",
-          "published": "Thu, 10 Dec 2026 10:34:12 +0000",
-          "published_utc": "2026-12-10T10:34:12+00:00",
-          "summary": "<p>The Apache Software Foundation released Apache HTTP Server 2.4.72 on December 9, 2026, fixing 14 vulnerabilities that could enable remote code execution, expose client addresses through reverse DNS lookups, bypass authentication, or crash web server processes. The Apache HTTP Server advisory lists one critical, four important, four moderate, and five low-severity flaws, with exposure depending [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/\">Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181515"
+          "title": "Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas",
+          "url": "https://cybersecuritynews.com/critical-border-control-flaws/",
+          "published": "Fri, 11 Dec 2026 11:25:59 +0000",
+          "published_utc": "2026-12-11T11:25:59+00:00",
+          "summary": "<p>Critical security flaws in passport, visa, and immigration systems across six countries exposed millions of application records and gave a security researcher access to tools reserved for border officials. In Ethiopia and Ghana, the researcher found that unauthorized users could change visa decisions. In Nigeria, the exposure extended beyond passport applications to passenger records, watchlists, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-border-control-flaws/\">Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182226"
         },
         {
-          "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
-          "url": "https://cybersecuritynews.com/bunnings-data-breach/",
-          "published": "Thu, 10 Dec 2026 09:30:56 +0000",
-          "published_utc": "2026-12-10T09:30:56+00:00",
-          "summary": "<p>Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed. The exposed information included names, email addresses and, in some cases, phone numbers. The figure refers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/bunnings-data-breach/\">Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181457"
+          "title": "GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents",
+          "url": "https://cybersecuritynews.com/gitlab-ai-prompt-injection/",
+          "published": "Fri, 11 Dec 2026 10:57:50 +0000",
+          "published_utc": "2026-12-11T10:57:50+00:00",
+          "summary": "<p>GitLab began embedding hidden instructions for AI coding agents in issue and task pages with its 19.2 release in July 2026. The text does not appear when a developer opens an issue in a browser, but an agent that reads the underlying HTML can pick it up. The original wording told agents to read repository [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gitlab-ai-prompt-injection/\">GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182237"
         },
         {
-          "title": "35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks",
-          "url": "https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/",
-          "published": "Thu, 10 Dec 2026 09:12:08 +0000",
-          "published_utc": "2026-12-10T09:12:08+00:00",
-          "summary": "<p>The Shadowserver Foundation found 34,836 internet-facing Microsoft Exchange Server instances vulnerable to an actively exploited zero-day in its December 8, 2026, scans. The United States accounted for about 8,000 unique IP addresses, followed by Germany with roughly 6,700. Microsoft has released emergency protection for the flaw, tracked as CVE-2026-145693, but says its December Exchange security [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/35000-exchange-email-servers-open-to-zero-day/\">35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181335"
+          "title": "Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates",
+          "url": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
+          "published": "Fri, 11 Dec 2026 09:53:22 +0000",
+          "published_utc": "2026-12-11T09:53:22+00:00",
+          "summary": "<p>Hackers have infected internet-facing Citrix NetScaler appliances with FLASHHILL, a bootkit that restores malicious access each time a device restarts and can survive routine firmware upgrades. The malware compromises the software that starts the appliance, allowing attackers to retain a foothold even after administrators install security updates or reset the configuration. The activity was linked [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/\">Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=182179"
         },
         {
-          "title": "F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability",
-          "url": "https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/",
-          "published": "Thu, 10 Dec 2026 07:15:37 +0000",
-          "published_utc": "2026-12-10T07:15:37+00:00",
-          "summary": "<p>F5 has confirmed that attackers exploited a critical remote code execution flaw in BIG-IP Access Policy Manager (APM). The vulnerability, tracked as CVE-2026-145717, allows a remote attacker to run code without signing in when APM is enabled and a Virtual Desktop Infrastructure (VDI) profile is configured. F5 disclosed the flaw on December 9, 2026, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/f5-confirms-exploitation-of-critical-big-ip-apm-vulnerability/\">F5 Confirms Active Exploitation of Critical BIG-IP APM Remote Code Execution Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=181241"
+          "title": "SOAR Tools for Startups: 10 Leading Options in 2027",
+          "url": "https://cybersecuritynews.com/soar-tools-for-startups-2027/",
+          "published": "Fri, 11 Dec 2026 07:42:54 +0000",
+          "published_utc": "2026-12-11T07:42:54+00:00",
+          "summary": "<p>Startups rarely think they need SOAR until the one person handling security is drowning in alerts from the EDR, the cloud console, and the identity provider, with no time to investigate any of them properly. Security orchestration, automation, and response is the answer: it automates the repetitive parts of incident response so a tiny team [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/soar-tools-for-startups-2027/\">SOAR Tools for Startups: 10 Leading Options in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=180478"
         }
       ],
       "error": ""

@@ -5,14 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "FAILED",
-      "http_status": 202,
+      "status": "SUCCESS",
+      "http_status": 200,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "text/html",
-      "feed_title": "",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "feed_title": "Cyber Security News",
       "article_count": 0,
       "articles": [],
-      "error": "HTTP 202"
+      "error": ""
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,89 +22,8 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 10,
-      "articles": [
-        {
-          "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
-          "url": "https://cybersecuritynews.com/phantompulse-rat/",
-          "published": "Fri, 11 Dec 2026 16:08:55 +0000",
-          "published_utc": "2026-12-11T16:08:55+00:00",
-          "summary": "<p>PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/phantompulse-rat/\">PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182253"
-        },
-        {
-          "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
-          "url": "https://cybersecuritynews.com/github-data-breach-customer/",
-          "published": "Fri, 11 Dec 2026 15:58:42 +0000",
-          "published_utc": "2026-12-11T15:58:42+00:00",
-          "summary": "<p>GitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details. GitHub said it found no evidence that the attacker accessed customer enterprises, organizations, repositories, or data stored in them. The information came from files GitHub [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/github-data-breach-customer/\">GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182366"
-        },
-        {
-          "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
-          "url": "https://cybersecuritynews.com/powerful-spyware/",
-          "published": "Fri, 11 Dec 2026 15:42:12 +0000",
-          "published_utc": "2026-12-11T15:42:12+00:00",
-          "summary": "<p>Paragon spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 campaign for prime minister and in the months that followed. The commercial surveillance tool was configured to keep some functions running after the phone restarted or installed an iOS update, raising the possibility that its operator retained access for much [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/powerful-spyware/\">Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182264"
-        },
-        {
-          "title": "CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations",
-          "url": "https://cybersecuritynews.com/artex-ai/",
-          "published": "Fri, 11 Dec 2026 13:10:20 +0000",
-          "published_utc": "2026-12-11T13:10:20+00:00",
-          "summary": "<p>A China-linked hacking group has used the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries and territories, CrowdStrike said in a December 10 update. The group, tracked as VAPOR PANDA, went after government ministries, telecom providers, research organizations and companies in sectors such as defense, semiconductors and critical minerals. The figure [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-ai/\">CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182249"
-        },
-        {
-          "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
-          "url": "https://cybersecuritynews.com/pgadmin-4/",
-          "published": "Fri, 11 Dec 2026 12:49:20 +0000",
-          "published_utc": "2026-12-11T12:49:20+00:00",
-          "summary": "<p>The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands. Other fixes address unauthorized SQL execution, missing multi-factor authentication checks, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pgadmin-4/\">pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182245"
-        },
-        {
-          "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
-          "url": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
-          "published": "Fri, 11 Dec 2026 12:42:06 +0000",
-          "published_utc": "2026-12-11T12:42:06+00:00",
-          "summary": "<p>Citrix disclosed two critical vulnerabilities in NetScaler Console and NetScaler Console Agent that could let attackers run code remotely, disrupt service, or gain root access. The flaws, tracked as CVE-2026-141122 and CVE-2026-141123, each carry a 9.4 CVSS v4.0 severity score. The Dec. 10 bulletin lists supported NetScaler Console 14.1 builds before 14.1-74.36 as affected and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/\">Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182198"
-        },
-        {
-          "title": "Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas",
-          "url": "https://cybersecuritynews.com/critical-border-control-flaws/",
-          "published": "Fri, 11 Dec 2026 11:25:59 +0000",
-          "published_utc": "2026-12-11T11:25:59+00:00",
-          "summary": "<p>Critical security flaws in passport, visa, and immigration systems across six countries exposed millions of application records and gave a security researcher access to tools reserved for border officials. In Ethiopia and Ghana, the researcher found that unauthorized users could change visa decisions. In Nigeria, the exposure extended beyond passport applications to passenger records, watchlists, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-border-control-flaws/\">Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182226"
-        },
-        {
-          "title": "GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents",
-          "url": "https://cybersecuritynews.com/gitlab-ai-prompt-injection/",
-          "published": "Fri, 11 Dec 2026 10:57:50 +0000",
-          "published_utc": "2026-12-11T10:57:50+00:00",
-          "summary": "<p>GitLab began embedding hidden instructions for AI coding agents in issue and task pages with its 19.2 release in July 2026. The text does not appear when a developer opens an issue in a browser, but an agent that reads the underlying HTML can pick it up. The original wording told agents to read repository [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gitlab-ai-prompt-injection/\">GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182237"
-        },
-        {
-          "title": "Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates",
-          "url": "https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/",
-          "published": "Fri, 11 Dec 2026 09:53:22 +0000",
-          "published_utc": "2026-12-11T09:53:22+00:00",
-          "summary": "<p>Hackers have infected internet-facing Citrix NetScaler appliances with FLASHHILL, a bootkit that restores malicious access each time a device restarts and can survive routine firmware upgrades. The malware compromises the software that starts the appliance, allowing attackers to retain a foothold even after administrators install security updates or reset the configuration. The activity was linked [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-infect-citrix-netscaler-devices/\">Hackers Infect Citrix NetScaler Devices With FLASHHILL Bootkit That Survives Reboots and Security Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=182179"
-        },
-        {
-          "title": "SOAR Tools for Startups: 10 Leading Options in 2027",
-          "url": "https://cybersecuritynews.com/soar-tools-for-startups-2027/",
-          "published": "Fri, 11 Dec 2026 07:42:54 +0000",
-          "published_utc": "2026-12-11T07:42:54+00:00",
-          "summary": "<p>Startups rarely think they need SOAR until the one person handling security is drowning in alerts from the EDR, the cloud console, and the identity provider, with no time to investigate any of them properly. Security orchestration, automation, and response is the answer: it automates the repetitive parts of incident response so a tiny team [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/soar-tools-for-startups-2027/\">SOAR Tools for Startups: 10 Leading Options in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=180478"
-        }
-      ],
+      "article_count": 0,
+      "articles": [],
       "error": ""
     }
   }

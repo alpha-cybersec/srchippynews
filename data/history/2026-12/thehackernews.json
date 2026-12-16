@@ -2,8 +2,230 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 121,
+  "article_count": 129,
   "articles": [
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "http://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published": "Wed, 16 Dec 2026 18:49:03 +0000",
+      "published_utc": "2026-12-16T18:49:03+00:00",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3996647951614509903",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "content_hash": "d6b7256086af3505e869ec149aacc79c9eff4ecddc80e262f855c991692c031e",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d6b7256086af3505e869ec149aacc79c9eff4ecddc80e262f855c991692c031e"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "http://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published": "Wed, 16 Dec 2026 17:00:55 +0000",
+      "published_utc": "2026-12-16T17:00:55+00:00",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.\n\nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1697726539296323725",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "content_hash": "c1d3ae05901335db0482a7f6f9d60e0f5b0b4b6bd840d21b7e8b652fd3faed18",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c1d3ae05901335db0482a7f6f9d60e0f5b0b4b6bd840d21b7e8b652fd3faed18",
+        "FEEDBURNER": "c1d3ae05901335db0482a7f6f9d60e0f5b0b4b6bd840d21b7e8b652fd3faed18"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "http://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published": "Wed, 16 Dec 2026 16:56:17 +0000",
+      "published_utc": "2026-12-16T16:56:17+00:00",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week.\n\nThe access issue has been mitigated, and the maintainers do not believe users need to take any action.\n\nThe project's own checks have turned up no tampered artifacts",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-537778616353666570",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "content_hash": "16de5d5c13f4ec63c8f39d30450e6297f2dd01f10e6706e73526b9beed43b55e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "16de5d5c13f4ec63c8f39d30450e6297f2dd01f10e6706e73526b9beed43b55e",
+        "FEEDBURNER": "16de5d5c13f4ec63c8f39d30450e6297f2dd01f10e6706e73526b9beed43b55e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "http://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "published": "Wed, 16 Dec 2026 15:16:11 +0000",
+      "published_utc": "2026-12-16T15:16:11+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026.\n\n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7873541191377101155",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "content_hash": "ccdbf171a53c9107d20a9f0c8eff3c76deefd959481b118b399a1cd0814bb895",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ccdbf171a53c9107d20a9f0c8eff3c76deefd959481b118b399a1cd0814bb895",
+        "FEEDBURNER": "ccdbf171a53c9107d20a9f0c8eff3c76deefd959481b118b399a1cd0814bb895"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "http://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "published": "Wed, 16 Dec 2026 12:54:08 +0000",
+      "published_utc": "2026-12-16T12:54:08+00:00",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3185036247850041397",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "content_hash": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b",
+        "FEEDBURNER": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "Rebuild the planet",
+      "url": "http://thehackernews.com/2026/12/rebuild-planet.html",
+      "published": "Wed, 16 Dec 2026 11:46:04 +0000",
+      "published_utc": "2026-12-16T11:46:04+00:00",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8104874930616751138",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/rebuild-planet.html",
+      "content_hash": "440443b6edd231b14591b0fdaaa5a2660daa5476e206620bdcbac73ba7f0d692",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "440443b6edd231b14591b0fdaaa5a2660daa5476e206620bdcbac73ba7f0d692",
+        "FEEDBURNER": "440443b6edd231b14591b0fdaaa5a2660daa5476e206620bdcbac73ba7f0d692"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "http://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "published": "Wed, 16 Dec 2026 11:24:34 +0000",
+      "published_utc": "2026-12-16T11:24:34+00:00",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7057040511119764936",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "content_hash": "729448693f79e8a87d9a57a02c8ada5dfe88a2c873f1996a7392707c69fd32e1",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "729448693f79e8a87d9a57a02c8ada5dfe88a2c873f1996a7392707c69fd32e1",
+        "FEEDBURNER": "729448693f79e8a87d9a57a02c8ada5dfe88a2c873f1996a7392707c69fd32e1"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "published": "Wed, 16 Dec 2026 10:24:02 +0000",
+      "published_utc": "2026-12-16T10:24:02+00:00",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.\n\n\"SAP NetWeaver AS ABAP and ABAP",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3712469203223819470",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "content_hash": "3a1b8e718d1698156d3c73c1b39091926440c86b2e1ffb8d0bc85d442af7bc1c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3a1b8e718d1698156d3c73c1b39091926440c86b2e1ffb8d0bc85d442af7bc1c",
+        "FEEDBURNER": "3a1b8e718d1698156d3c73c1b39091926440c86b2e1ffb8d0bc85d442af7bc1c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
+      "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
+      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
+      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+    },
     {
       "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
       "url": "http://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",

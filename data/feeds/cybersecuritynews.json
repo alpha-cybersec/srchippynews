@@ -6,13 +6,13 @@
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
       "status": "FAILED",
-      "http_status": 200,
+      "http_status": 202,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "application/rss+xml; charset=UTF-8",
+      "content_type": "text/html",
       "feed_title": "",
       "article_count": 0,
       "articles": [],
-      "error": "Posible CAPTCHA/WAF: captcha"
+      "error": "HTTP 202"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,31 +22,87 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 3,
+      "article_count": 10,
       "articles": [
         {
-          "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
-          "url": "https://cybersecuritynews.com/new-rust-backdoor/",
-          "published": "Wed, 16 Dec 2026 07:15:19 +0000",
-          "published_utc": "2026-12-16T07:15:19+00:00",
-          "summary": "<p>A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host. A security sandbox can run the first stage and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-rust-backdoor/\">New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=184164"
+          "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
+          "url": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
+          "published": "Wed, 16 Dec 2026 17:40:24 +0000",
+          "published_utc": "2026-12-16T17:40:24+00:00",
+          "summary": "<p>A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams entering 2027, these shifts raise an important question. How well do existing defenses reflect the threats [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/\">5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184502"
         },
         {
-          "title": "OpenAI Unveils GPT-6’s Real-Time AI Adaptation to Exploit NGINX HTTP/2 Vulnerability",
-          "url": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/",
-          "published": "Wed, 16 Dec 2026 06:14:32 +0000",
-          "published_utc": "2026-12-16T06:14:32+00:00",
-          "summary": "<p>OpenAI says its GPT-6 Cyber model achieved remote code execution in every observed trial against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux test server. A conventional exploit for the same flaw stopped every time under the same conditions. The December 15 research points to a problem for defenders: a bug that proves [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/\">OpenAI Unveils GPT-6&#8217;s Real-Time AI Adaptation to Exploit NGINX HTTP/2 Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=184124"
+          "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds",
+          "url": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
+          "published": "Wed, 16 Dec 2026 15:16:53 +0000",
+          "published_utc": "2026-12-16T15:16:53+00:00",
+          "summary": "<p>Two major brands&#8217; advertising landing pages were serving iOS exploit code to visitors through a compromised third-party A/B testing script, anti-fraud platform ADEX disclosed on December 16. The pages, belonging to an international fashion retailer and a European consumer brand, could load code built to compromise vulnerable iPhones the moment they opened, with no tap, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/\">Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184471"
         },
         {
-          "title": "Google Chrome 159 Security Update Covers 236 Vulnerabilities, Including 22 Critical Flaws",
-          "url": "https://cybersecuritynews.com/google-chrome-159-security-update/",
-          "published": "Wed, 16 Dec 2026 05:34:25 +0000",
-          "published_utc": "2026-12-16T05:34:25+00:00",
-          "summary": "<p>Google began rolling out a Chrome 159 security update on December 15, 2026, that fixes 236 vulnerabilities, including 22 rated critical. The desktop Stable release moves Windows and macOS to versions 159.0.8154.107 or 159.0.8154.108 and Linux to 159.0.8154.107. Google says the rollout will take days or weeks, but users can check for the update now [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-chrome-159-security-update/\">Google Chrome 159 Security Update Covers 236 Vulnerabilities, Including 22 Critical Flaws</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=184112"
+          "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website",
+          "url": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
+          "published": "Wed, 16 Dec 2026 13:45:55 +0000",
+          "published_utc": "2026-12-16T13:45:55+00:00",
+          "summary": "<p>An espionage group known as Telemancon has targeted Russian defense suppliers with a Windows backdoor while running Android spyware and a website that posed as a volunteer aid hub for Russian soldiers. The campaign used real military procurement records as bait. A later version of the aid site profiled visitors’ devices and asked their browsers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-target-russian-arms-makers/\">Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184387"
+        },
+        {
+          "title": "Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts",
+          "url": "https://cybersecuritynews.com/security-guardrails/",
+          "published": "Wed, 16 Dec 2026 13:21:51 +0000",
+          "published_utc": "2026-12-16T13:21:51+00:00",
+          "summary": "<p>Researchers bypassed conversational security guardrails in about 20 public-facing AI chatbots operated by major brands, prompting each tested system to stray from its intended role at least once. The seven-day study found that some bots would answer questions they had previously refused, while others revealed internal instructions that were not meant for customers. The findings [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/security-guardrails/\">Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184256"
+        },
+        {
+          "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
+          "url": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
+          "published": "Wed, 16 Dec 2026 13:17:47 +0000",
+          "published_utc": "2026-12-16T13:17:47+00:00",
+          "summary": "<p>NEW YORK CITY, NY, December 16th, 2026, CyberNewswire Vendict expanded its AI-driven evidence analysis and launched trust center and SaaS configuration monitoring for enterprise TPRM teams Vendict, a third-party risk management (TPRM) company, closes 2026 after being recognized in the 2026 Gartner Coolest Vendor Innovations for Assurance: GRC and TPRM report and named a Vendor [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/\">Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184400"
+        },
+        {
+          "title": "Hackers Target Israeli Defense-Linked Firm With New RandReaper UEFI Wiper to Destroy Data",
+          "url": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
+          "published": "Wed, 16 Dec 2026 12:36:14 +0000",
+          "published_utc": "2026-12-16T12:36:14+00:00",
+          "summary": "<p>Hackers deployed a new data-wiping tool called RandReaper across multiple computers at an Israeli construction and device manufacturer in late March 2026. Written in Rust, the malware was designed to overwrite storage before Windows starts, leaving affected systems unable to boot. Researchers reported seeing the malware on several machines but did not disclose how many [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/randreaper-uefi-wiper/\">Hackers Target Israeli Defense-Linked Firm With New RandReaper UEFI Wiper to Destroy Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184247"
+        },
+        {
+          "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
+          "url": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
+          "published": "Wed, 16 Dec 2026 12:26:43 +0000",
+          "published_utc": "2026-12-16T12:26:43+00:00",
+          "summary": "<p>The Apache Software Foundation disclosed a set of Apache Tomcat vulnerabilities on December 15, 2026, that could let attackers bypass WebDAV access rules, expose sensitive files, or disrupt Java web applications. The flaws affect Tomcat 11.0, 10.1, and 9.0, though the affected versions vary by issue. Apache’s advisories describe potential impacts but do not report [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/\">Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=184230"
+        },
+        {
+          "title": "10 Leading Firewall Solutions for Healthcare in 2027: Power Rankings",
+          "url": "https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/",
+          "published": "Wed, 16 Dec 2026 10:24:47 +0000",
+          "published_utc": "2026-12-16T10:24:47+00:00",
+          "summary": "<p>Healthcare networks are uniquely hard to defend at the perimeter. They mix clinical systems, legacy medical devices that cannot be patched, IoT sensors, and sprawling campus and remote-care networks all carrying data that HIPAA protects and attackers covet. A healthcare firewall must do more than block traffic: it must segment networks to contain threats around [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/\">10 Leading Firewall Solutions for Healthcare in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=183842"
+        },
+        {
+          "title": "Firewall Solutions for Startups: 10 Leading Options in 2027",
+          "url": "https://cybersecuritynews.com/firewall-solutions-for-startups-2027/",
+          "published": "Wed, 16 Dec 2026 10:22:42 +0000",
+          "published_utc": "2026-12-16T10:22:42+00:00",
+          "summary": "<p>Startups often treat the firewall as an afterthought until a security questionnaire from an enterprise customer, or a SOC 2 audit, forces the issue. The reality is that a startup needs network protection that is cheap to start, trivial to manage with no network engineer on staff, and able to scale as headcount and offices [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/firewall-solutions-for-startups-2027/\">Firewall Solutions for Startups: 10 Leading Options in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=183760"
+        },
+        {
+          "title": "Firewall Solutions for Enterprises: 10 Leading Options in 2027",
+          "url": "https://cybersecuritynews.com/firewall-solutions-for-enterprises-10-leading-options-in-2027/",
+          "published": "Wed, 16 Dec 2026 10:18:33 +0000",
+          "published_utc": "2026-12-16T10:18:33+00:00",
+          "summary": "<p>Enterprise firewalls carry a heavier burden than any other network control. They must inspect vast volumes of traffic at line rate, enforce granular policy across data centers, branches, and cloud, decrypt and examine encrypted flows without crippling performance, and increasingly anchor a broader platform spanning SASE, Zero Trust, and centralized policy management. The enterprise buyer [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/firewall-solutions-for-enterprises-10-leading-options-in-2027/\">Firewall Solutions for Enterprises: 10 Leading Options in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=183672"
         }
       ],
       "error": ""

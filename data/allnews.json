@@ -1,938 +1,370 @@
 {
-  "generated_at_utc": "2026-12-15T16:59:29.168369+00:00",
-  "generated_at_local": "2026-12-15T11:59:29.168375-05:00",
-  "article_count": 34,
-  "new_count": 34,
+  "generated_at_utc": "2026-12-16T07:58:33.007376+00:00",
+  "generated_at_local": "2026-12-16T02:58:33.007382-05:00",
+  "article_count": 13,
+  "new_count": 13,
   "updated_count": 0,
   "sources": {
-    "cybersecuritynews": 15,
-    "thehackernews": 8,
-    "gbhackers": 11
+    "cybersecuritynews": 3,
+    "thehackernews": 3,
+    "gbhackers": 7
   },
   "articles": [
     {
-      "title": "Apple iOS 27.3 Reintroduces a Flaw in iCloud Private Relay that Exposes iPhone Users’ Real IP Addresses",
-      "url": "https://cybersecuritynews.com/ios-27-3-private-relay-flaw/",
-      "published": "Tue, 15 Dec 2026 16:53:12 +0000",
-      "published_utc": "2026-12-15T16:53:12+00:00",
-      "summary": "<p>Apple’s iOS 27.3 update has brought back an iCloud Private Relay issue that can expose an iPhone user’s public IP address to a website, according to privacy researchers at Mysk. The researchers found that Safari could open a WebTransport connection outside Private Relay even while ordinary HTTPS traffic still used Apple’s privacy service. That means [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ios-27-3-private-relay-flaw/\">Apple iOS 27.3 Reintroduces a Flaw in iCloud Private Relay that Exposes iPhone Users&#8217; Real IP Addresses</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183998",
+      "title": "New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs",
+      "url": "https://cybersecuritynews.com/new-rust-backdoor/",
+      "published": "Wed, 16 Dec 2026 07:15:19 +0000",
+      "published_utc": "2026-12-16T07:15:19+00:00",
+      "summary": "<p>A Rust backdoor called Pendlock gives hackers remote access to Windows PCs while making it harder for automated security scans to see what the malware does. Its first stage checks in with a server, but the full backdoor arrives only after that server approves the host. A security sandbox can run the first stage and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-rust-backdoor/\">New Rust Backdoor Hides From Security Scans While Giving Hackers Remote Access to Windows PCs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184164",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ios-27-3-private-relay-flaw",
-      "content_hash": "6ccea9f1e86df0873d5487a02fa49c9dc84ffefaaa41872fc0f4cbb9609e4520",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "6ccea9f1e86df0873d5487a02fa49c9dc84ffefaaa41872fc0f4cbb9609e4520"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "published": "Tue, 15 Dec 2026 16:22:43 +0000",
-      "published_utc": "2026-12-15T16:22:43+00:00",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4752973630010520572",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "content_hash": "fb724af343a6fe86695c1a2477cdeb2412fac6c2674175525463bfc262b4aa68",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "fb724af343a6fe86695c1a2477cdeb2412fac6c2674175525463bfc262b4aa68"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "published": "Tue, 15 Dec 2026 16:10:25 +0000",
-      "published_utc": "2026-12-15T16:10:25+00:00",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.\n\nThose keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2789370604290483230",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "content_hash": "68bbf3b9934271606b7c731db5788bccbc359a6c1950064b8ce254a1a8f219bf",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "68bbf3b9934271606b7c731db5788bccbc359a6c1950064b8ce254a1a8f219bf"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "Oracle VirtualBox 7.2.24 Released With Fixes for Security Issues",
-      "url": "https://cybersecuritynews.com/virtualbox-7-2-24-update/",
-      "published": "Tue, 15 Dec 2026 15:58:30 +0000",
-      "published_utc": "2026-12-15T15:58:30+00:00",
-      "summary": "<p>Oracle released VirtualBox 7.2.24 on December 15, 2026, as a maintenance update for its desktop virtualization software. The release notes list one change: “Security-related fixes.” Oracle’s official download archive contains the new build and its matching Extension Pack. The short changelog does not name the vulnerabilities, identify the affected components, or describe what could happen [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/virtualbox-7-2-24-update/\">Oracle VirtualBox 7.2.24 Released With Fixes for Security Issues</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183980",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/virtualbox-7-2-24-update",
-      "content_hash": "1b187932719d04eb8d01f6f3c834c35bd6d28e71ce478b35fba8f2070c519c4b",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "1b187932719d04eb8d01f6f3c834c35bd6d28e71ce478b35fba8f2070c519c4b"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack",
-      "url": "https://cybersecuritynews.com/trend-micro-data-breach/",
-      "published": "Tue, 15 Dec 2026 15:38:40 +0000",
-      "published_utc": "2026-12-15T15:38:40+00:00",
-      "summary": "<p>Trend Micro disclosed on December 15 that an attack exploiting NemesIIS, a critical vulnerability affecting Microsoft Internet Information Services (IIS) servers running classic ASP.NET, exposed partner portal data belonging to some customers. The company said the data came from one affected IIS server and included names, company names, email addresses, usernames, and portal login passwords. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/trend-micro-data-breach/\">Trend Micro Confirms Data Breach After Microsoft IIS NemesIIS Cyberattack</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183985",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/trend-micro-data-breach",
-      "content_hash": "fb2cf289d659722715168b576713dc4d9d8cb4248a33af7a6920fbe1216095bb",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "fb2cf289d659722715168b576713dc4d9d8cb4248a33af7a6920fbe1216095bb"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "North Korea-Linked Hackers Use Malicious Git Projects and ClickFix to Spread OtterCandy Malware",
-      "url": "https://cybersecuritynews.com/malicious-git-projects/",
-      "published": "Tue, 15 Dec 2026 15:29:57 +0000",
-      "published_utc": "2026-12-15T15:29:57+00:00",
-      "summary": "<p>North Korea-linked hackers are spreading OtterCandy, a tool that steals credentials and gives attackers remote access, through fake coding assignments and deceptive website prompts. In the recruitment campaign, developers did not have to build the project or install its dependencies. Running git status in a downloaded project was enough to start the infection. The second [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/malicious-git-projects/\">North Korea-Linked Hackers Use Malicious Git Projects and ClickFix to Spread OtterCandy Malware</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183925",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/malicious-git-projects",
-      "content_hash": "b54b8356845388fb48970fd2c85938156bf45c89b0f9bf192c509c47c87483e9",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "b54b8356845388fb48970fd2c85938156bf45c89b0f9bf192c509c47c87483e9"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability",
-      "url": "https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/",
-      "published": "Tue, 15 Dec 2026 14:57:56 +0000",
-      "published_utc": "2026-12-15T14:57:56+00:00",
-      "summary": "<p>Active exploitation of CVE-2026-141110 has been observed; this critical vulnerability in the Citrix NetScaler Service Virtual Machine (SVM) allows attackers to bypass login checks. The firm reported six hours of activity from three IP addresses. It said it suspected an AI agent was behind it. The report does not establish how many systems were targeted or [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability/\">Hackers Using AI Agent to Actively Exploit Citrix Netscaler SVM Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183951",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ai-agent-exploit-citrix-netscaler-vulnerability",
-      "content_hash": "2737a6c06a5f03bf8ba85c5298a2081f5604e0d269535d6cecfbd443273e151f",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "2737a6c06a5f03bf8ba85c5298a2081f5604e0d269535d6cecfbd443273e151f"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild",
-      "url": "https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/",
-      "published": "Tue, 15 Dec 2026 14:36:25 +0000",
-      "published_utc": "2026-12-15T14:36:25+00:00",
-      "summary": "<p>A self-spreading worm that exploits CVE-2026-142748, a critical flaw known as NemesIIS. The malware, named NemesIIS Autohunt by its authors, seeks out internet-facing Microsoft Internet Information Services (IIS) servers running ASP.NET, attempts to exploit them, and reports successful infections. ESET disclosed the worm on December 14, six days after Microsoft released a fix. The researchers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis/\">New Self-Spreading Worm Exploiting NemesIIS Vulnerability in the Wild</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183784",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/self-spreading-worm-exploiting-nemesiis",
-      "content_hash": "d15340467754207ef91cce9fede258dd5febad5f9f66284ad7d0e6bd311de921",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "d15340467754207ef91cce9fede258dd5febad5f9f66284ad7d0e6bd311de921",
-        "FEEDBURNER": "d15340467754207ef91cce9fede258dd5febad5f9f66284ad7d0e6bd311de921"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "published": "Tue, 15 Dec 2026 14:27:17 +0000",
-      "published_utc": "2026-12-15T14:27:17+00:00",
-      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7607753773848641173",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "content_hash": "105255dfc115591dc72f9c46fa15ef12c3c338e2ee6052f4a923f4cc610dc1f0",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "105255dfc115591dc72f9c46fa15ef12c3c338e2ee6052f4a923f4cc610dc1f0",
-        "FEEDBURNER": "105255dfc115591dc72f9c46fa15ef12c3c338e2ee6052f4a923f4cc610dc1f0"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "AI Helps Detect Hackers Moving Through Company Networks Without Triggering Traditional Alerts",
-      "url": "https://cybersecuritynews.com/ai-helps-detect-hackers/",
-      "published": "Tue, 15 Dec 2026 14:25:07 +0000",
-      "published_utc": "2026-12-15T14:25:07+00:00",
-      "summary": "<p>Kaspersky has put a machine learning system into use to spot hackers moving between company computers with compromised accounts. The system looks for changes in where an account signs in rather than waiting for a known malicious file to appear. In one case, it flagged 278 logon events involving new hosts for an account whose [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-helps-detect-hackers/\">AI Helps Detect Hackers Moving Through Company Networks Without Triggering Traditional Alerts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183884",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ai-helps-detect-hackers",
-      "content_hash": "5d121f478613fd46635d56bc461f33cb2b963291cfa92fbd55a689d3d5dbf4e6",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "5d121f478613fd46635d56bc461f33cb2b963291cfa92fbd55a689d3d5dbf4e6",
-        "FEEDBURNER": "5d121f478613fd46635d56bc461f33cb2b963291cfa92fbd55a689d3d5dbf4e6"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Microsoft Warns that Windows Updates May Prevent PCs from Starting and Has Issued an Emergency Update",
-      "url": "https://cybersecuritynews.com/microsoft-warns-windows-updates/",
-      "published": "Tue, 15 Dec 2026 13:59:48 +0000",
-      "published_utc": "2026-12-15T13:59:48+00:00",
-      "summary": "<p>Microsoft released an emergency Windows hotpatch on December 14, 2026, after some enterprise devices failed to start following the December hotpatch updates. Affected systems displayed error 0xC0000428 after a restart. Microsoft observed the failure on a limited number of devices in its own environment. It said it had received no reports from outside the company [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-warns-windows-updates/\">Microsoft Warns that Windows Updates May Prevent PCs from Starting and Has Issued an Emergency Update</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183937",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/microsoft-warns-windows-updates",
-      "content_hash": "d7decc45ee8cd38937335e6878f3e4a7a7001cca254f2abf6966fe6760f159c0",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "d7decc45ee8cd38937335e6878f3e4a7a7001cca254f2abf6966fe6760f159c0",
-        "FEEDBURNER": "d7decc45ee8cd38937335e6878f3e4a7a7001cca254f2abf6966fe6760f159c0"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals",
-      "url": "https://cybersecuritynews.com/metlife-data-breach/",
-      "published": "Tue, 15 Dec 2026 13:27:56 +0000",
-      "published_utc": "2026-12-15T13:27:56+00:00",
-      "summary": "<p>MetLife confirmed on Tuesday that a data breach exposed information in its U.S. Group Benefits portals. The New York-based insurer detected the incident on November 18, 2026, and took certain systems offline for less than a day. MetLife said the portals are now operating normally, but it has not disclosed what information was exposed or [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/metlife-data-breach/\">Insurance Gaint MetLife Confirms Data Breach Exposing Information in US Group Benefits Portals</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183938",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/metlife-data-breach",
-      "content_hash": "0fefefbe135a51c658bfc644c155583ec6bff1dfd947ff0652eaa00aecedcef8",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "0fefefbe135a51c658bfc644c155583ec6bff1dfd947ff0652eaa00aecedcef8",
-        "FEEDBURNER": "0fefefbe135a51c658bfc644c155583ec6bff1dfd947ff0652eaa00aecedcef8"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Microsoft Warns Windows Enterprise PCs Fail to Boot After December Hotpatch Update",
-      "url": "https://gbhackers.com/windows-enterprise-pcs-fail-to-boot/",
-      "published": "Tue, 15 Dec 2026 13:05:36 +0000",
-      "published_utc": "2026-12-15T13:05:36+00:00",
-      "summary": "<p>Microsoft released an out-of-band Windows hotpatch on December 14, 2026, after a limited number of enterprise devices failed to boot following the December hotpatch rollout. The affected systems displayed error 0xC0000428 during startup. Microsoft observed the failures only on devices in its own enterprise environment and said it had received no reports from outside the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/windows-enterprise-pcs-fail-to-boot/\">Microsoft Warns Windows Enterprise PCs Fail to Boot After December Hotpatch Update</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216457",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/windows-enterprise-pcs-fail-to-boot",
-      "content_hash": "bce5577798e0e7d5d4fa91da56d83cd0e9cafb6e7ea3787993cd8e28938ac805",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "bce5577798e0e7d5d4fa91da56d83cd0e9cafb6e7ea3787993cd8e28938ac805"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "published": "Tue, 15 Dec 2026 12:40:00 +0000",
-      "published_utc": "2026-12-15T12:40:00+00:00",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload?\n\nANY.RUN’s 2026 Threat",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7941908180060620285",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "content_hash": "258715d90db6c31d712bb76bc65eb262828cd69e9846b73a7b76f90f71d03b3e",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "258715d90db6c31d712bb76bc65eb262828cd69e9846b73a7b76f90f71d03b3e",
-        "FEEDBURNER": "258715d90db6c31d712bb76bc65eb262828cd69e9846b73a7b76f90f71d03b3e"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 12:35:00 +0000",
-      "published_utc": "2026-12-15T12:35:00+00:00",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.\n\nSuccessful exploitation of the flaw",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3440091869733387945",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "content_hash": "53db337e3ce6df2cbb6f076d3ff248ebbe21502f7bdb102851007cb03023385f",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "53db337e3ce6df2cbb6f076d3ff248ebbe21502f7bdb102851007cb03023385f",
-        "FEEDBURNER": "53db337e3ce6df2cbb6f076d3ff248ebbe21502f7bdb102851007cb03023385f"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "Hackers Hide AI Attack Platform Behind Online Store to Steal Gift Cards and AI Access",
-      "url": "https://gbhackers.com/ai-attack-platform/",
-      "published": "Tue, 15 Dec 2026 11:59:26 +0000",
-      "published_utc": "2026-12-15T11:59:26+00:00",
-      "summary": "<p>A threat actor left a full backup of an ARTEX instance on an open directory. It exposed a customized harness built to steal gift card codes and hijack access to large language models. The server sat behind a webshop that looked ordinary. Autonomous Offensive Frameworks (AOFs) let AI agents run penetration tests with little human [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/ai-attack-platform/\">Hackers Hide AI Attack Platform Behind Online Store to Steal Gift Cards and AI Access</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216399",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/ai-attack-platform",
-      "content_hash": "a350884cb83663cddf4a87e20c2b62313ded0bfbe9834b4482a4b3d5d9068f11",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "a350884cb83663cddf4a87e20c2b62313ded0bfbe9834b4482a4b3d5d9068f11",
-        "FEEDBURNER": "a350884cb83663cddf4a87e20c2b62313ded0bfbe9834b4482a4b3d5d9068f11"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds",
-      "url": "https://cybersecuritynews.com/hostile-harbor-phishing-kit/",
-      "published": "Tue, 15 Dec 2026 11:44:04 +0000",
-      "published_utc": "2026-12-15T11:44:04+00:00",
-      "summary": "<p>Hostile Harbor, a phishing kit targeting Microsoft 365, can register an attacker-controlled authenticator in as little as 18 seconds after its first successful sign-in. The timing starts when the kit gains access, not when the victim opens the phishing email. That distinction matters: by the time a security team sees the sign-in, the attacker may [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hostile-harbor-phishing-kit/\">Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183602",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/hostile-harbor-phishing-kit",
-      "content_hash": "d88b5215d6431796c2d1bd264ae19a83b2dd8c53a6d1cd23a2645eb30d520462",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "d88b5215d6431796c2d1bd264ae19a83b2dd8c53a6d1cd23a2645eb30d520462",
-        "FEEDBURNER": "d88b5215d6431796c2d1bd264ae19a83b2dd8c53a6d1cd23a2645eb30d520462"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "US Cybersecurity Firm Linked to Zero-Day Exploits Used by Predator Spyware to Hack iPhones and Android Devices",
-      "url": "https://gbhackers.com/predator-spyware-to-hack-iphones-and-android-devices/",
-      "published": "Tue, 15 Dec 2026 11:25:46 +0000",
-      "published_utc": "2026-12-15T11:25:46+00:00",
-      "summary": "<p>California cybersecurity firm Kryptos Logic provided exploit code to Intellexa to deploy its Predator spyware on both iPhones and Android devices, according to an investigation released by Lighthouse Reports and its partners on December 14. The investigation draws on court filings, internal company records, interviews with industry sources, and source code analysis by Amnesty International&#8217;s [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/predator-spyware-to-hack-iphones-and-android-devices/\">US Cybersecurity Firm Linked to Zero-Day Exploits Used by Predator Spyware to Hack iPhones and Android Devices</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216430",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/predator-spyware-to-hack-iphones-and-android-devices",
-      "content_hash": "484824e67435673251b70d40aab86afbe391698d0fc6c1b5711c42f34e26c0a9",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "484824e67435673251b70d40aab86afbe391698d0fc6c1b5711c42f34e26c0a9",
-        "FEEDBURNER": "484824e67435673251b70d40aab86afbe391698d0fc6c1b5711c42f34e26c0a9"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Critical AWS Vulnerabilities Allow Hackers to Bypass Authorization and Gain Admin Access",
-      "url": "https://gbhackers.com/critical-aws-vulnerabilities/",
-      "published": "Tue, 15 Dec 2026 11:05:00 +0000",
-      "published_utc": "2026-12-15T11:05:00+00:00",
-      "summary": "<p>Amazon Web Services revealed three authorization vulnerabilities in the Edge CV Portal of its AWS Defect Detection Application. Two of these vulnerabilities are rated critical, while one is rated medium. An authenticated remote user could potentially gain administrator privileges within the portal, read or write Amazon S3 objects outside their designated use case, or initiate [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-aws-vulnerabilities/\">Critical AWS Vulnerabilities Allow Hackers to Bypass Authorization and Gain Admin Access</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216417",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/critical-aws-vulnerabilities",
-      "content_hash": "4032c65c684924cca3ab6a13a7dba1b47112a68a4f8e7f77340610866aba8b96",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "4032c65c684924cca3ab6a13a7dba1b47112a68a4f8e7f77340610866aba8b96",
-        "FEEDBURNER": "4032c65c684924cca3ab6a13a7dba1b47112a68a4f8e7f77340610866aba8b96"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "published": "Tue, 15 Dec 2026 11:00:00 +0000",
-      "published_utc": "2026-12-15T11:00:00+00:00",
-      "summary": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6234025029704061206",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "content_hash": "86ecd02a8973326228e54546b510b85de79684738aa95a6c913292ace9226db0",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "86ecd02a8973326228e54546b510b85de79684738aa95a6c913292ace9226db0",
-        "FEEDBURNER": "86ecd02a8973326228e54546b510b85de79684738aa95a6c913292ace9226db0"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "Critical ModSecurity WAF Flaws Let Hackers Steal Sensitive Data and Crash Apache Servers",
-      "url": "https://gbhackers.com/critical-modsecurity-waf-flaws/",
-      "published": "Tue, 15 Dec 2026 10:47:46 +0000",
-      "published_utc": "2026-12-15T10:47:46+00:00",
-      "summary": "<p>The maintainers of OWASP ModSecurity disclosed three vulnerabilities that could potentially expose sensitive data or disrupt web services running the open-source web application firewall. Two of these vulnerabilities affect the Apache module known as mod_security2 and have been addressed in version 2.9.16. A separate vulnerability impacts libModSecurity, which is vulnerable up to version 3.0.17, and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-modsecurity-waf-flaws/\">Critical ModSecurity WAF Flaws Let Hackers Steal Sensitive Data and Crash Apache Servers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216410",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/critical-modsecurity-waf-flaws",
-      "content_hash": "912c05f3f2caf3e4ca0132bf74f0476aeedd324db56b05cc3b3df8464bc1562d",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "912c05f3f2caf3e4ca0132bf74f0476aeedd324db56b05cc3b3df8464bc1562d",
-        "FEEDBURNER": "912c05f3f2caf3e4ca0132bf74f0476aeedd324db56b05cc3b3df8464bc1562d"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Steal Banking Passwords and Session Cookies",
-      "url": "https://gbhackers.com/19-malicious-firefox-extensions/",
-      "published": "Tue, 15 Dec 2026 10:02:33 +0000",
-      "published_utc": "2026-12-15T10:02:33+00:00",
-      "summary": "<p>Nineteen malicious Firefox add-ons on Mozilla&#8217;s official add-ons site (AMO) are stealing internet banking credentials, session cookies and one-time codes from Banco do Brasil corporate customers. Socket&#8217;s Threat Research Team says all 19 were still live when it published its findings on December 14. The add-ons pose as &#8220;diagnostic&#8221; tools that bank support supposedly asks [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/19-malicious-firefox-extensions/\">19 Malicious Firefox Extensions Steal Banking Passwords and Session Cookies</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216367",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/19-malicious-firefox-extensions",
-      "content_hash": "b22ce8ea20fcacbf803f014503c6084d388d35dd33d9bb37111784c0b457e86f",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "b22ce8ea20fcacbf803f014503c6084d388d35dd33d9bb37111784c0b457e86f",
-        "FEEDBURNER": "b22ce8ea20fcacbf803f014503c6084d388d35dd33d9bb37111784c0b457e86f"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Hackers Hide Password-Stealing Malware Behind Fake GitHub Releases and PowerShell Commands",
-      "url": "https://gbhackers.com/fake-github-releases/",
-      "published": "Tue, 15 Dec 2026 09:28:14 +0000",
-      "published_utc": "2026-12-15T09:28:14+00:00",
-      "summary": "<p>A Windows infostealer campaign is using GitHub repositories that contain no software. They pose as game cheats, Roblox executors, cracked applications, and &#8220;portable&#8221; AI tools. Each repository sends visitors to a counterfeit GitHub release page on a hacked small-business website. There, a ClickFix lure tricks them into running a hidden PowerShell command. About 291 accounts [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-github-releases/\">Hackers Hide Password-Stealing Malware Behind Fake GitHub Releases and PowerShell Commands</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216266",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/fake-github-releases",
-      "content_hash": "052b5ee2d19a998c9ef17098ab4a4624c7c5cb2b4be85660ab27fdeea60e2a81",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "052b5ee2d19a998c9ef17098ab4a4624c7c5cb2b4be85660ab27fdeea60e2a81",
-        "FEEDBURNER": "052b5ee2d19a998c9ef17098ab4a4624c7c5cb2b4be85660ab27fdeea60e2a81"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 09:27:30 +0000",
-      "published_utc": "2026-12-15T09:27:30+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.\n\n\"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8132588847018503691",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "content_hash": "c77f8b96a6a3d23f7dc02444d9e5d16251037961baaa951a7c713ceebeedf751",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "c77f8b96a6a3d23f7dc02444d9e5d16251037961baaa951a7c713ceebeedf751",
-        "FEEDBURNER": "c77f8b96a6a3d23f7dc02444d9e5d16251037961baaa951a7c713ceebeedf751"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
-    },
-    {
-      "title": "Microsoft Warns AI-Powered Hackers Can Gain Privileged Access in Under 3 Hours",
-      "url": "https://gbhackers.com/microsoft-warns-ai-powered-hackers-can-gain-privileged-access/",
-      "published": "Tue, 15 Dec 2026 09:24:29 +0000",
-      "published_utc": "2026-12-15T09:24:29+00:00",
-      "summary": "<p>Microsoft reported that AI-enabled attackers gained privileged access to several organizations in less than three hours during a campaign targeting hundreds of entities. The timeframe measured by the company’s Detection and Response Team runs from initial targeting to when privileged access was obtained, not when a victim first identified suspicious activity. Microsoft did not claim [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-warns-ai-powered-hackers-can-gain-privileged-access/\">Microsoft Warns AI-Powered Hackers Can Gain Privileged Access in Under 3 Hours</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216340",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/microsoft-warns-ai-powered-hackers-can-gain-privileged-access",
-      "content_hash": "d4fb514a820eda60fa677081219bf701c84d3ccf07ab5f150d16cf2379506448",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "d4fb514a820eda60fa677081219bf701c84d3ccf07ab5f150d16cf2379506448",
-        "FEEDBURNER": "d4fb514a820eda60fa677081219bf701c84d3ccf07ab5f150d16cf2379506448"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data",
-      "url": "https://cybersecuritynews.com/aws-ai-application-flaws/",
-      "published": "Tue, 15 Dec 2026 09:17:05 +0000",
-      "published_utc": "2026-12-15T09:17:05+00:00",
-      "summary": "<p>Amazon Web Services disclosed three security flaws in its open-source AWS Defect Detection Application on December 14, 2026. Two critical flaws could let authenticated users gain administrator access to the Edge CV Portal or access and modify unauthorized Amazon S3 files. The third could let a user start AI model jobs in a project they [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/aws-ai-application-flaws/\">Critical AWS AI Application Flaws Could Let Hackers Gain Admin Access and Steal Cloud Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183544",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/aws-ai-application-flaws",
-      "content_hash": "27de5dc835834d435780811b58a5ef56abfa95472d35dfc4dc3140029506af06",
+      "article_key": "cybersecuritynews.com/new-rust-backdoor",
+      "content_hash": "25be80300d78581c04191c392e0d738d317b79131c8df9ff60b6967142d03183",
       "detected_via": [
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "FEEDBURNER": "27de5dc835834d435780811b58a5ef56abfa95472d35dfc4dc3140029506af06"
+        "FEEDBURNER": "25be80300d78581c04191c392e0d738d317b79131c8df9ff60b6967142d03183"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "FEEDBURNER",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
+      "first_seen_utc": "2026-12-16T07:58:29.665806+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.665803-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.665806+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.665803-05:00"
     },
     {
-      "title": "Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs",
-      "url": "https://cybersecuritynews.com/mailbird-installers-compromised/",
-      "published": "Tue, 15 Dec 2026 09:15:52 +0000",
-      "published_utc": "2026-12-15T09:15:52+00:00",
-      "summary": "<p>Mailbird says hackers tampered with some official installers and in-app updates for its Mailbird Next email client, spreading malware that could give attackers access to Windows PCs. The software supply chain attack affected a limited number of users who installed or updated to version 4.38.2 on 64-bit Windows. Mailbird says it notified all potentially affected [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/mailbird-installers-compromised/\">Hackers Compromise Official Mailbird Installers and Updates to Spread Malware on Windows PCs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183526",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/mailbird-installers-compromised",
-      "content_hash": "a7a768983663cf871cb95dba195fa56fbc1bfa80c3425fe4c2c0f33640ddc0b5",
-      "detected_via": [
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "FEEDBURNER": "a7a768983663cf871cb95dba195fa56fbc1bfa80c3425fe4c2c0f33640ddc0b5"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "FEEDBURNER",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Critical ModSecurity Vulnerabilities Let Hackers Leak Server Secrets and Crash Apache Servers",
-      "url": "https://cybersecuritynews.com/modsecurity-vulnerabilities-patched/",
-      "published": "Tue, 15 Dec 2026 09:14:46 +0000",
-      "published_utc": "2026-12-15T09:14:46+00:00",
-      "summary": "<p>Security updates for ModSecurity were released on December 14, 2026, after researchers discovered vulnerabilities that could expose server secrets or crash Apache worker processes without requiring a login. The most serious flaw, rated 9.1 out of 10, affects the mod_security2 Apache module. A separate flaw can crash workers even when administrators use the recommended ModSecurity configuration with [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/modsecurity-vulnerabilities-patched/\">Critical ModSecurity Vulnerabilities Let Hackers Leak Server Secrets and Crash Apache Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183533",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/modsecurity-vulnerabilities-patched",
-      "content_hash": "af9f6a4a8684961b2c3aa1e9d2e137a4a8c453f9d4a71f4935fc8ee3b328c089",
-      "detected_via": [
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "FEEDBURNER": "af9f6a4a8684961b2c3aa1e9d2e137a4a8c453f9d4a71f4935fc8ee3b328c089"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "FEEDBURNER",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Mailbird Email Client Compromised in Supply Chain Attack to Deliver Malware to Windows Users",
-      "url": "https://gbhackers.com/mailbird-email-client-compromised/",
-      "published": "Tue, 15 Dec 2026 09:13:01 +0000",
-      "published_utc": "2026-12-15T09:13:01+00:00",
-      "summary": "<p>Mailbird disclosed a software supply chain attack that delivered malware through official 64-bit Windows installers and in-app updates for its Mailbird Next email client. The incident affected a limited number of users running version 4.38.2. The company says it notified all potentially affected customers and that Mac and mobile users were unaffected. Genuine and tampered [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/mailbird-email-client-compromised/\">Mailbird Email Client Compromised in Supply Chain Attack to Deliver Malware to Windows Users</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216335",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/mailbird-email-client-compromised",
-      "content_hash": "be3cfe433415cc5aa7529be0bec61c88073a96fc8e9443bbaf2d1104dc82795d",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "be3cfe433415cc5aa7529be0bec61c88073a96fc8e9443bbaf2d1104dc82795d",
-        "FEEDBURNER": "be3cfe433415cc5aa7529be0bec61c88073a96fc8e9443bbaf2d1104dc82795d"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "Apple Releases iOS 27.3 Security Update to Address Multiple iPhone and iPad Vulnerabilities",
-      "url": "https://gbhackers.com/apple-releases-ios-27-3-security-update/",
-      "published": "Tue, 15 Dec 2026 09:01:00 +0000",
-      "published_utc": "2026-12-15T09:01:00+00:00",
-      "summary": "<p>Apple released iOS 27.3 and iPadOS 27.3 on December 14, 2026, to fix vulnerabilities that could let malicious apps gain root privileges, expose sensitive user data, or capture keystrokes in other apps. The updates also address flaws in how iPhones and iPads process files and network traffic. Apple lists potential impacts ranging from unexpected app [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/apple-releases-ios-27-3-security-update/\">Apple Releases iOS 27.3 Security Update to Address Multiple iPhone and iPad Vulnerabilities</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216325",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/apple-releases-ios-27-3-security-update",
-      "content_hash": "db0d25532f435571affae678888518cc917487aea4a85b65023ab16b6f00968a",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "db0d25532f435571affae678888518cc917487aea4a85b65023ab16b6f00968a",
-        "FEEDBURNER": "db0d25532f435571affae678888518cc917487aea4a85b65023ab16b6f00968a"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
-    },
-    {
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "published": "Tue, 15 Dec 2026 08:46:42 +0000",
-      "published_utc": "2026-12-15T08:46:42+00:00",
-      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3805030122278970803",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "http://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "published": "Wed, 16 Dec 2026 07:14:09 +0000",
+      "published_utc": "2026-12-16T07:14:09+00:00",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2683989991067057690",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "content_hash": "070e253dff195bb0172c3fdc0a022c0bf1b0c2d92e94e74638d6612d0776395a",
+      "article_key": "thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "content_hash": "de864dcc50e2971ba5ac666bcc54c916b7fe1fcef55488136b3764f3a9472177",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "de864dcc50e2971ba5ac666bcc54c916b7fe1fcef55488136b3764f3a9472177"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:33.000784+00:00",
+      "first_seen_local": "2026-12-16T02:58:33.000782-05:00",
+      "last_updated_utc": "2026-12-16T07:58:33.000784+00:00",
+      "last_updated_local": "2026-12-16T02:58:33.000782-05:00"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter Authentication Bypass Vulnerability Exploited in Attacks",
+      "url": "https://gbhackers.com/cisa-flags-critical-vmware-vcenter-vulnerability/",
+      "published": "Wed, 16 Dec 2026 06:54:57 +0000",
+      "published_utc": "2026-12-16T06:54:57+00:00",
+      "summary": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned that attackers are actively exploiting CVE-2026-123903, a critical authentication bypass vulnerability in Broadcom’s VMware vCenter Server. CISA added this flaw to its Known Exploited Vulnerabilities catalog on December 15, 2026, and set a December 18 deadline for federal civilian agencies to implement remediation. The catalog [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cisa-flags-critical-vmware-vcenter-vulnerability/\">CISA Flags Critical VMware vCenter Authentication Bypass Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216729",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/cisa-flags-critical-vmware-vcenter-vulnerability",
+      "content_hash": "42acac7987e205f1f6a53e15e550dfed28f839a9ca22bbc88f025c25b408447b",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "070e253dff195bb0172c3fdc0a022c0bf1b0c2d92e94e74638d6612d0776395a",
-        "FEEDBURNER": "070e253dff195bb0172c3fdc0a022c0bf1b0c2d92e94e74638d6612d0776395a"
+        "ORIGINAL": "42acac7987e205f1f6a53e15e550dfed28f839a9ca22bbc88f025c25b408447b",
+        "FEEDBURNER": "42acac7987e205f1f6a53e15e550dfed28f839a9ca22bbc88f025c25b408447b"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:29.160937+00:00",
-      "first_seen_local": "2026-12-15T11:59:29.160934-05:00",
-      "last_updated_utc": "2026-12-15T16:59:29.160937+00:00",
-      "last_updated_local": "2026-12-15T11:59:29.160934-05:00"
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
     },
     {
-      "title": "Cyberattacks Hit Australian Police, Legal Aid and TAFE, Exposing Details of 1,600 Students and Staff",
-      "url": "https://cybersecuritynews.com/cyberattacks-hit-australian-police/",
-      "published": "Tue, 15 Dec 2026 08:46:15 +0000",
-      "published_utc": "2026-12-15T08:46:15+00:00",
-      "summary": "<p>Cybersecurity incidents involving NSW Police, Legal Aid NSW and TAFE NSW came to light on December 15, with the education provider confirming that an outside party accessed email addresses and user IDs belonging to about 1,600 students and staff. Authorities have not released an affected-person count for the Legal Aid incident or the breach involving [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cyberattacks-hit-australian-police/\">Cyberattacks Hit Australian Police, Legal Aid and TAFE, Exposing Details of 1,600 Students and Staff</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183677",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/cyberattacks-hit-australian-police",
-      "content_hash": "9e5c229d736882fc1912cc18680c439c3157768b35b052ebbf8ffd1d7745845b",
-      "detected_via": [
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "FEEDBURNER": "9e5c229d736882fc1912cc18680c439c3157768b35b052ebbf8ffd1d7745845b"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "FEEDBURNER",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "AI Hackers Hijack Software Updates to Spread Password-Stealing Malware Across 1,000+ Devices",
-      "url": "https://cybersecuritynews.com/ai-hackers-hijack-software-updates/",
-      "published": "Tue, 15 Dec 2026 08:21:50 +0000",
-      "published_utc": "2026-12-15T08:21:50+00:00",
-      "summary": "<p>Attackers hijacked the software update channel for DEUTZ SerDia, an engine diagnostic tool from German manufacturer DEUTZ AG, to spread password-stealing malware to more than 1,000 Windows devices across hundreds of enterprises. The campaign turned a routine update check into a way to deliver malicious files and send revised versions to the same devices without [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-hackers-hijack-software-updates/\">AI Hackers Hijack Software Updates to Spread Password-Stealing Malware Across 1,000+ Devices</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=183559",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ai-hackers-hijack-software-updates",
-      "content_hash": "3356ba5727496651cb40f3f7dce2efbc30c920febd353442a8de350151b9446b",
-      "detected_via": [
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "FEEDBURNER": "3356ba5727496651cb40f3f7dce2efbc30c920febd353442a8de350151b9446b"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "FEEDBURNER",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:24.004057+00:00",
-      "first_seen_local": "2026-12-15T11:59:24.004054-05:00",
-      "last_updated_utc": "2026-12-15T16:59:24.004057+00:00",
-      "last_updated_local": "2026-12-15T11:59:24.004054-05:00"
-    },
-    {
-      "title": "Best SOAR Tools for Enterprises in 2027: Top 10 Ranked and Compared",
-      "url": "https://gbhackers.com/best-soar-tools-for-enterprises/",
-      "published": "Tue, 15 Dec 2026 07:12:12 +0000",
-      "published_utc": "2026-12-15T07:12:12+00:00",
-      "summary": "<p>Enterprise SOAR is about industrializing response. A large SOC drowns in alerts, juggles dozens of security tools, and runs incident processes that must be consistent, auditable, and fast at scale. SOAR is the connective tissue the platform that orchestrates tools, automates playbooks, and manages cases so a staffed team operates as one machine rather than [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/best-soar-tools-for-enterprises/\">Best SOAR Tools for Enterprises in 2027: Top 10 Ranked and Compared</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=216011",
+      "title": "Hackers Turn Christmas Invitations and Greeting Cards Into Corporate Malware Traps",
+      "url": "https://gbhackers.com/christmas-themed-cyberattacks/",
+      "published": "Wed, 16 Dec 2026 06:39:10 +0000",
+      "published_utc": "2026-12-16T06:39:10+00:00",
+      "summary": "<p>Attackers are using the holiday season to disguise credential theft and remote-access delivery as ordinary business messages. Security teams are also running with reduced staffing at the time of year when these lures look most believable. In the weeks before Christmas and New Year, employees at US businesses routinely get unfamiliar senders, unexpected attachments, external [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/christmas-themed-cyberattacks/\">Hackers Turn Christmas Invitations and Greeting Cards Into Corporate Malware Traps</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216748",
       "source": "GBHackers",
       "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/best-soar-tools-for-enterprises",
-      "content_hash": "9008bf6efb7a35a2bc4c84e2e009455cf7a63109590bf7e47cba4a05e17ecb02",
+      "article_key": "gbhackers.com/christmas-themed-cyberattacks",
+      "content_hash": "370a97e1db62237c2354633ce49e8a0a9d921a24ccff680d23187dde35d58317",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "370a97e1db62237c2354633ce49e8a0a9d921a24ccff680d23187dde35d58317",
+        "FEEDBURNER": "370a97e1db62237c2354633ce49e8a0a9d921a24ccff680d23187dde35d58317"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
+    },
+    {
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "http://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "published": "Wed, 16 Dec 2026 06:26:32 +0000",
+      "published_utc": "2026-12-16T06:26:32+00:00",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\n\nOracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".\n\nIt lives in XML DB, a built-in part of the database that handles web requests and",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6689376508304902877",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "content_hash": "dfd3811b36885dd51ffeb43a1d455e2c3126a6898e309655895fb7d1d657d507",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "dfd3811b36885dd51ffeb43a1d455e2c3126a6898e309655895fb7d1d657d507",
+        "FEEDBURNER": "dfd3811b36885dd51ffeb43a1d455e2c3126a6898e309655895fb7d1d657d507"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:33.000784+00:00",
+      "first_seen_local": "2026-12-16T02:58:33.000782-05:00",
+      "last_updated_utc": "2026-12-16T07:58:33.000784+00:00",
+      "last_updated_local": "2026-12-16T02:58:33.000782-05:00"
+    },
+    {
+      "title": "OpenAI Unveils GPT-6’s Real-Time AI Adaptation to Exploit NGINX HTTP/2 Vulnerability",
+      "url": "https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/",
+      "published": "Wed, 16 Dec 2026 06:14:32 +0000",
+      "published_utc": "2026-12-16T06:14:32+00:00",
+      "summary": "<p>OpenAI says its GPT-6 Cyber model achieved remote code execution in every observed trial against an NGINX HTTP/2 vulnerability on a heavily loaded Rocky Linux test server. A conventional exploit for the same flaw stopped every time under the same conditions. The December 15 research points to a problem for defenders: a bug that proves [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw/\">OpenAI Unveils GPT-6&#8217;s Real-Time AI Adaptation to Exploit NGINX HTTP/2 Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184124",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/openai-gpt-6-cyber-exploiting-nginx-http-2-flaw",
+      "content_hash": "94b9db7797435d03444254c01e4a58a014d90cd49a1502bb63ae0ee07566dc85",
       "detected_via": [
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "FEEDBURNER": "9008bf6efb7a35a2bc4c84e2e009455cf7a63109590bf7e47cba4a05e17ecb02"
+        "FEEDBURNER": "94b9db7797435d03444254c01e4a58a014d90cd49a1502bb63ae0ee07566dc85"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "FEEDBURNER",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-15T16:59:23.385097+00:00",
-      "first_seen_local": "2026-12-15T11:59:23.385087-05:00",
-      "last_updated_utc": "2026-12-15T16:59:23.385097+00:00",
-      "last_updated_local": "2026-12-15T11:59:23.385087-05:00"
+      "first_seen_utc": "2026-12-16T07:58:29.665806+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.665803-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.665806+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.665803-05:00"
+    },
+    {
+      "title": "ClickFix Attack Uses Trojanized OutlineVPN Client to Deliver SnappyClient Remote Access Malware",
+      "url": "https://gbhackers.com/snappyclient-malware-delivery/",
+      "published": "Wed, 16 Dec 2026 06:11:45 +0000",
+      "published_utc": "2026-12-16T06:11:45+00:00",
+      "summary": "<p>A honeynet replica of an insurance underwriting manager pasted a single command into an admin terminal after visiting a compromised law-firm site. Within 2 minutes 19 seconds, browser credentials and cookies were leaving the network. The attacker then held access for about 121 hours, from December 5 to 10, 2026. The victim loaded adplaw[.]com, a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/snappyclient-malware-delivery/\">ClickFix Attack Uses Trojanized OutlineVPN Client to Deliver SnappyClient Remote Access Malware</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216702",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/snappyclient-malware-delivery",
+      "content_hash": "6f66d3011076ece8abe4a3f6434b6858727a31d56d757377e65826ae8ad73894",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6f66d3011076ece8abe4a3f6434b6858727a31d56d757377e65826ae8ad73894",
+        "FEEDBURNER": "6f66d3011076ece8abe4a3f6434b6858727a31d56d757377e65826ae8ad73894"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
+    },
+    {
+      "title": "Oracle Releases VirtualBox 7.2.24 to Address Security Vulnerabilities",
+      "url": "https://gbhackers.com/oracle-releases-virtualbox-7-2-24/",
+      "published": "Wed, 16 Dec 2026 06:01:15 +0000",
+      "published_utc": "2026-12-16T06:01:15+00:00",
+      "summary": "<p>Oracle released VirtualBox 7.2.24 to address security vulnerabilities in its desktop virtualization software. The release notes for this maintenance update mention only &#8220;security-related fixes&#8221; and do not specify individual vulnerabilities or indicate whether any have been exploited in the wild. Oracle&#8217;s download archive includes the updated host installers, a corresponding Extension Pack, and a separate [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/oracle-releases-virtualbox-7-2-24/\">Oracle Releases VirtualBox 7.2.24 to Address Security Vulnerabilities</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216709",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/oracle-releases-virtualbox-7-2-24",
+      "content_hash": "fb2bb5450d941251a953cd98a593fa4bc87dba44b8a77d91f4a9dc08edbcf63d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "fb2bb5450d941251a953cd98a593fa4bc87dba44b8a77d91f4a9dc08edbcf63d",
+        "FEEDBURNER": "fb2bb5450d941251a953cd98a593fa4bc87dba44b8a77d91f4a9dc08edbcf63d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
+    },
+    {
+      "title": "Trezor Shipping Partner Data Breach Exposes Personal Information of 114,133 Customers",
+      "url": "https://gbhackers.com/trezor-shipping-partner-data-breach/",
+      "published": "Wed, 16 Dec 2026 05:47:03 +0000",
+      "published_utc": "2026-12-16T05:47:03+00:00",
+      "summary": "<p>Trezor has reported a data breach involving its shipping partner, Skladon, that exposed personal information for 114,133 customers across two newly disclosed datasets. The leaked records included names, phone numbers, delivery addresses, email addresses, and order details. Trezor confirmed that its own systems were not compromised and that the incident did not affect its hardware [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/trezor-shipping-partner-data-breach/\">Trezor Shipping Partner Data Breach Exposes Personal Information of 114,133 Customers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216697",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/trezor-shipping-partner-data-breach",
+      "content_hash": "a7aa440c4efe45b23e57c19a2e03d86b5caa591b3fe760184bf6a93563bb77bc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a7aa440c4efe45b23e57c19a2e03d86b5caa591b3fe760184bf6a93563bb77bc",
+        "FEEDBURNER": "a7aa440c4efe45b23e57c19a2e03d86b5caa591b3fe760184bf6a93563bb77bc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "http://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "published": "Wed, 16 Dec 2026 05:46:48 +0000",
+      "published_utc": "2026-12-16T05:46:48+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-225984487596673739",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "content_hash": "1161ed2d0d9c2485d86f65a1be6d3eb8bc9c87e018fae33224fac7776ff2ee4e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1161ed2d0d9c2485d86f65a1be6d3eb8bc9c87e018fae33224fac7776ff2ee4e",
+        "FEEDBURNER": "1161ed2d0d9c2485d86f65a1be6d3eb8bc9c87e018fae33224fac7776ff2ee4e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:33.000784+00:00",
+      "first_seen_local": "2026-12-16T02:58:33.000782-05:00",
+      "last_updated_utc": "2026-12-16T07:58:33.000784+00:00",
+      "last_updated_local": "2026-12-16T02:58:33.000782-05:00"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Gives Hackers Remote Access to Windows PCs While Evading Security Scans",
+      "url": "https://gbhackers.com/pendlock-rust-backdoor/",
+      "published": "Wed, 16 Dec 2026 05:41:27 +0000",
+      "published_utc": "2026-12-16T05:41:27+00:00",
+      "summary": "<p>Pendlock, a two-part Rust implant that runs only on victims the operator has approved. It was found in two intrusions, one in the United Kingdom and one in Italy. Its gating and per-download encryption are designed to defeat sandboxes and hash-based detection. The first stage is a roughly 200 KB Rust stager. It fingerprints the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/pendlock-rust-backdoor/\">New Pendlock Rust Backdoor Gives Hackers Remote Access to Windows PCs While Evading Security Scans</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216666",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/pendlock-rust-backdoor",
+      "content_hash": "e18d312501f02478c070a16440970791abc85972686ee6d2399411fa2d30ef84",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e18d312501f02478c070a16440970791abc85972686ee6d2399411fa2d30ef84",
+        "FEEDBURNER": "e18d312501f02478c070a16440970791abc85972686ee6d2399411fa2d30ef84"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
+    },
+    {
+      "title": "Google Chrome 159 Security Update Covers 236 Vulnerabilities, Including 22 Critical Flaws",
+      "url": "https://cybersecuritynews.com/google-chrome-159-security-update/",
+      "published": "Wed, 16 Dec 2026 05:34:25 +0000",
+      "published_utc": "2026-12-16T05:34:25+00:00",
+      "summary": "<p>Google began rolling out a Chrome 159 security update on December 15, 2026, that fixes 236 vulnerabilities, including 22 rated critical. The desktop Stable release moves Windows and macOS to versions 159.0.8154.107 or 159.0.8154.108 and Linux to 159.0.8154.107. Google says the rollout will take days or weeks, but users can check for the update now [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-chrome-159-security-update/\">Google Chrome 159 Security Update Covers 236 Vulnerabilities, Including 22 Critical Flaws</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184112",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/google-chrome-159-security-update",
+      "content_hash": "f94a62e6d3cb23f89999772b57bc3da74ab1725f9d4aa3520cfc7abc3123df0b",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "f94a62e6d3cb23f89999772b57bc3da74ab1725f9d4aa3520cfc7abc3123df0b"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.665806+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.665803-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.665806+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.665803-05:00"
+    },
+    {
+      "title": "Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks",
+      "url": "https://gbhackers.com/trend-micro-data-breach/",
+      "published": "Wed, 16 Dec 2026 05:20:09 +0000",
+      "published_utc": "2026-12-16T05:20:09+00:00",
+      "summary": "<p>Trend Micro disclosed on December 15 that attackers stole customer information, including partner portal passwords, from a Microsoft Internet Information Services server during a global wave of NemesIIS attacks. The cybersecurity company reset all affected passwords and said it had not confirmed any unauthorized logins using the exposed information. Trend Micro said it identified more [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/trend-micro-data-breach/\">Trend Micro Data Breach Exposes Customer Credentials in Ongoing NemesIIS Attacks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=216665",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/trend-micro-data-breach",
+      "content_hash": "51d8789cd85c7c4dc9246428c3e025cdd079b7df8cffd363668316401a38d6cb",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "51d8789cd85c7c4dc9246428c3e025cdd079b7df8cffd363668316401a38d6cb",
+        "FEEDBURNER": "51d8789cd85c7c4dc9246428c3e025cdd079b7df8cffd363668316401a38d6cb"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:29.228696+00:00",
+      "first_seen_local": "2026-12-16T02:58:29.228694-05:00",
+      "last_updated_utc": "2026-12-16T07:58:29.228696+00:00",
+      "last_updated_local": "2026-12-16T02:58:29.228694-05:00"
     }
   ]
 }

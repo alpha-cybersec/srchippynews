@@ -2,8 +2,90 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 118,
+  "article_count": 121,
   "articles": [
+    {
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "http://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "published": "Wed, 16 Dec 2026 07:14:09 +0000",
+      "published_utc": "2026-12-16T07:14:09+00:00",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.\n\nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2683989991067057690",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "content_hash": "de864dcc50e2971ba5ac666bcc54c916b7fe1fcef55488136b3764f3a9472177",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "de864dcc50e2971ba5ac666bcc54c916b7fe1fcef55488136b3764f3a9472177"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:33.000784+00:00",
+      "first_seen_local": "2026-12-16T02:58:33.000782-05:00",
+      "last_updated_utc": "2026-12-16T07:58:33.000784+00:00",
+      "last_updated_local": "2026-12-16T02:58:33.000782-05:00"
+    },
+    {
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "http://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "published": "Wed, 16 Dec 2026 06:26:32 +0000",
+      "published_utc": "2026-12-16T06:26:32+00:00",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.\n\nOracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".\n\nIt lives in XML DB, a built-in part of the database that handles web requests and",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6689376508304902877",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "content_hash": "dfd3811b36885dd51ffeb43a1d455e2c3126a6898e309655895fb7d1d657d507",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "dfd3811b36885dd51ffeb43a1d455e2c3126a6898e309655895fb7d1d657d507",
+        "FEEDBURNER": "dfd3811b36885dd51ffeb43a1d455e2c3126a6898e309655895fb7d1d657d507"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:33.000784+00:00",
+      "first_seen_local": "2026-12-16T02:58:33.000782-05:00",
+      "last_updated_utc": "2026-12-16T07:58:33.000784+00:00",
+      "last_updated_local": "2026-12-16T02:58:33.000782-05:00"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "http://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "published": "Wed, 16 Dec 2026 05:46:48 +0000",
+      "published_utc": "2026-12-16T05:46:48+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-225984487596673739",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "content_hash": "1161ed2d0d9c2485d86f65a1be6d3eb8bc9c87e018fae33224fac7776ff2ee4e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1161ed2d0d9c2485d86f65a1be6d3eb8bc9c87e018fae33224fac7776ff2ee4e",
+        "FEEDBURNER": "1161ed2d0d9c2485d86f65a1be6d3eb8bc9c87e018fae33224fac7776ff2ee4e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-16T07:58:33.000784+00:00",
+      "first_seen_local": "2026-12-16T02:58:33.000782-05:00",
+      "last_updated_utc": "2026-12-16T07:58:33.000784+00:00",
+      "last_updated_local": "2026-12-16T02:58:33.000782-05:00"
+    },
     {
       "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
       "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",

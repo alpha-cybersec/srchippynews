@@ -10,8 +10,16 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 11,
+      "article_count": 12,
       "articles": [
+        {
+          "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+          "url": "http://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+          "published": "Wed, 16 Dec 2026 19:26:51 +0000",
+          "published_utc": "2026-12-16T19:26:51+00:00",
+          "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7202638520708451717"
+        },
         {
           "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
           "url": "http://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -49,7 +57,7 @@
           "url": "http://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
           "published": "Wed, 16 Dec 2026 12:54:08 +0000",
           "published_utc": "2026-12-16T12:54:08+00:00",
-          "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
+          "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
           "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3185036247850041397"
         },
         {
@@ -111,8 +119,24 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 10,
+      "article_count": 12,
       "articles": [
+        {
+          "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+          "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+          "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+          "published_utc": "2026-12-16T19:26:51+00:00",
+          "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+          "id": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+        },
+        {
+          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+          "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+          "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+          "published_utc": "2026-12-16T18:49:03+00:00",
+          "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.\n\nThe company said it learned of the attacks in",
+          "id": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+        },
         {
           "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
           "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
@@ -142,7 +166,7 @@
           "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
           "published": "Wed, 16 Dec 2026 18:24:08 +0530",
           "published_utc": "2026-12-16T12:54:08+00:00",
-          "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
+          "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
           "id": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
         },
         {

@@ -1,12 +1,40 @@
 {
   "date": "2026-12-16",
-  "article_count": 44,
+  "article_count": 45,
   "sources": {
-    "thehackernews": 11,
+    "thehackernews": 12,
     "cybersecuritynews": 13,
     "gbhackers": 20
   },
   "articles": [
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "http://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "Wed, 16 Dec 2026 19:26:51 +0000",
+      "published_utc": "2026-12-16T19:26:51+00:00",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7202638520708451717",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "content_hash": "c887680316e00f31f9e640dcd8e6e280d1ebb935c77d2481fd22d6a52b5462bf",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c887680316e00f31f9e640dcd8e6e280d1ebb935c77d2481fd22d6a52b5462bf",
+        "FEEDBURNER": "c887680316e00f31f9e640dcd8e6e280d1ebb935c77d2481fd22d6a52b5462bf"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T00:52:56.993887+00:00",
+      "first_seen_local": "2026-12-16T19:52:56.993885-05:00",
+      "last_updated_utc": "2026-12-17T00:52:56.993887+00:00",
+      "last_updated_local": "2026-12-16T19:52:56.993885-05:00"
+    },
     {
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "url": "http://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -330,28 +358,29 @@
       "url": "http://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "published": "Wed, 16 Dec 2026 12:54:08 +0000",
       "published_utc": "2026-12-16T12:54:08+00:00",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nWhether the attacker obtained any secret is unresolved. No tampered software release has turned",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16.\n\nTwo of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages.\n\nThe attacker did obtain secrets. In a statement",
       "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3185036247850041397",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
       "article_key": "thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "content_hash": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b",
+      "content_hash": "359c0955de5aa57fdabdd89a819acd7554a784f2f7378fdb09a3f1dabc7e4f81",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b",
-        "FEEDBURNER": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b"
+        "ORIGINAL": "359c0955de5aa57fdabdd89a819acd7554a784f2f7378fdb09a3f1dabc7e4f81",
+        "FEEDBURNER": "359c0955de5aa57fdabdd89a819acd7554a784f2f7378fdb09a3f1dabc7e4f81"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
+      "event_type": "UPDATED",
+      "previous_content_hash": "125864c70073329cf5fc4987560bf2c41302bc7281c6c128549b73d86aeb119b",
+      "version": 2,
       "first_seen_utc": "2026-12-16T18:51:48.991718+00:00",
       "first_seen_local": "2026-12-16T13:51:48.991716-05:00",
-      "last_updated_utc": "2026-12-16T18:51:48.991718+00:00",
-      "last_updated_local": "2026-12-16T13:51:48.991716-05:00"
+      "last_updated_utc": "2026-12-17T00:52:56.993887+00:00",
+      "last_updated_local": "2026-12-16T19:52:56.993885-05:00"
     },
     {
       "title": "Hackers Target Israeli Defense-Linked Firm With New RandReaper UEFI Wiper to Destroy Data",

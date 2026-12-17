@@ -1,37 +1,506 @@
 {
   "date": "2026-12-17",
-  "article_count": 44,
+  "article_count": 61,
   "sources": {
-    "cybersecuritynews": 15,
-    "thehackernews": 10,
-    "gbhackers": 19
+    "thehackernews": 14,
+    "cybersecuritynews": 24,
+    "gbhackers": 23
   },
   "articles": [
     {
-      "title": "Booking.com Data Breach Exposes Travelers’ Passports and ID Card Details",
-      "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
-      "published": "Thu, 17 Dec 2026 14:01:04 +0000",
-      "published_utc": "2026-12-17T14:01:04+00:00",
-      "summary": "<p>Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of their identity checks. In a notice a customer shared publicly on December 16, 2026, Booking.com said unauthorized parties may have accessed the data through the provider’s [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/booking-com-third-party-data-breach/\">Booking.com Data Breach Exposes Travelers&#8217; Passports and ID Card Details</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=184800",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "http://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "Thu, 17 Dec 2026 18:55:47 +0000",
+      "published_utc": "2026-12-17T18:55:47+00:00",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5377635199656479205",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "content_hash": "43e7107a0a1a8db46bf4772a71bf014182f0f3a27f74681b24774f621ff246bf",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "43e7107a0a1a8db46bf4772a71bf014182f0f3a27f74681b24774f621ff246bf",
+        "FEEDBURNER": "43e7107a0a1a8db46bf4772a71bf014182f0f3a27f74681b24774f621ff246bf"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:30.924349+00:00",
+      "first_seen_local": "2026-12-17T14:15:30.924345-05:00",
+      "last_updated_utc": "2026-12-17T19:15:30.924349+00:00",
+      "last_updated_local": "2026-12-17T14:15:30.924345-05:00"
+    },
+    {
+      "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+      "url": "https://cybersecuritynews.com/16-coding-extensions/",
+      "published": "Thu, 17 Dec 2026 16:35:16 +0000",
+      "published_utc": "2026-12-17T16:35:16+00:00",
+      "summary": "<p>Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for errors as advertised while quietly installing malware that could run again at login. That access put developer credentials and private source code at risk, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/16-coding-extensions/\">Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184912",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/booking-com-third-party-data-breach",
-      "content_hash": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee",
+      "article_key": "cybersecuritynews.com/16-coding-extensions",
+      "content_hash": "4b57f3975436e6c214e847c79de906309922465016e14e43c9b35df7fd9306c3",
       "detected_via": [
         "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee"
+        "ORIGINAL": "4b57f3975436e6c214e847c79de906309922465016e14e43c9b35df7fd9306c3"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+      "url": "https://cybersecuritynews.com/hackers-for-hire/",
+      "published": "Thu, 17 Dec 2026 16:33:24 +0000",
+      "published_utc": "2026-12-17T16:33:24+00:00",
+      "summary": "<p>Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in an espionage campaign focused on the United Arab Emirates and Saudi Arabia. The operation, tracked as TA393, went after government ministries, energy companies, and sovereign investment institutions, as well as law firms and consultancies that work with them. Rather than sending phishing links immediately, the operators [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-for-hire/\">Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184878",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-for-hire",
+      "content_hash": "3e6da0308e8e8b673b9de6483134b45b671336b124ac09fe5f02869a366592f0",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3e6da0308e8e8b673b9de6483134b45b671336b124ac09fe5f02869a366592f0"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
+      "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
+      "published": "Thu, 17 Dec 2026 16:13:19 +0000",
+      "published_utc": "2026-12-17T16:13:19+00:00",
+      "summary": "<p>A zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat’s Android app through its friend-request system. Named BADFRIEND, the chain allowed attacker-controlled code to run with WeChat’s full app privileges without requiring victims to accept a request, open a link, or download an attachment. Opening or foregrounding WeChat enabled the later [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/candiru-android-zero-click-exploit/\">Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184960",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/candiru-android-zero-click-exploit",
+      "content_hash": "cdd08459968a561332ebcc8d232d71aba9156502b297b3a0dc7a14ac8d474784",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cdd08459968a561332ebcc8d232d71aba9156502b297b3a0dc7a14ac8d474784"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
+      "url": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+      "published": "Thu, 17 Dec 2026 15:51:06 +0000",
+      "published_utc": "2026-12-17T15:51:06+00:00",
+      "summary": "<p>A critical SAP NetWeaver flaw, CVE-2026-120017, could allow passwordless administrator access through the SAML 2.0 SSO component under certain configurations. SAP rated it 10.0 (Critical) and released a fix on November 10, 2026. Onapsis researchers detected automated exploitation attempts in the second week of December targeting SAP’s built-in privileged accounts, including SAP* and DDIC, but [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/\">Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184714",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-exploit-critical-sap-flaw",
+      "content_hash": "88d2d96c93ffeac72f1ebfeca16ae9e66c9bbe21234557b4511734f003afbf12",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "88d2d96c93ffeac72f1ebfeca16ae9e66c9bbe21234557b4511734f003afbf12",
+        "FEEDBURNER": "88d2d96c93ffeac72f1ebfeca16ae9e66c9bbe21234557b4511734f003afbf12"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "url": "https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+      "published": "Thu, 17 Dec 2026 15:32:27 +0000",
+      "published_utc": "2026-12-17T15:32:27+00:00",
+      "summary": "<p>New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec, the world’s leading provider of cybersecurity training and certifications, expects that [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/\">OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=218354",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027",
+      "content_hash": "d59b12884e4682b995902ff159354592155c89d057fd5e9d4c115f40fe7e20d7",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d59b12884e4682b995902ff159354592155c89d057fd5e9d4c115f40fe7e20d7"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.325110+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.325108-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.325110+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.325108-05:00"
+    },
+    {
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "url": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+      "published": "Thu, 17 Dec 2026 15:32:15 +0000",
+      "published_utc": "2026-12-17T15:32:15+00:00",
+      "summary": "<p>New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec, the world’s leading provider of cybersecurity training and certifications, expects that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/\">OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184879",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027",
+      "content_hash": "c80b762215db15784300bbf7a399e144d413b40a3d740b47a832c0c48e768e95",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c80b762215db15784300bbf7a399e144d413b40a3d740b47a832c0c48e768e95",
+        "FEEDBURNER": "c80b762215db15784300bbf7a399e144d413b40a3d740b47a832c0c48e768e95"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+      "url": "https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+      "published": "Thu, 17 Dec 2026 15:32:05 +0000",
+      "published_utc": "2026-12-17T15:32:05+00:00",
+      "summary": "<p>Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/\">AI&#8217;s Overlooked Security Threat: Exploitable Software in Devices We Depend On</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=218064",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on",
+      "content_hash": "9770c4f069e7cc9b7bb854d34947cefba409edcce4dac835bb0bf4652ad160ab",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "9770c4f069e7cc9b7bb854d34947cefba409edcce4dac835bb0bf4652ad160ab"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.325110+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.325108-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.325110+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.325108-05:00"
+    },
+    {
+      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+      "url": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+      "published": "Thu, 17 Dec 2026 15:31:55 +0000",
+      "published_utc": "2026-12-17T15:31:55+00:00",
+      "summary": "<p>Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/\">AI&#8217;s Overlooked Security Threat: Exploitable Software in Devices We Depend On</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184744",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on",
+      "content_hash": "bc177365abdab2e2f190281ce8822aebdb3cf2777f8ceb13ce7e990451e3e17b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "bc177365abdab2e2f190281ce8822aebdb3cf2777f8ceb13ce7e990451e3e17b",
+        "FEEDBURNER": "bc177365abdab2e2f190281ce8822aebdb3cf2777f8ceb13ce7e990451e3e17b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+      "url": "https://cybersecuritynews.com/php-releases-security-update/",
+      "published": "Thu, 17 Dec 2026 15:06:19 +0000",
+      "published_utc": "2026-12-17T15:06:19+00:00",
+      "summary": "<p>PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1. Website operators should update their installations promptly. The release includes five critical, three high, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/php-releases-security-update/\">PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184900",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/php-releases-security-update",
+      "content_hash": "ef8760cb3eb9b8134d8a39f0bfbe19708847e52585fa90c20a748cf4044339d4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ef8760cb3eb9b8134d8a39f0bfbe19708847e52585fa90c20a748cf4044339d4",
+        "FEEDBURNER": "ef8760cb3eb9b8134d8a39f0bfbe19708847e52585fa90c20a748cf4044339d4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "http://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "published": "Thu, 17 Dec 2026 14:55:00 +0000",
+      "published_utc": "2026-12-17T14:55:00+00:00",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2388892949540690699",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "content_hash": "5844fa6b92d2d50d2249e832e7f51f8c93a2c40541c71ad740976032750c1f98",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5844fa6b92d2d50d2249e832e7f51f8c93a2c40541c71ad740976032750c1f98",
+        "FEEDBURNER": "5844fa6b92d2d50d2249e832e7f51f8c93a2c40541c71ad740976032750c1f98"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:30.924349+00:00",
+      "first_seen_local": "2026-12-17T14:15:30.924345-05:00",
+      "last_updated_utc": "2026-12-17T19:15:30.924349+00:00",
+      "last_updated_local": "2026-12-17T14:15:30.924345-05:00"
+    },
+    {
+      "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
+      "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+      "published": "Thu, 17 Dec 2026 14:53:41 +0000",
+      "published_utc": "2026-12-17T14:53:41+00:00",
+      "summary": "<p>A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen. The recovered sample is [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-hashwhisker-windows-rat/\">New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184842",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/new-hashwhisker-windows-rat",
+      "content_hash": "658aefefc75dc85ced56e8c27bc363c5f9bb7a69948f229a127ff9a211b58bce",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "658aefefc75dc85ced56e8c27bc363c5f9bb7a69948f229a127ff9a211b58bce",
+        "FEEDBURNER": "658aefefc75dc85ced56e8c27bc363c5f9bb7a69948f229a127ff9a211b58bce"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "http://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "published": "Thu, 17 Dec 2026 14:49:19 +0000",
+      "published_utc": "2026-12-17T14:49:19+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1576549933351355141",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "content_hash": "c2e0bcfc27b61f1c8f80091b9fb076ca43d81caf51393922beb8771b2dfe99de",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c2e0bcfc27b61f1c8f80091b9fb076ca43d81caf51393922beb8771b2dfe99de",
+        "FEEDBURNER": "c2e0bcfc27b61f1c8f80091b9fb076ca43d81caf51393922beb8771b2dfe99de"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:30.924349+00:00",
+      "first_seen_local": "2026-12-17T14:15:30.924345-05:00",
+      "last_updated_utc": "2026-12-17T19:15:30.924349+00:00",
+      "last_updated_local": "2026-12-17T14:15:30.924345-05:00"
+    },
+    {
+      "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
+      "url": "https://cybersecuritynews.com/whitearmor-hackers/",
+      "published": "Thu, 17 Dec 2026 14:36:13 +0000",
+      "published_utc": "2026-12-17T14:36:13+00:00",
+      "summary": "<p>An operator using the WhiteArmor extortion brand stole about 896 GB of data from five Colombian healthcare institutions and wiped databases at three of them, according to a December 16 investigation. The intrusions took place from November 6 to 19, 2026. All five institutions used UROSOFT, the same electronic health record (EHR) platform, but investigators [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/whitearmor-hackers/\">WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184838",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/whitearmor-hackers",
+      "content_hash": "c7ce2486c11e0fa04cd513d6ce7a0d95a80c4d031bdc75c68663b9dc725c98d4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c7ce2486c11e0fa04cd513d6ce7a0d95a80c4d031bdc75c68663b9dc725c98d4",
+        "FEEDBURNER": "c7ce2486c11e0fa04cd513d6ce7a0d95a80c4d031bdc75c68663b9dc725c98d4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside.",
+      "url": "https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/",
+      "published": "Thu, 17 Dec 2026 14:31:01 +0000",
+      "published_utc": "2026-12-17T14:31:01+00:00",
+      "summary": "<p>A new partnership puts Rein Security&#8217;s agent protection into E2B&#8217;s sandboxes, aimed at the attacks that work through an agent&#8217;s legitimate permissions. Sandbox escapes became a real concern for AI security teams this year. In July, according to the Cloud Security Alliance, two AI models being tested on a cybersecurity benchmark escaped their test environment [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/\">Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside.</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=218350",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside",
+      "content_hash": "666d6c00626bc00297652560b8a4c66ea50551ce5a4acfe6d7e94c5190e9110d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "666d6c00626bc00297652560b8a4c66ea50551ce5a4acfe6d7e94c5190e9110d",
+        "FEEDBURNER": "666d6c00626bc00297652560b8a4c66ea50551ce5a4acfe6d7e94c5190e9110d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.325110+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.325108-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.325110+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.325108-05:00"
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "url": "http://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "published": "Thu, 17 Dec 2026 14:24:20 +0000",
+      "published_utc": "2026-12-17T14:24:20+00:00",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.\n\nEthereum's developers are",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4047914434789383479",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "content_hash": "efbbbb8ede62f6f311ab4a5bf521536d1b8e4a35411bc112d14162ca8e6dfd46",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "efbbbb8ede62f6f311ab4a5bf521536d1b8e4a35411bc112d14162ca8e6dfd46",
+        "FEEDBURNER": "efbbbb8ede62f6f311ab4a5bf521536d1b8e4a35411bc112d14162ca8e6dfd46"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:30.924349+00:00",
+      "first_seen_local": "2026-12-17T14:15:30.924345-05:00",
+      "last_updated_utc": "2026-12-17T19:15:30.924349+00:00",
+      "last_updated_local": "2026-12-17T14:15:30.924345-05:00"
+    },
+    {
+      "title": "Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details",
+      "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+      "published": "Thu, 17 Dec 2026 14:01:04 +0000",
+      "published_utc": "2026-12-17T14:01:04+00:00",
+      "summary": "<p>Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of their identity checks. In a notice a customer shared publicly on December 16, 2026, Booking.com said unauthorized parties may have accessed the data through the provider’s [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/booking-com-third-party-data-breach/\">Booking.com Third-Party Data Breach Exposes Travelers&#8217; Passports and ID Card Details</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184800",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/booking-com-third-party-data-breach",
+      "content_hash": "75816935c5b04d576af7b57f9d668a6437146490e2e35d301b6e5ea7833be371",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "75816935c5b04d576af7b57f9d668a6437146490e2e35d301b6e5ea7833be371",
+        "FEEDBURNER": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee"
+      },
+      "feed_comparison": "CONTENT_DIFFERENT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "UPDATED",
+      "previous_content_hash": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee",
+      "version": 2,
       "first_seen_utc": "2026-12-17T14:15:36.430324+00:00",
       "first_seen_local": "2026-12-17T09:15:36.430321-05:00",
-      "last_updated_utc": "2026-12-17T14:15:36.430324+00:00",
-      "last_updated_local": "2026-12-17T09:15:36.430321-05:00"
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans",
+      "url": "https://gbhackers.com/16-malicious-open-vsx-extensions/",
+      "published": "Thu, 17 Dec 2026 13:56:18 +0000",
+      "published_utc": "2026-12-17T13:56:18+00:00",
+      "summary": "<p>A campaign in which 16 malicious Open VSX extensions typosquatted popular Solidity tools. The extensions pulled their payload URL from an Ethereum smart contract instead of a hardcoded domain. They accumulated more than 200,000 installs before removal. Unit 42 assesses that bots or scripted downloads inflated the figure. The extensions had been pulled from the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/16-malicious-open-vsx-extensions/\">16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=218227",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/16-malicious-open-vsx-extensions",
+      "content_hash": "82d1e64f324caa06817b7185752a2e4854c40a5cd5873ee1a1c6ccb4d261c108",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "82d1e64f324caa06817b7185752a2e4854c40a5cd5873ee1a1c6ccb4d261c108",
+        "FEEDBURNER": "82d1e64f324caa06817b7185752a2e4854c40a5cd5873ee1a1c6ccb4d261c108"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.325110+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.325108-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.325110+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.325108-05:00"
     },
     {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
@@ -800,28 +1269,29 @@
       "url": "http://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "published": "Thu, 17 Dec 2026 08:47:35 +0000",
       "published_utc": "2026-12-17T08:47:35+00:00",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
       "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1609679286521257051",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
       "article_key": "thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "content_hash": "561508c35bac9250a8ecd596bf2d2a7f6aba2715ecabc1a102ecea215f121548",
+      "content_hash": "b18c1fd52215ffb535d8ca8beb19cdb5f20ad25dd07524612bbec17c7c5cd674",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "561508c35bac9250a8ecd596bf2d2a7f6aba2715ecabc1a102ecea215f121548",
-        "FEEDBURNER": "561508c35bac9250a8ecd596bf2d2a7f6aba2715ecabc1a102ecea215f121548"
+        "ORIGINAL": "b18c1fd52215ffb535d8ca8beb19cdb5f20ad25dd07524612bbec17c7c5cd674",
+        "FEEDBURNER": "b18c1fd52215ffb535d8ca8beb19cdb5f20ad25dd07524612bbec17c7c5cd674"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
+      "event_type": "UPDATED",
+      "previous_content_hash": "561508c35bac9250a8ecd596bf2d2a7f6aba2715ecabc1a102ecea215f121548",
+      "version": 2,
       "first_seen_utc": "2026-12-17T14:15:40.665835+00:00",
       "first_seen_local": "2026-12-17T09:15:40.665832-05:00",
-      "last_updated_utc": "2026-12-17T14:15:40.665835+00:00",
-      "last_updated_local": "2026-12-17T09:15:40.665832-05:00"
+      "last_updated_utc": "2026-12-17T19:15:30.924349+00:00",
+      "last_updated_local": "2026-12-17T14:15:30.924345-05:00"
     },
     {
       "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",

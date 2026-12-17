@@ -2,33 +2,282 @@
   "month": "2026-12",
   "source": "Cyber Security News",
   "source_slug": "cybersecuritynews",
-  "article_count": 164,
+  "article_count": 173,
   "articles": [
     {
-      "title": "Booking.com Data Breach Exposes Travelers’ Passports and ID Card Details",
-      "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
-      "published": "Thu, 17 Dec 2026 14:01:04 +0000",
-      "published_utc": "2026-12-17T14:01:04+00:00",
-      "summary": "<p>Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of their identity checks. In a notice a customer shared publicly on December 16, 2026, Booking.com said unauthorized parties may have accessed the data through the provider’s [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/booking-com-third-party-data-breach/\">Booking.com Data Breach Exposes Travelers&#8217; Passports and ID Card Details</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=184800",
+      "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+      "url": "https://cybersecuritynews.com/16-coding-extensions/",
+      "published": "Thu, 17 Dec 2026 16:35:16 +0000",
+      "published_utc": "2026-12-17T16:35:16+00:00",
+      "summary": "<p>Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for errors as advertised while quietly installing malware that could run again at login. That access put developer credentials and private source code at risk, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/16-coding-extensions/\">Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184912",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/booking-com-third-party-data-breach",
-      "content_hash": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee",
+      "article_key": "cybersecuritynews.com/16-coding-extensions",
+      "content_hash": "4b57f3975436e6c214e847c79de906309922465016e14e43c9b35df7fd9306c3",
       "detected_via": [
         "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee"
+        "ORIGINAL": "4b57f3975436e6c214e847c79de906309922465016e14e43c9b35df7fd9306c3"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+      "url": "https://cybersecuritynews.com/hackers-for-hire/",
+      "published": "Thu, 17 Dec 2026 16:33:24 +0000",
+      "published_utc": "2026-12-17T16:33:24+00:00",
+      "summary": "<p>Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in an espionage campaign focused on the United Arab Emirates and Saudi Arabia. The operation, tracked as TA393, went after government ministries, energy companies, and sovereign investment institutions, as well as law firms and consultancies that work with them. Rather than sending phishing links immediately, the operators [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-for-hire/\">Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184878",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-for-hire",
+      "content_hash": "3e6da0308e8e8b673b9de6483134b45b671336b124ac09fe5f02869a366592f0",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3e6da0308e8e8b673b9de6483134b45b671336b124ac09fe5f02869a366592f0"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
+      "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
+      "published": "Thu, 17 Dec 2026 16:13:19 +0000",
+      "published_utc": "2026-12-17T16:13:19+00:00",
+      "summary": "<p>A zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat’s Android app through its friend-request system. Named BADFRIEND, the chain allowed attacker-controlled code to run with WeChat’s full app privileges without requiring victims to accept a request, open a link, or download an attachment. Opening or foregrounding WeChat enabled the later [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/candiru-android-zero-click-exploit/\">Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184960",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/candiru-android-zero-click-exploit",
+      "content_hash": "cdd08459968a561332ebcc8d232d71aba9156502b297b3a0dc7a14ac8d474784",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cdd08459968a561332ebcc8d232d71aba9156502b297b3a0dc7a14ac8d474784"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
+      "url": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+      "published": "Thu, 17 Dec 2026 15:51:06 +0000",
+      "published_utc": "2026-12-17T15:51:06+00:00",
+      "summary": "<p>A critical SAP NetWeaver flaw, CVE-2026-120017, could allow passwordless administrator access through the SAML 2.0 SSO component under certain configurations. SAP rated it 10.0 (Critical) and released a fix on November 10, 2026. Onapsis researchers detected automated exploitation attempts in the second week of December targeting SAP’s built-in privileged accounts, including SAP* and DDIC, but [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/\">Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184714",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-exploit-critical-sap-flaw",
+      "content_hash": "88d2d96c93ffeac72f1ebfeca16ae9e66c9bbe21234557b4511734f003afbf12",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "88d2d96c93ffeac72f1ebfeca16ae9e66c9bbe21234557b4511734f003afbf12",
+        "FEEDBURNER": "88d2d96c93ffeac72f1ebfeca16ae9e66c9bbe21234557b4511734f003afbf12"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+      "url": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+      "published": "Thu, 17 Dec 2026 15:32:15 +0000",
+      "published_utc": "2026-12-17T15:32:15+00:00",
+      "summary": "<p>New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec, the world’s leading provider of cybersecurity training and certifications, expects that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/\">OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184879",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027",
+      "content_hash": "c80b762215db15784300bbf7a399e144d413b40a3d740b47a832c0c48e768e95",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c80b762215db15784300bbf7a399e144d413b40a3d740b47a832c0c48e768e95",
+        "FEEDBURNER": "c80b762215db15784300bbf7a399e144d413b40a3d740b47a832c0c48e768e95"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+      "url": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+      "published": "Thu, 17 Dec 2026 15:31:55 +0000",
+      "published_utc": "2026-12-17T15:31:55+00:00",
+      "summary": "<p>Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/\">AI&#8217;s Overlooked Security Threat: Exploitable Software in Devices We Depend On</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184744",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on",
+      "content_hash": "bc177365abdab2e2f190281ce8822aebdb3cf2777f8ceb13ce7e990451e3e17b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "bc177365abdab2e2f190281ce8822aebdb3cf2777f8ceb13ce7e990451e3e17b",
+        "FEEDBURNER": "bc177365abdab2e2f190281ce8822aebdb3cf2777f8ceb13ce7e990451e3e17b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+      "url": "https://cybersecuritynews.com/php-releases-security-update/",
+      "published": "Thu, 17 Dec 2026 15:06:19 +0000",
+      "published_utc": "2026-12-17T15:06:19+00:00",
+      "summary": "<p>PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1. Website operators should update their installations promptly. The release includes five critical, three high, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/php-releases-security-update/\">PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184900",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/php-releases-security-update",
+      "content_hash": "ef8760cb3eb9b8134d8a39f0bfbe19708847e52585fa90c20a748cf4044339d4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ef8760cb3eb9b8134d8a39f0bfbe19708847e52585fa90c20a748cf4044339d4",
+        "FEEDBURNER": "ef8760cb3eb9b8134d8a39f0bfbe19708847e52585fa90c20a748cf4044339d4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
+      "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+      "published": "Thu, 17 Dec 2026 14:53:41 +0000",
+      "published_utc": "2026-12-17T14:53:41+00:00",
+      "summary": "<p>A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen. The recovered sample is [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-hashwhisker-windows-rat/\">New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184842",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/new-hashwhisker-windows-rat",
+      "content_hash": "658aefefc75dc85ced56e8c27bc363c5f9bb7a69948f229a127ff9a211b58bce",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "658aefefc75dc85ced56e8c27bc363c5f9bb7a69948f229a127ff9a211b58bce",
+        "FEEDBURNER": "658aefefc75dc85ced56e8c27bc363c5f9bb7a69948f229a127ff9a211b58bce"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
+      "url": "https://cybersecuritynews.com/whitearmor-hackers/",
+      "published": "Thu, 17 Dec 2026 14:36:13 +0000",
+      "published_utc": "2026-12-17T14:36:13+00:00",
+      "summary": "<p>An operator using the WhiteArmor extortion brand stole about 896 GB of data from five Colombian healthcare institutions and wiped databases at three of them, according to a December 16 investigation. The intrusions took place from November 6 to 19, 2026. All five institutions used UROSOFT, the same electronic health record (EHR) platform, but investigators [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/whitearmor-hackers/\">WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184838",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/whitearmor-hackers",
+      "content_hash": "c7ce2486c11e0fa04cd513d6ce7a0d95a80c4d031bdc75c68663b9dc725c98d4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c7ce2486c11e0fa04cd513d6ce7a0d95a80c4d031bdc75c68663b9dc725c98d4",
+        "FEEDBURNER": "c7ce2486c11e0fa04cd513d6ce7a0d95a80c4d031bdc75c68663b9dc725c98d4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-17T19:15:24.852969+00:00",
+      "first_seen_local": "2026-12-17T14:15:24.852966-05:00",
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
+    },
+    {
+      "title": "Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details",
+      "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+      "published": "Thu, 17 Dec 2026 14:01:04 +0000",
+      "published_utc": "2026-12-17T14:01:04+00:00",
+      "summary": "<p>Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of their identity checks. In a notice a customer shared publicly on December 16, 2026, Booking.com said unauthorized parties may have accessed the data through the provider’s [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/booking-com-third-party-data-breach/\">Booking.com Third-Party Data Breach Exposes Travelers&#8217; Passports and ID Card Details</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=184800",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/booking-com-third-party-data-breach",
+      "content_hash": "75816935c5b04d576af7b57f9d668a6437146490e2e35d301b6e5ea7833be371",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "75816935c5b04d576af7b57f9d668a6437146490e2e35d301b6e5ea7833be371",
+        "FEEDBURNER": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee"
+      },
+      "feed_comparison": "CONTENT_DIFFERENT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "UPDATED",
+      "previous_content_hash": "d2ffce2c63d1bee4bb5b0a392ece618acbce7cd363a5b09f1f92f9a560d7aaee",
+      "version": 2,
       "first_seen_utc": "2026-12-17T14:15:36.430324+00:00",
       "first_seen_local": "2026-12-17T09:15:36.430321-05:00",
-      "last_updated_utc": "2026-12-17T14:15:36.430324+00:00",
-      "last_updated_local": "2026-12-17T09:15:36.430321-05:00"
+      "last_updated_utc": "2026-12-17T19:15:24.852969+00:00",
+      "last_updated_local": "2026-12-17T14:15:24.852966-05:00"
     },
     {
       "title": "AI Hacking Tools Found Exposed Online, Leaking Secret Keys and Attack Logs",

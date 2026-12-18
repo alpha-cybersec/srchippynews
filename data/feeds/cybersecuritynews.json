@@ -5,95 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "SUCCESS",
-      "http_status": 200,
+      "status": "FAILED",
+      "http_status": 202,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "feed_title": "Cyber Security News",
-      "article_count": 10,
-      "articles": [
-        {
-          "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-          "url": "https://cybersecuritynews.com/ai-gateways/",
-          "published": "Fri, 18 Dec 2026 14:57:25 +0000",
-          "published_utc": "2026-12-18T14:57:25+00:00",
-          "summary": "<p>An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents. The gateway was a honeypot, a monitored system set [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-gateways/\">Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185446"
-        },
-        {
-          "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
-          "url": "https://cybersecuritynews.com/self-spreading-xred-malware/",
-          "published": "Fri, 18 Dec 2026 14:57:05 +0000",
-          "published_utc": "2026-12-18T14:57:05+00:00",
-          "summary": "<p>XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS). [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/self-spreading-xred-malware/\">Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185352"
-        },
-        {
-          "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
-          "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
-          "published": "Fri, 18 Dec 2026 14:26:44 +0000",
-          "published_utc": "2026-12-18T14:26:44+00:00",
-          "summary": "<p>Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest invitation form. Both sites borrowed from the everyday work of foreign-policy experts: joining meetings, accepting interview requests, and speaking with journalists. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-atlantic-council-meetings/\">Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185268"
-        },
-        {
-          "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
-          "url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
-          "published": "Fri, 18 Dec 2026 14:01:53 +0000",
-          "published_utc": "2026-12-18T14:01:53+00:00",
-          "summary": "<p>Deloitte LLP’s U.S. payroll data breach affected 389,450 people, including 37,296 Texas residents, according to a December 15 filing with the Texas attorney general indexed by BreachTally. The filing lists names, Social Security numbers, dates of birth and bank account information among the data exposed. The overall count does not mean every affected person had [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/deloitte-payroll-data-breach/\">Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185389"
-        },
-        {
-          "title": "Top 10 Best Data Security Posture Management (DSPM) Tools in 2027",
-          "url": "https://cybersecuritynews.com/best-dspm-tools/",
-          "published": "Fri, 18 Dec 2026 13:31:36 +0000",
-          "published_utc": "2026-12-18T13:31:36+00:00",
-          "summary": "<p>DSPM finds sensitive data you didn’t know you had, classifies it, maps who can reach it, and flags exposure answering “where is our sensitive data, and who can get to it.” Wiz leads on the graph, Cyera on classification depth, and no cloud-security category consolidated harder in 2024–25: Dig→Palo Alto, Laminar→Rubrik, Normalyze→Proofpoint, Flow Security→CrowdStrike. Here [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-dspm-tools/\">Top 10 Best Data Security Posture Management (DSPM) Tools in 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=161756"
-        },
-        {
-          "title": "AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System",
-          "url": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/",
-          "published": "Fri, 18 Dec 2026 13:22:13 +0000",
-          "published_utc": "2026-12-18T13:22:13+00:00",
-          "summary": "<p>Some of America’s largest banks are facing a wave of AI-powered cyberattacks that has alarmed executives over the speed and sophistication of the attempts. Several major lenders privately assessed with high confidence that China and other state actors were likely behind a significant share of the activity, The Wall Street Journal reported on December 18, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/\">AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185368"
-        },
-        {
-          "title": "Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages",
-          "url": "https://cybersecuritynews.com/pointe-fisher/",
-          "published": "Fri, 18 Dec 2026 12:52:08 +0000",
-          "published_utc": "2026-12-18T12:52:08+00:00",
-          "summary": "<p>A WhatsApp message from a friend asks you to vote for a child in a ballet contest. The page shows two young dancers and a close race. But the vote is fake. The Pointe Fisher phishing campaign uses the contest to trick people into linking an attacker’s device to their WhatsApp account, exposing messages and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pointe-fisher/\">Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185205"
-        },
-        {
-          "title": "Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall",
-          "url": "https://cybersecuritynews.com/windows-11-update-fails/",
-          "published": "Fri, 18 Dec 2026 10:29:40 +0000",
-          "published_utc": "2026-12-18T10:29:40+00:00",
-          "summary": "<p>Microsoft says some Windows 11 PCs can download the December 2026 security update but fail to install it, sometimes after progress reaches 99%. The failure shows error 0x800f081f. According to the updated KB5135566 release notes, affected PCs now start an automatic repair through Windows Update. If that does not work, Microsoft recommends reinstalling the current [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-update-fails/\">Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185227"
-        },
-        {
-          "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
-          "url": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
-          "published": "Fri, 18 Dec 2026 09:36:40 +0000",
-          "published_utc": "2026-12-18T09:36:40+00:00",
-          "summary": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers Barracuda Email Security Gateway, Ping Identity PingAM and Drupal core. Federal civilian agencies face a December 20 remediation deadline for all three flaws. CISA also recommends that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/\">CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185126"
-        },
-        {
-          "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
-          "url": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
-          "published": "Fri, 18 Dec 2026 09:28:13 +0000",
-          "published_utc": "2026-12-18T09:28:13+00:00",
-          "summary": "<p>ServiceNow has fixed a critical vulnerability in its AI Platform that could let attackers run code on an affected instance without signing in. The flaw, tracked as CVE-2026-138442, carries a CVSS 4.0 score of 9.3 out of 10. ServiceNow deployed a fix to hosted instances and made the update available to partners and self-hosted customers. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/\">Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=185066"
-        }
-      ],
-      "error": ""
+      "content_type": "text/html",
+      "feed_title": "",
+      "article_count": 0,
+      "articles": [],
+      "error": "HTTP 202"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",

@@ -1,12 +1,124 @@
 {
   "date": "2026-12-18",
-  "article_count": 45,
+  "article_count": 49,
   "sources": {
-    "cybersecuritynews": 15,
-    "gbhackers": 20,
-    "thehackernews": 10
+    "thehackernews": 12,
+    "cybersecuritynews": 17,
+    "gbhackers": 20
   },
   "articles": [
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "http://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published": "Fri, 18 Dec 2026 17:45:31 +0000",
+      "published_utc": "2026-12-18T17:45:31+00:00",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8809050163195311840",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "content_hash": "af9e1a94c958b4334085b0231d2f6265c6c501220187e2127c461230f238978c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "af9e1a94c958b4334085b0231d2f6265c6c501220187e2127c461230f238978c",
+        "FEEDBURNER": "af9e1a94c958b4334085b0231d2f6265c6c501220187e2127c461230f238978c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-18T19:40:31.473913+00:00",
+      "first_seen_local": "2026-12-18T14:40:31.473911-05:00",
+      "last_updated_utc": "2026-12-18T19:40:31.473913+00:00",
+      "last_updated_local": "2026-12-18T14:40:31.473911-05:00"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "Fri, 18 Dec 2026 17:44:35 +0000",
+      "published_utc": "2026-12-18T17:44:35+00:00",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2410060524209445918",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "content_hash": "9fb2160cc3c403efc115abace49b96bd95d71a1c7c47f21b1c25ae2ff3fcac75",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "9fb2160cc3c403efc115abace49b96bd95d71a1c7c47f21b1c25ae2ff3fcac75",
+        "FEEDBURNER": "9fb2160cc3c403efc115abace49b96bd95d71a1c7c47f21b1c25ae2ff3fcac75"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-18T19:40:31.473913+00:00",
+      "first_seen_local": "2026-12-18T14:40:31.473911-05:00",
+      "last_updated_utc": "2026-12-18T19:40:31.473913+00:00",
+      "last_updated_local": "2026-12-18T14:40:31.473911-05:00"
+    },
+    {
+      "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+      "url": "https://cybersecuritynews.com/ai-gateways/",
+      "published": "Fri, 18 Dec 2026 14:57:25 +0000",
+      "published_utc": "2026-12-18T14:57:25+00:00",
+      "summary": "<p>An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents. The gateway was a honeypot, a monitored system set [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-gateways/\">Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=185446",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/ai-gateways",
+      "content_hash": "bb334dfcf37769dca15aa6dd7355173b3704487473965fd8d830537a1e4a8890",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "bb334dfcf37769dca15aa6dd7355173b3704487473965fd8d830537a1e4a8890",
+        "FEEDBURNER": "bb334dfcf37769dca15aa6dd7355173b3704487473965fd8d830537a1e4a8890"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-18T19:40:28.218605+00:00",
+      "first_seen_local": "2026-12-18T14:40:28.218602-05:00",
+      "last_updated_utc": "2026-12-18T19:40:28.218605+00:00",
+      "last_updated_local": "2026-12-18T14:40:28.218602-05:00"
+    },
+    {
+      "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
+      "url": "https://cybersecuritynews.com/self-spreading-xred-malware/",
+      "published": "Fri, 18 Dec 2026 14:57:05 +0000",
+      "published_utc": "2026-12-18T14:57:05+00:00",
+      "summary": "<p>XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS). [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/self-spreading-xred-malware/\">Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=185352",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/self-spreading-xred-malware",
+      "content_hash": "e94801a6f3a8a64c21a738a73744920dffd9788e72427c6c335fa0bc5413b788",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e94801a6f3a8a64c21a738a73744920dffd9788e72427c6c335fa0bc5413b788",
+        "FEEDBURNER": "e94801a6f3a8a64c21a738a73744920dffd9788e72427c6c335fa0bc5413b788"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-18T19:40:28.218605+00:00",
+      "first_seen_local": "2026-12-18T14:40:28.218602-05:00",
+      "last_updated_utc": "2026-12-18T19:40:28.218605+00:00",
+      "last_updated_local": "2026-12-18T14:40:28.218602-05:00"
+    },
     {
       "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
       "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",

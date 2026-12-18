@@ -10,11 +10,51 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 5,
+      "article_count": 10,
       "articles": [
         {
+          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "published": "Fri, 18 Dec 2026 12:02:23 +0000",
+          "published_utc": "2026-12-18T12:02:23+00:00",
+          "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4179398559668539011"
+        },
+        {
+          "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+          "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+          "published": "Fri, 18 Dec 2026 11:37:38 +0000",
+          "published_utc": "2026-12-18T11:37:38+00:00",
+          "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4952260108760478238"
+        },
+        {
+          "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+          "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "published": "Fri, 18 Dec 2026 11:25:19 +0000",
+          "published_utc": "2026-12-18T11:25:19+00:00",
+          "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6403185390122929632"
+        },
+        {
+          "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+          "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+          "published": "Fri, 18 Dec 2026 11:13:35 +0000",
+          "published_utc": "2026-12-18T11:13:35+00:00",
+          "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2921993311894471510"
+        },
+        {
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "published": "Fri, 18 Dec 2026 08:56:08 +0000",
+          "published_utc": "2026-12-18T08:56:08+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2298980832362942417"
+        },
+        {
           "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-          "url": "http://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+          "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
           "published": "Fri, 18 Dec 2026 06:04:58 +0000",
           "published_utc": "2026-12-18T06:04:58+00:00",
           "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
@@ -22,7 +62,7 @@
         },
         {
           "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-          "url": "http://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
           "published": "Fri, 18 Dec 2026 06:00:54 +0000",
           "published_utc": "2026-12-18T06:00:54+00:00",
           "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
@@ -30,7 +70,7 @@
         },
         {
           "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-          "url": "http://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
           "published": "Fri, 18 Dec 2026 05:21:43 +0000",
           "published_utc": "2026-12-18T05:21:43+00:00",
           "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
@@ -38,18 +78,18 @@
         },
         {
           "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-          "url": "http://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+          "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
           "published": "Fri, 18 Dec 2026 05:21:26 +0000",
           "published_utc": "2026-12-18T05:21:26+00:00",
           "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.\n\n\"The management console REST API of SonicWall SMA 1000 Series appliances",
           "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2568777098477127188"
         },
         {
-          "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-          "url": "http://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+          "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+          "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
           "published": "Fri, 18 Dec 2026 05:18:19 +0000",
           "published_utc": "2026-12-18T05:18:19+00:00",
-          "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+          "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
           "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5861807392135425865"
         }
       ],
@@ -63,8 +103,48 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 5,
+      "article_count": 10,
       "articles": [
+        {
+          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+          "published_utc": "2026-12-18T12:02:23+00:00",
+          "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+          "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+        },
+        {
+          "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+          "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+          "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+          "published_utc": "2026-12-18T11:37:38+00:00",
+          "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
+          "id": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+        },
+        {
+          "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+          "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+          "published_utc": "2026-12-18T11:25:19+00:00",
+          "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+          "id": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+        },
+        {
+          "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+          "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+          "published": "Fri, 18 Dec 2026 16:43:35 +0530",
+          "published_utc": "2026-12-18T11:13:35+00:00",
+          "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
+          "id": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
+        },
+        {
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+          "published_utc": "2026-12-18T08:56:08+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+          "id": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+        },
         {
           "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
           "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
@@ -98,11 +178,11 @@
           "id": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
         },
         {
-          "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+          "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
           "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
           "published": "Fri, 18 Dec 2026 10:48:19 +0530",
           "published_utc": "2026-12-18T05:18:19+00:00",
-          "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+          "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
           "id": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
         }
       ],

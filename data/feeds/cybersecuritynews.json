@@ -5,14 +5,47 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "FAILED",
-      "http_status": 202,
+      "status": "SUCCESS",
+      "http_status": 200,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "text/html",
-      "feed_title": "",
-      "article_count": 0,
-      "articles": [],
-      "error": "HTTP 202"
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "feed_title": "Cyber Security News",
+      "article_count": 4,
+      "articles": [
+        {
+          "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+          "url": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+          "published": "Sun, 20 Dec 2026 16:42:57 +0000",
+          "published_utc": "2026-12-20T16:42:57+00:00",
+          "summary": "<p>Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials. The project published its Wireshark 5.0.1 release notes alongside security advisories dated December 16, 2026. Users running Wireshark 5.0.0 should upgrade to 5.0.1 [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/\">Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=186035"
+        },
+        {
+          "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+          "url": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+          "published": "Sun, 20 Dec 2026 16:25:32 +0000",
+          "published_utc": "2026-12-20T16:25:32+00:00",
+          "summary": "<p>Acronis says hackers have exploited two high-severity flaws in its Backup plugin for cPanel &#38; WHM on Linux. The flaws, tracked as CVE-2026-152070 and CVE-2026-152079, could let attackers with limited access to a vulnerable server gain higher permissions. Acronis described the attacks as limited and targeted. However, they did not say how many servers were [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/two-acronis-backup-flaws/\">Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=185249"
+        },
+        {
+          "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
+          "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
+          "published": "Sun, 20 Dec 2026 07:30:11 +0000",
+          "published_utc": "2026-12-20T07:30:11+00:00",
+          "summary": "<p>Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The December 18 announcement, written by co-founder and Responsible Scaling Officer Sam McCandlish, targets pretraining, the first stage of building a large language model (LLM). It [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/\">Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=186030"
+        },
+        {
+          "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
+          "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
+          "published": "Sun, 20 Dec 2026 06:07:55 +0000",
+          "published_utc": "2026-12-20T06:07:55+00:00",
+          "summary": "<p>A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed three attack-kit versions within seven hours. The malware hid in the Vite development server and searched for AI coding tool logins and other secrets. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-vite-flaw-exploited/\">Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=185226"
+        }
+      ],
+      "error": ""
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,8 +55,24 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 2,
+      "article_count": 4,
       "articles": [
+        {
+          "title": "Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks",
+          "url": "https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/",
+          "published": "Sun, 20 Dec 2026 16:42:57 +0000",
+          "published_utc": "2026-12-20T16:42:57+00:00",
+          "summary": "<p>Wireshark 5.0.1 fixes 17 security vulnerabilities in the open-source network protocol analyzer, including an issue that could let the application run untrusted code and another that could expose Windows NTLM authentication credentials. The project published its Wireshark 5.0.1 release notes alongside security advisories dated December 16, 2026. Users running Wireshark 5.0.0 should upgrade to 5.0.1 [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/wireshark-5-0-1-addresses-17-vulnerabilities/\">Wireshark 5.0.1 Addresses 17 Vulnerabilities, Including Code Execution and NTLM Credential Leaks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=186035"
+        },
+        {
+          "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
+          "url": "https://cybersecuritynews.com/two-acronis-backup-flaws/",
+          "published": "Sun, 20 Dec 2026 16:25:32 +0000",
+          "published_utc": "2026-12-20T16:25:32+00:00",
+          "summary": "<p>Acronis says hackers have exploited two high-severity flaws in its Backup plugin for cPanel &#38; WHM on Linux. The flaws, tracked as CVE-2026-152070 and CVE-2026-152079, could let attackers with limited access to a vulnerable server gain higher permissions. Acronis described the attacks as limited and targeted. However, they did not say how many servers were [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/two-acronis-backup-flaws/\">Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=185249"
+        },
         {
           "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
           "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",

@@ -1,754 +1,230 @@
 {
-  "generated_at_utc": "2026-12-22T14:32:03.654129+00:00",
-  "generated_at_local": "2026-12-22T09:32:03.654141-05:00",
-  "article_count": 27,
-  "new_count": 27,
+  "generated_at_utc": "2026-12-22T20:30:48.703367+00:00",
+  "generated_at_local": "2026-12-22T15:30:48.703376-05:00",
+  "article_count": 8,
+  "new_count": 8,
   "updated_count": 0,
   "sources": {
-    "cybersecuritynews": 11,
-    "gbhackers": 12,
-    "thehackernews": 4
+    "cybersecuritynews": 4,
+    "thehackernews": 3,
+    "gbhackers": 1
   },
   "articles": [
     {
-      "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
-      "url": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
-      "published": "Tue, 22 Dec 2026 14:13:05 +0000",
-      "published_utc": "2026-12-22T14:13:05+00:00",
-      "summary": "<p>India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day. If your iPhone [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/\">Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=187143",
+      "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
+      "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+      "published": "Tue, 22 Dec 2026 18:26:55 +0000",
+      "published_utc": "2026-12-22T18:26:55+00:00",
+      "summary": "<p>Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between individual statistics often reveal more than the numbers themselves. Here are three ways to look beyond the headline figures, identify emerging risks, assess detection coverage, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/annual-threat-reports-insights-soc/\">Annual Threat Reports: Finding the Insights That Matter to Your SOC</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187232",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/indian-govt-warns-iphone-users-to-update",
-      "content_hash": "106d15f5fa37e1e0ac065b3159efc6fdc889954072c2065ae95e56338cd11676",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "106d15f5fa37e1e0ac065b3159efc6fdc889954072c2065ae95e56338cd11676"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
-      "url": "https://gbhackers.com/sorry-ransomware-deployment/",
-      "published": "Tue, 22 Dec 2026 13:44:25 +0000",
-      "published_utc": "2026-12-22T13:44:25+00:00",
-      "summary": "<p>Incident analysis of an internet-exposed Windows Server running Microsoft IIS (178.63.190.165) links NemesIIS (CVE-2026-142748) web exploitation to a multi-wave deployment of the Sorry ransomware family, which appends the .sorry extension. On December 12 and 13, 2026, attackers compromised the unprivileged IIS APPPOOL\\DefaultAppPool worker process (w3wp.exe). They staged seven C:\\ProgramData\\DeviceHealth_&#60;ID> folders and escalated to NT AUTHORITY\\SYSTEM [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/sorry-ransomware-deployment/\">NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219674",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/sorry-ransomware-deployment",
-      "content_hash": "5f8bd6f14be131de8282ff9c747f828ec17409a97a4715bc4ba319fd7c00d911",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "5f8bd6f14be131de8282ff9c747f828ec17409a97a4715bc4ba319fd7c00d911"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Five Fake Meta Muse Apps on Apple’s App Store Steal Facebook Sessions Despite 2FA",
-      "url": "https://gbhackers.com/five-fake-meta-muse-apps/",
-      "published": "Tue, 22 Dec 2026 13:16:22 +0000",
-      "published_utc": "2026-12-22T13:16:22+00:00",
-      "summary": "<p>Five counterfeit Meta Muse apps slipped past Apple&#8217;s App Store review and hijacked Facebook sessions. They bypassed two-factor authentication by stealing the session itself, not the password. Apple has removed all five. Security researcher Hussein Saleh found the apps. All five shared the same backend infrastructure. They were Muse Agent – Advertisers, Agen AI – [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/five-fake-meta-muse-apps/\">Five Fake Meta Muse Apps on Apple&#8217;s App Store Steal Facebook Sessions Despite 2FA</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219659",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/five-fake-meta-muse-apps",
-      "content_hash": "26b7c84dfd8e9e4c34375cc4a2a5dd8c79395e976ced97cd4e46be39d27bce20",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "26b7c84dfd8e9e4c34375cc4a2a5dd8c79395e976ced97cd4e46be39d27bce20"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Indian Government Issues High-Severity Security Warning for Apple Device Users",
-      "url": "https://gbhackers.com/indian-government-warning-for-apple-device-users/",
-      "published": "Tue, 22 Dec 2026 13:12:43 +0000",
-      "published_utc": "2026-12-22T13:12:43+00:00",
-      "summary": "<p>India’s Computer Emergency Response Team has issued a high-severity warning about multiple vulnerabilities affecting Apple devices and software. The December 21, 2026, advisory covers iPhones, iPads, Macs, Apple TV, Apple Watch and Apple Vision Pro, along with Safari and the Xcode development environment. The agency urged users to install the appropriate Apple updates to reduce [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/indian-government-warning-for-apple-device-users/\">Indian Government Issues High-Severity Security Warning for Apple Device Users</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219681",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/indian-government-warning-for-apple-device-users",
-      "content_hash": "7b01c4be8c500af3cbf47a9e3a9b83b8015c2c432a6ce39d1bfc769304cf62ef",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "7b01c4be8c500af3cbf47a9e3a9b83b8015c2c432a6ce39d1bfc769304cf62ef"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
-      "url": "https://cybersecuritynews.com/fake-muse-apps/",
-      "published": "Tue, 22 Dec 2026 12:40:48 +0000",
-      "published_utc": "2026-12-22T12:40:48+00:00",
-      "summary": "<p>Apple removed five fake Muse apps from its App Store after a security researcher found they could hijack Facebook accounts even when users completed two-factor authentication (2FA). The apps borrowed the name and logo of Meta’s Muse AI assistant to appear legitimate. Unlike a phishing page that only looks like Facebook, the sign-in page users [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-muse-apps/\">Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=187078",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/fake-muse-apps",
-      "content_hash": "88bc0e9a27dc11adea6979d63760fad8390d7e2c1689d974b2091558b1e20948",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "88bc0e9a27dc11adea6979d63760fad8390d7e2c1689d974b2091558b1e20948",
-        "FEEDBURNER": "88bc0e9a27dc11adea6979d63760fad8390d7e2c1689d974b2091558b1e20948"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
-      "url": "https://cybersecuritynews.com/iphone-exploit-kits/",
-      "published": "Tue, 22 Dec 2026 12:36:35 +0000",
-      "published_utc": "2026-12-22T12:36:35+00:00",
-      "summary": "<p>Hackers are hiding the Coruna and DarkSword iPhone exploit kits on compromised websites, gambling mirrors, and pages that look like routine verification screens. A December investigation found 871 URLs that matched browser-level signs associated with the kits. Of those, 189 had no detections from the security engines shown in the URL reports. A separate set [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/iphone-exploit-kits/\">Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=187014",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/iphone-exploit-kits",
-      "content_hash": "22607c36a44ba089c05f730e54b1e398c788ebaffd8a899c0d810c13e161424b",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "22607c36a44ba089c05f730e54b1e398c788ebaffd8a899c0d810c13e161424b",
-        "FEEDBURNER": "22607c36a44ba089c05f730e54b1e398c788ebaffd8a899c0d810c13e161424b"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts",
-      "url": "https://gbhackers.com/coruna-and-darksword-malware/",
-      "published": "Tue, 22 Dec 2026 12:16:06 +0000",
-      "published_utc": "2026-12-22T12:16:06+00:00",
-      "summary": "<p>Coruna and DarkSword, two iOS exploit kits first described by Google Threat Intelligence Group in March 2026, are now being served from compromised and purpose-built web pages. The code leaked soon after disclosure, and several unrelated operators have since adopted it. New VirusTotal telemetry shows how a single page can be pivoted into hundreds of [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/coruna-and-darksword-malware/\">Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219553",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/coruna-and-darksword-malware",
-      "content_hash": "88ca0fc2f0a3a02b004b416a38bcf43cd160912f85ec1dbd175dfbbf4abf7f0c",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "88ca0fc2f0a3a02b004b416a38bcf43cd160912f85ec1dbd175dfbbf4abf7f0c"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "published": "Tue, 22 Dec 2026 12:01:04 +0000",
-      "published_utc": "2026-12-22T12:01:04+00:00",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.\n\n\"Like previous models, Opus 5.6 and Sonnet 5.6",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4644614713770530238",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "content_hash": "ead12db1de0d5401c33a1643933cbda826f03ed6ad594bdba910eae01a96232e",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "ead12db1de0d5401c33a1643933cbda826f03ed6ad594bdba910eae01a96232e",
-        "FEEDBURNER": "ead12db1de0d5401c33a1643933cbda826f03ed6ad594bdba910eae01a96232e"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:32:03.644739+00:00",
-      "first_seen_local": "2026-12-22T09:32:03.644737-05:00",
-      "last_updated_utc": "2026-12-22T14:32:03.644739+00:00",
-      "last_updated_local": "2026-12-22T09:32:03.644737-05:00"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "published": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "published_utc": "2026-12-22T12:00:00+00:00",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-642042354423255137",
-      "source": "The Hacker News",
-      "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "content_hash": "da2277b269f9cb42eb702b5336fa9f269359258424a9517063debc45e311dcb7",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "da2277b269f9cb42eb702b5336fa9f269359258424a9517063debc45e311dcb7",
-        "FEEDBURNER": "da2277b269f9cb42eb702b5336fa9f269359258424a9517063debc45e311dcb7"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:32:03.644739+00:00",
-      "first_seen_local": "2026-12-22T09:32:03.644737-05:00",
-      "last_updated_utc": "2026-12-22T14:32:03.644739+00:00",
-      "last_updated_local": "2026-12-22T09:32:03.644737-05:00"
-    },
-    {
-      "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
-      "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
-      "published": "Tue, 22 Dec 2026 11:59:07 +0000",
-      "published_utc": "2026-12-22T11:59:07+00:00",
-      "summary": "<p>Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an affected application or run code on its server without signing in. The flaw, tracked as CVE-2026-143945, affects Node.js 26 releases before 26.15.1. The fix is available across the affected Google Cloud products, but whether customers need to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/\">Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=187031",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps",
-      "content_hash": "385968b0f80db6ae0c29b493bb172cc57e1f6a882daa514cb414fc92c72a4608",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "385968b0f80db6ae0c29b493bb172cc57e1f6a882daa514cb414fc92c72a4608",
-        "FEEDBURNER": "385968b0f80db6ae0c29b493bb172cc57e1f6a882daa514cb414fc92c72a4608"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
-      "url": "https://cybersecuritynews.com/defense-suppliers/",
-      "published": "Tue, 22 Dec 2026 11:35:42 +0000",
-      "published_utc": "2026-12-22T11:35:42+00:00",
-      "summary": "<p>AI-powered hackers targeted 130 defense and aerospace organizations in the United States and Europe, while a separate sweep linked to the same activity reached a European aerospace manufacturer’s JFrog Artifactory server. The attackers gained administrator access to that server, and recovered logs show they ran commands on it. The manufacturer was one of hundreds of [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/defense-suppliers/\">AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=186998",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/defense-suppliers",
-      "content_hash": "9b3c09bc6cd26cd9effee17be5f1d76deee9470ab137bba7b1a1ceda5d4f10bb",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "9b3c09bc6cd26cd9effee17be5f1d76deee9470ab137bba7b1a1ceda5d4f10bb",
-        "FEEDBURNER": "9b3c09bc6cd26cd9effee17be5f1d76deee9470ab137bba7b1a1ceda5d4f10bb"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials",
-      "url": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
-      "published": "Tue, 22 Dec 2026 11:11:33 +0000",
-      "published_utc": "2026-12-22T11:11:33+00:00",
-      "summary": "<p>A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, targeted AWS credentials, source control tokens and authentication data used by AI developer tools. The affected version, pymilvus 3.0.6, was published to the Python Package Index (PyPI) on December 22, 2026, at 07:24:24 UTC. It could run credential-stealing code as soon [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/\">PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=187036",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack",
-      "content_hash": "f4578dd11d146cf913c9a20906b2d25dcab124f48e6dc458deb665bbe6f232c7",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "f4578dd11d146cf913c9a20906b2d25dcab124f48e6dc458deb665bbe6f232c7",
-        "FEEDBURNER": "f4578dd11d146cf913c9a20906b2d25dcab124f48e6dc458deb665bbe6f232c7"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "WAF Solutions for Startups: 10 Leading Options in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/waf-solutions-for-startups/",
-      "published": "Tue, 22 Dec 2026 11:09:11 +0000",
-      "published_utc": "2026-12-22T11:09:11+00:00",
-      "summary": "<p>Startups are built on web apps and APIs, and those are exactly what attackers go after so a web application firewall (WAF) belongs on the roadmap sooner than most founders plan for. The startup-grade WAF is cheap or free to start, stands up in front of the apps without a security hire, and climbs as [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/waf-solutions-for-startups/\">WAF Solutions for Startups: 10 Leading Options in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=185547",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/waf-solutions-for-startups",
-      "content_hash": "f165c6d5ff974dad979ffe5ed37e288083eaca1b0d2875475413b03dec41e6f9",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "f165c6d5ff974dad979ffe5ed37e288083eaca1b0d2875475413b03dec41e6f9",
-        "FEEDBURNER": "f165c6d5ff974dad979ffe5ed37e288083eaca1b0d2875475413b03dec41e6f9"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "WAF Solutions for Enterprises: 10 Leading Options in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/waf-solutions-for-enterprises/",
-      "published": "Tue, 22 Dec 2026 11:02:42 +0000",
-      "published_utc": "2026-12-22T11:02:42+00:00",
-      "summary": "<p>Enterprise web application firewalls protect a vast, distributed estate of web apps and APIs against a relentless stream of application-layer attacks the OWASP Top 10, credential stuffing, sophisticated bots, and API abuse at scale and without adding latency users notice. In 2027 the enterprise WAF has merged with broader web application and API protection (WAAP), [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/waf-solutions-for-enterprises/\">WAF Solutions for Enterprises: 10 Leading Options in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=185507",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/waf-solutions-for-enterprises",
-      "content_hash": "6813cef19a73f00d2150a6b2443d84539d475529a021625a31dc5a3645eb5efd",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "6813cef19a73f00d2150a6b2443d84539d475529a021625a31dc5a3645eb5efd",
-        "FEEDBURNER": "6813cef19a73f00d2150a6b2443d84539d475529a021625a31dc5a3645eb5efd"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "Yubico Pushes Post-Quantum Cryptography Adoption With Next-Generation YubiKeys",
-      "url": "https://gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption/",
-      "published": "Tue, 22 Dec 2026 10:58:39 +0000",
-      "published_utc": "2026-12-22T10:58:39+00:00",
-      "summary": "<p>Yubico has begun distributing beta versions of its next-generation YubiKey to customers and partners, giving enterprise security teams an early opportunity to test post-quantum cryptography in hardware-backed authentication and digital signing. The company handed out units at its November 3–4 YubiNation event in San Francisco, where board member Jaya Baloo delivered a keynote on quantum [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption/\">Yubico Pushes Post-Quantum Cryptography Adoption With Next-Generation YubiKeys</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219593",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption",
-      "content_hash": "6a898f1039bd24566acab3c993bee27637baddb982417939b5bba26ec6219ada",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "6a898f1039bd24566acab3c993bee27637baddb982417939b5bba26ec6219ada",
-        "FEEDBURNER": "6a898f1039bd24566acab3c993bee27637baddb982417939b5bba26ec6219ada"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "WAF Solutions for Small Businesses: 10 Leading Options in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/waf-solutions-for-small-businesses/",
-      "published": "Tue, 22 Dec 2026 10:57:18 +0000",
-      "published_utc": "2026-12-22T10:57:18+00:00",
-      "summary": "<p>A web application firewall (WAF) sits in front of a small business’s websites and APIs, filtering out the SQL injection, cross-site scripting, bot abuse, and application-layer attacks that ordinary network firewalls never see. In 2027, with so much of a small business running on web apps, SaaS, and public APIs, a WAF has moved from [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/waf-solutions-for-small-businesses/\">WAF Solutions for Small Businesses: 10 Leading Options in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=185396",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/waf-solutions-for-small-businesses",
-      "content_hash": "488f48eb77cece7d150adc5e65e0e7e354f73f9f264335685085e6571f3b0c73",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "488f48eb77cece7d150adc5e65e0e7e354f73f9f264335685085e6571f3b0c73",
-        "FEEDBURNER": "488f48eb77cece7d150adc5e65e0e7e354f73f9f264335685085e6571f3b0c73"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "10 Leading Firewall Solutions for Indian Businesses in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/firewall-solutions-for-indian-businesses/",
-      "published": "Tue, 22 Dec 2026 10:53:56 +0000",
-      "published_utc": "2026-12-22T10:53:56+00:00",
-      "summary": "<p>Indian businesses buy firewalls under conditions that shape the decision. CERT-In directions expect organisations to log and monitor network activity and report incidents within tight windows; the Digital Personal Data Protection (DPDP) Act influences how data is handled; and the realities of local support, rupee economics, and in-country support presence weigh heavily. A firewall that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/firewall-solutions-for-indian-businesses/\">10 Leading Firewall Solutions for Indian Businesses in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=185348",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/firewall-solutions-for-indian-businesses",
-      "content_hash": "eccf3f89f73570738c699abec7ccb29dab5f0ba250c2ef3dcf4cd4bdf5161c2f",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "eccf3f89f73570738c699abec7ccb29dab5f0ba250c2ef3dcf4cd4bdf5161c2f",
-        "FEEDBURNER": "eccf3f89f73570738c699abec7ccb29dab5f0ba250c2ef3dcf4cd4bdf5161c2f"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
-    },
-    {
-      "title": "10 Firewall Solutions Compared on Pricing & Value in 2027: Power Rankings",
-      "url": "https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/",
-      "published": "Tue, 22 Dec 2026 10:48:29 +0000",
-      "published_utc": "2026-12-22T10:48:29+00:00",
-      "summary": "<p>Firewall pricing resists a clean comparison. Vendors bundle the appliance with multi-year security-service subscriptions intrusion prevention, web filtering, threat intelligence, sandboxing and the licensing stack, not the hardware, is usually where the real cost lives. Add managed options, support tiers, and term discounts, and two firewalls with similar sticker prices can differ sharply in total [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/firewall-solutions-compared-on-pricing-value/\">10 Firewall Solutions Compared on Pricing &#038; Value in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=185340",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/firewall-solutions-compared-on-pricing-value",
-      "content_hash": "26c48f8f70ea6749cea76eb2f0a88c816b652909239910a0e4005725bab88761",
+      "article_key": "cybersecuritynews.com/annual-threat-reports-insights-soc",
+      "content_hash": "a401d1f4c3f40464c19e5e65512fea5674d0ef04cf7dbcca18d28c84e1510bb7",
       "detected_via": [
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "FEEDBURNER": "26c48f8f70ea6749cea76eb2f0a88c816b652909239910a0e4005725bab88761"
+        "FEEDBURNER": "a401d1f4c3f40464c19e5e65512fea5674d0ef04cf7dbcca18d28c84e1510bb7"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "FEEDBURNER",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:58.700533+00:00",
-      "first_seen_local": "2026-12-22T09:31:58.700530-05:00",
-      "last_updated_utc": "2026-12-22T14:31:58.700533+00:00",
-      "last_updated_local": "2026-12-22T09:31:58.700530-05:00"
+      "first_seen_utc": "2026-12-22T20:30:43.969457+00:00",
+      "first_seen_local": "2026-12-22T15:30:43.969453-05:00",
+      "last_updated_utc": "2026-12-22T20:30:43.969457+00:00",
+      "last_updated_local": "2026-12-22T15:30:43.969453-05:00"
     },
     {
-      "title": "Microsoft Integrates OpenAI’s GPT-6.3 Astra Into Microsoft 365 Copilot",
-      "url": "https://gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot/",
-      "published": "Tue, 22 Dec 2026 10:47:06 +0000",
-      "published_utc": "2026-12-22T10:47:06+00:00",
-      "summary": "<p>Microsoft added OpenAI’s GPT-6.3 Astra to Microsoft 365 Copilot on December 17, 2026, expanding the selection of AI models available to enterprise users. Eligible users can select Astra in Copilot for Copilot, Word, Excel, PowerPoint, and Copilot Studio. Copilot Chat is receiving the model separately through Frontier, Microsoft’s early access program, rather than through an [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot/\">Microsoft Integrates OpenAI’s GPT-6.3 Astra Into Microsoft 365 Copilot</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219582",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot",
-      "content_hash": "339e17dbf18c539af7d878f9130f66024e5ea0dc25440d35a32b2e7918400d8c",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "339e17dbf18c539af7d878f9130f66024e5ea0dc25440d35a32b2e7918400d8c",
-        "FEEDBURNER": "339e17dbf18c539af7d878f9130f66024e5ea0dc25440d35a32b2e7918400d8c"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones",
-      "url": "https://gbhackers.com/google-messages-zero-click-vulnerability/",
-      "published": "Tue, 22 Dec 2026 10:33:42 +0000",
-      "published_utc": "2026-12-22T10:33:42+00:00",
-      "summary": "<p>Google has fixed a vulnerability in Google Messages that allowed a remote sender to run native code inside the app on an Android phone without any action from the recipient. Security researcher Gabriele Digregorio disclosed the finding on December 21, 2026, after demonstrating that the app’s background processing of Rich Communication Services attachments could be [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/google-messages-zero-click-vulnerability/\">Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219571",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/google-messages-zero-click-vulnerability",
-      "content_hash": "fe232ccc709510512db4853b5e0ca28b868fd4fcb6743922d57e37d415cb9368",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "fe232ccc709510512db4853b5e0ca28b868fd4fcb6743922d57e37d415cb9368",
-        "FEEDBURNER": "fe232ccc709510512db4853b5e0ca28b868fd4fcb6743922d57e37d415cb9368"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
-      "url": "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/",
-      "published": "Tue, 22 Dec 2026 09:45:46 +0000",
-      "published_utc": "2026-12-22T09:45:46+00:00",
-      "summary": "<p>U.S. prosecutors unsealed an indictment on December 21 charging two alleged members of the ShinyHunters hacking group with data theft from more than 60 companies and operating BreachForums, an online marketplace for stolen information. The defendants, Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdalliere, France, were arrested in France [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/\">U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219566",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders",
-      "content_hash": "fa951721d3cdd8e66ff3c6045acfdaedb72996cc57bef1c0e1fd2addfdff4ded",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "fa951721d3cdd8e66ff3c6045acfdaedb72996cc57bef1c0e1fd2addfdff4ded",
-        "FEEDBURNER": "fa951721d3cdd8e66ff3c6045acfdaedb72996cc57bef1c0e1fd2addfdff4ded"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Thousands of Malicious AI Skills Reach Top Skills.sh Rankings With Suspected Fake Install Counts",
-      "url": "https://gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings/",
-      "published": "Tue, 22 Dec 2026 09:31:14 +0000",
-      "published_utc": "2026-12-22T09:31:14+00:00",
-      "summary": "<p>Thousands of AI coding skills linked to a Windows infostealer campaign climbed the skillssh Hot and Trending rankings, placing lookalike packages ahead of legitimate tools. The campaign, dubbed LeaderboardCoup, accounted for roughly 9,100 listings across two waves. Researchers confirmed that thousands carried the loader, but they could not verify whether the directory’s unusually high install [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings/\">Thousands of Malicious AI Skills Reach Top Skills.sh Rankings With Suspected Fake Install Counts</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219554",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings",
-      "content_hash": "2836e8123ed83141f068aa20799110e20d3ea4dff92ea9b18c9fa288fcc35dcd",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "2836e8123ed83141f068aa20799110e20d3ea4dff92ea9b18c9fa288fcc35dcd",
-        "FEEDBURNER": "2836e8123ed83141f068aa20799110e20d3ea4dff92ea9b18c9fa288fcc35dcd"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "published": "Tue, 22 Dec 2026 08:51:20 +0000",
-      "published_utc": "2026-12-22T08:51:20+00:00",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.\n\nThe default firewall blocks access to the web server from the internet, so with standard",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2460458156246333818",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "http://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "published": "Tue, 22 Dec 2026 17:42:41 +0000",
+      "published_utc": "2026-12-22T17:42:41+00:00",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3191072452196991352",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "content_hash": "415acf726d8c21b74f6851f15655816f26ce699b1322c79e65e046c2d71f23e5",
+      "article_key": "thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "content_hash": "c72da9d560b3e9f84c8d58db80eb06e7f706b6952415505853dfaaccaeb47dfe",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "415acf726d8c21b74f6851f15655816f26ce699b1322c79e65e046c2d71f23e5",
-        "FEEDBURNER": "415acf726d8c21b74f6851f15655816f26ce699b1322c79e65e046c2d71f23e5"
+        "ORIGINAL": "c72da9d560b3e9f84c8d58db80eb06e7f706b6952415505853dfaaccaeb47dfe",
+        "FEEDBURNER": "c72da9d560b3e9f84c8d58db80eb06e7f706b6952415505853dfaaccaeb47dfe"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-22T14:32:03.644739+00:00",
-      "first_seen_local": "2026-12-22T09:32:03.644737-05:00",
-      "last_updated_utc": "2026-12-22T14:32:03.644739+00:00",
-      "last_updated_local": "2026-12-22T09:32:03.644737-05:00"
+      "first_seen_utc": "2026-12-22T20:30:48.694867+00:00",
+      "first_seen_local": "2026-12-22T15:30:48.694864-05:00",
+      "last_updated_utc": "2026-12-22T20:30:48.694867+00:00",
+      "last_updated_local": "2026-12-22T15:30:48.694864-05:00"
     },
     {
-      "title": "ARTEX and Hermes AI Agents Target Over 130 US and European Aerospace and Defense Suppliers",
-      "url": "https://gbhackers.com/artex-and-hermes-ai-agents/",
-      "published": "Tue, 22 Dec 2026 08:50:27 +0000",
-      "published_utc": "2026-12-22T08:50:27+00:00",
-      "summary": "<p>Two AI-driven offensive frameworks, ARTEX and Hermes, were found running against more than 130 US and European aerospace and defense organizations. Hunt.io&#8217;s AttackCapture platform found four exposed attacker servers. Between mid-October and late November 2026, they showed AI agents running most of an offensive loop against defense, aerospace, and national research targets in the US [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/artex-and-hermes-ai-agents/\">ARTEX and Hermes AI Agents Target Over 130 US and European Aerospace and Defense Suppliers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219528",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/artex-and-hermes-ai-agents",
-      "content_hash": "f65074709689d0b566537424b53ee53601178d3723d3e84bdf51c1bae8b1c2e8",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "f65074709689d0b566537424b53ee53601178d3723d3e84bdf51c1bae8b1c2e8",
-        "FEEDBURNER": "f65074709689d0b566537424b53ee53601178d3723d3e84bdf51c1bae8b1c2e8"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "Microsoft Links ISP Breach to CyberStrikeAI After Hackers Access Subscriber Records",
-      "url": "https://gbhackers.com/cyberstrikeai-powered-attack/",
-      "published": "Tue, 22 Dec 2026 08:26:27 +0000",
-      "published_utc": "2026-12-22T08:26:27+00:00",
-      "summary": "<p>Microsoft has tied an intrusion at an internet service provider to infrastructure running a threat actor-controlled CyberStrikeAI console. The attackers reached subscriber records and spread across servers within minutes. The case shows how agentic offensive frameworks (AOFs) compress the time defenders have to respond. About seven minutes after the earliest command Microsoft recovered, the operator [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cyberstrikeai-powered-attack/\">Microsoft Links ISP Breach to CyberStrikeAI After Hackers Access Subscriber Records</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219502",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/cyberstrikeai-powered-attack",
-      "content_hash": "5ffacc8c236e6f16ab6c91a5b2b1f23406c01f31e7f5d82a51aae2ecf28625f1",
+      "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
+      "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
+      "published": "Tue, 22 Dec 2026 17:31:22 +0000",
+      "published_utc": "2026-12-22T17:31:22+00:00",
+      "summary": "<p>Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named LeaderboardCoup by JFrog Security Research, pushed fake add-ons straight to the top of the directory&#8217;s &#8220;Hot&#8221; and &#8220;Trending&#8221; lists ahead of [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/malicious-ai-coding-skills/\">Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187362",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/malicious-ai-coding-skills",
+      "content_hash": "540b040c35fef38adceed10889be88e4b39e48e62112083c5a077a3a8d20e926",
       "detected_via": [
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "FEEDBURNER": "5ffacc8c236e6f16ab6c91a5b2b1f23406c01f31e7f5d82a51aae2ecf28625f1"
+        "FEEDBURNER": "540b040c35fef38adceed10889be88e4b39e48e62112083c5a077a3a8d20e926"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "FEEDBURNER",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+      "first_seen_utc": "2026-12-22T20:30:43.969457+00:00",
+      "first_seen_local": "2026-12-22T15:30:43.969453-05:00",
+      "last_updated_utc": "2026-12-22T20:30:43.969457+00:00",
+      "last_updated_local": "2026-12-22T15:30:43.969453-05:00"
     },
     {
-      "title": "Fake LastPass Security Alerts Could Let Hackers Steal Master Passwords and Access Password Vaults",
-      "url": "https://gbhackers.com/fake-lastpass-security-alerts/",
-      "published": "Tue, 22 Dec 2026 07:55:00 +0000",
-      "published_utc": "2026-12-22T07:55:00+00:00",
-      "summary": "<p>LastPass has warned customers about an active phishing campaign, tracked as LimoLane, that impersonates the company with fake account-security notices. The LastPass Threat Intelligence, Mitigation, and Escalation (TIME) team says the campaign began on or around December 16, 2026. It aims to harvest master passwords and one-time codes in real time. LastPass stresses that it [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-lastpass-security-alerts/\">Fake LastPass Security Alerts Could Let Hackers Steal Master Passwords and Access Password Vaults</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219471",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/fake-lastpass-security-alerts",
-      "content_hash": "198d74847872bfdd7896a1bce73ecb2003d16f1b4a62e537c70e2bf6ce061836",
-      "detected_via": [
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "FEEDBURNER": "198d74847872bfdd7896a1bce73ecb2003d16f1b4a62e537c70e2bf6ce061836"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "FEEDBURNER",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
-      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
-      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
-      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "published": "Tue, 22 Dec 2026 07:33:08 +0000",
-      "published_utc": "2026-12-22T07:33:08+00:00",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2704899637940179357",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "http://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "published": "Tue, 22 Dec 2026 17:31:20 +0000",
+      "published_utc": "2026-12-22T17:31:20+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8401399303521096089",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "content_hash": "2e0cf64e72c8448f87ca0b915c895bf70bb446538354225ce5ff9e4b71a42c80",
+      "article_key": "thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "content_hash": "759e4011e993f8e4f1ca14b83ae5769a8adab1e8bfe2e1fb7aa263d20ff0c1ae",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "2e0cf64e72c8448f87ca0b915c895bf70bb446538354225ce5ff9e4b71a42c80",
-        "FEEDBURNER": "2e0cf64e72c8448f87ca0b915c895bf70bb446538354225ce5ff9e4b71a42c80"
+        "ORIGINAL": "759e4011e993f8e4f1ca14b83ae5769a8adab1e8bfe2e1fb7aa263d20ff0c1ae",
+        "FEEDBURNER": "759e4011e993f8e4f1ca14b83ae5769a8adab1e8bfe2e1fb7aa263d20ff0c1ae"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-22T14:32:03.644739+00:00",
-      "first_seen_local": "2026-12-22T09:32:03.644737-05:00",
-      "last_updated_utc": "2026-12-22T14:32:03.644739+00:00",
-      "last_updated_local": "2026-12-22T09:32:03.644737-05:00"
+      "first_seen_utc": "2026-12-22T20:30:48.694867+00:00",
+      "first_seen_local": "2026-12-22T15:30:48.694864-05:00",
+      "last_updated_utc": "2026-12-22T20:30:48.694867+00:00",
+      "last_updated_local": "2026-12-22T15:30:48.694864-05:00"
+    },
+    {
+      "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
+      "url": "https://cybersecuritynews.com/att-59-million-settlement/",
+      "published": "Tue, 22 Dec 2026 16:44:27 +0000",
+      "published_utc": "2026-12-22T16:44:27+00:00",
+      "summary": "<p>AT&#38;T has agreed to pay $59 million to settle claims from 43 state attorneys general that it failed to protect customer data in two separate breaches. The deal, announced on December 17, 2026, also forces the company to change how it secures data, handles vendors and tells customers about incidents. New York Attorney General Letitia [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/att-59-million-settlement/\">AT&#038;T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers&#8217; Information</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187325",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/att-59-million-settlement",
+      "content_hash": "b0d41d13f627fb7fa92d1b8276c4ec47bb50efcc060186e9b8dcef56180b9b0e",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "b0d41d13f627fb7fa92d1b8276c4ec47bb50efcc060186e9b8dcef56180b9b0e"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T20:30:43.969457+00:00",
+      "first_seen_local": "2026-12-22T15:30:43.969453-05:00",
+      "last_updated_utc": "2026-12-22T20:30:43.969457+00:00",
+      "last_updated_local": "2026-12-22T15:30:43.969453-05:00"
+    },
+    {
+      "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
+      "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
+      "published": "Tue, 22 Dec 2026 16:00:29 +0000",
+      "published_utc": "2026-12-22T16:00:29+00:00",
+      "summary": "<p>A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card numbers and bank account numbers were not affected. The unauthorized access began on November 15, 2026, and Yazio discovered [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/yazio-hacked-users-data-exposed/\">Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187109",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/yazio-hacked-users-data-exposed",
+      "content_hash": "1d58d69d1bfa9476c90092ed77a9821ef5adc55baf4502a850c7f5e930f14706",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "1d58d69d1bfa9476c90092ed77a9821ef5adc55baf4502a850c7f5e930f14706"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T20:30:43.969457+00:00",
+      "first_seen_local": "2026-12-22T15:30:43.969453-05:00",
+      "last_updated_utc": "2026-12-22T20:30:43.969457+00:00",
+      "last_updated_local": "2026-12-22T15:30:43.969453-05:00"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "http://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "published": "Tue, 22 Dec 2026 14:53:38 +0000",
+      "published_utc": "2026-12-22T14:53:38+00:00",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3678441771206088607",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "content_hash": "5fb16311b40b0b9b1931d30346db2535b4d9b8d900b10850d69d78875161a1ac",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5fb16311b40b0b9b1931d30346db2535b4d9b8d900b10850d69d78875161a1ac",
+        "FEEDBURNER": "5fb16311b40b0b9b1931d30346db2535b4d9b8d900b10850d69d78875161a1ac"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T20:30:48.694867+00:00",
+      "first_seen_local": "2026-12-22T15:30:48.694864-05:00",
+      "last_updated_utc": "2026-12-22T20:30:48.694867+00:00",
+      "last_updated_local": "2026-12-22T15:30:48.694864-05:00"
+    },
+    {
+      "title": "Hackers Inject Credential-Stealing Code Into Official PyMilvus Package to Target Cloud and AI Secrets",
+      "url": "https://gbhackers.com/malicious-pymilvus-package/",
+      "published": "Tue, 22 Dec 2026 14:19:52 +0000",
+      "published_utc": "2026-12-22T14:19:52+00:00",
+      "summary": "<p>A supply chain attack on PyMilvus, the official Python SDK for the Milvus vector database developed by Zilliz. The malicious release, pymilvus@3.0.6, contains a stealer that targets cloud credentials, source control tokens, environment variables, shell histories and authentication material for AI developer tools. Socket&#8217;s AI Scanner flagged the release 3 minutes and 30 seconds after [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-pymilvus-package/\">Hackers Inject Credential-Stealing Code Into Official PyMilvus Package to Target Cloud and AI Secrets</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219725",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/malicious-pymilvus-package",
+      "content_hash": "5e9925e6b2a1bc5c5594897d14b9a12e915cb8bb437a61e8772e07a223a471fc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5e9925e6b2a1bc5c5594897d14b9a12e915cb8bb437a61e8772e07a223a471fc",
+        "FEEDBURNER": "5e9925e6b2a1bc5c5594897d14b9a12e915cb8bb437a61e8772e07a223a471fc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T20:30:43.559494+00:00",
+      "first_seen_local": "2026-12-22T15:30:43.559491-05:00",
+      "last_updated_utc": "2026-12-22T20:30:43.559494+00:00",
+      "last_updated_local": "2026-12-22T15:30:43.559491-05:00"
     }
   ]
 }

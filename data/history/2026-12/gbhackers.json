@@ -2,8 +2,36 @@
   "month": "2026-12",
   "source": "GBHackers",
   "source_slug": "gbhackers",
-  "article_count": 253,
+  "article_count": 254,
   "articles": [
+    {
+      "title": "Hackers Inject Credential-Stealing Code Into Official PyMilvus Package to Target Cloud and AI Secrets",
+      "url": "https://gbhackers.com/malicious-pymilvus-package/",
+      "published": "Tue, 22 Dec 2026 14:19:52 +0000",
+      "published_utc": "2026-12-22T14:19:52+00:00",
+      "summary": "<p>A supply chain attack on PyMilvus, the official Python SDK for the Milvus vector database developed by Zilliz. The malicious release, pymilvus@3.0.6, contains a stealer that targets cloud credentials, source control tokens, environment variables, shell histories and authentication material for AI developer tools. Socket&#8217;s AI Scanner flagged the release 3 minutes and 30 seconds after [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-pymilvus-package/\">Hackers Inject Credential-Stealing Code Into Official PyMilvus Package to Target Cloud and AI Secrets</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219725",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/malicious-pymilvus-package",
+      "content_hash": "5e9925e6b2a1bc5c5594897d14b9a12e915cb8bb437a61e8772e07a223a471fc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5e9925e6b2a1bc5c5594897d14b9a12e915cb8bb437a61e8772e07a223a471fc",
+        "FEEDBURNER": "5e9925e6b2a1bc5c5594897d14b9a12e915cb8bb437a61e8772e07a223a471fc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T20:30:43.559494+00:00",
+      "first_seen_local": "2026-12-22T15:30:43.559491-05:00",
+      "last_updated_utc": "2026-12-22T20:30:43.559494+00:00",
+      "last_updated_local": "2026-12-22T15:30:43.559491-05:00"
+    },
     {
       "title": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
       "url": "https://gbhackers.com/sorry-ransomware-deployment/",

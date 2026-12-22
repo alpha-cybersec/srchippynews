@@ -2,8 +2,332 @@
   "month": "2026-12",
   "source": "GBHackers",
   "source_slug": "gbhackers",
-  "article_count": 241,
+  "article_count": 253,
   "articles": [
+    {
+      "title": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
+      "url": "https://gbhackers.com/sorry-ransomware-deployment/",
+      "published": "Tue, 22 Dec 2026 13:44:25 +0000",
+      "published_utc": "2026-12-22T13:44:25+00:00",
+      "summary": "<p>Incident analysis of an internet-exposed Windows Server running Microsoft IIS (178.63.190.165) links NemesIIS (CVE-2026-142748) web exploitation to a multi-wave deployment of the Sorry ransomware family, which appends the .sorry extension. On December 12 and 13, 2026, attackers compromised the unprivileged IIS APPPOOL\\DefaultAppPool worker process (w3wp.exe). They staged seven C:\\ProgramData\\DeviceHealth_&#60;ID> folders and escalated to NT AUTHORITY\\SYSTEM [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/sorry-ransomware-deployment/\">NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219674",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/sorry-ransomware-deployment",
+      "content_hash": "5f8bd6f14be131de8282ff9c747f828ec17409a97a4715bc4ba319fd7c00d911",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5f8bd6f14be131de8282ff9c747f828ec17409a97a4715bc4ba319fd7c00d911"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple’s App Store Steal Facebook Sessions Despite 2FA",
+      "url": "https://gbhackers.com/five-fake-meta-muse-apps/",
+      "published": "Tue, 22 Dec 2026 13:16:22 +0000",
+      "published_utc": "2026-12-22T13:16:22+00:00",
+      "summary": "<p>Five counterfeit Meta Muse apps slipped past Apple&#8217;s App Store review and hijacked Facebook sessions. They bypassed two-factor authentication by stealing the session itself, not the password. Apple has removed all five. Security researcher Hussein Saleh found the apps. All five shared the same backend infrastructure. They were Muse Agent – Advertisers, Agen AI – [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/five-fake-meta-muse-apps/\">Five Fake Meta Muse Apps on Apple&#8217;s App Store Steal Facebook Sessions Despite 2FA</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219659",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/five-fake-meta-muse-apps",
+      "content_hash": "26b7c84dfd8e9e4c34375cc4a2a5dd8c79395e976ced97cd4e46be39d27bce20",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "26b7c84dfd8e9e4c34375cc4a2a5dd8c79395e976ced97cd4e46be39d27bce20"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Indian Government Issues High-Severity Security Warning for Apple Device Users",
+      "url": "https://gbhackers.com/indian-government-warning-for-apple-device-users/",
+      "published": "Tue, 22 Dec 2026 13:12:43 +0000",
+      "published_utc": "2026-12-22T13:12:43+00:00",
+      "summary": "<p>India’s Computer Emergency Response Team has issued a high-severity warning about multiple vulnerabilities affecting Apple devices and software. The December 21, 2026, advisory covers iPhones, iPads, Macs, Apple TV, Apple Watch and Apple Vision Pro, along with Safari and the Xcode development environment. The agency urged users to install the appropriate Apple updates to reduce [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/indian-government-warning-for-apple-device-users/\">Indian Government Issues High-Severity Security Warning for Apple Device Users</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219681",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/indian-government-warning-for-apple-device-users",
+      "content_hash": "7b01c4be8c500af3cbf47a9e3a9b83b8015c2c432a6ce39d1bfc769304cf62ef",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "7b01c4be8c500af3cbf47a9e3a9b83b8015c2c432a6ce39d1bfc769304cf62ef"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts",
+      "url": "https://gbhackers.com/coruna-and-darksword-malware/",
+      "published": "Tue, 22 Dec 2026 12:16:06 +0000",
+      "published_utc": "2026-12-22T12:16:06+00:00",
+      "summary": "<p>Coruna and DarkSword, two iOS exploit kits first described by Google Threat Intelligence Group in March 2026, are now being served from compromised and purpose-built web pages. The code leaked soon after disclosure, and several unrelated operators have since adopted it. New VirusTotal telemetry shows how a single page can be pivoted into hundreds of [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/coruna-and-darksword-malware/\">Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219553",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/coruna-and-darksword-malware",
+      "content_hash": "88ca0fc2f0a3a02b004b416a38bcf43cd160912f85ec1dbd175dfbbf4abf7f0c",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "88ca0fc2f0a3a02b004b416a38bcf43cd160912f85ec1dbd175dfbbf4abf7f0c"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Yubico Pushes Post-Quantum Cryptography Adoption With Next-Generation YubiKeys",
+      "url": "https://gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption/",
+      "published": "Tue, 22 Dec 2026 10:58:39 +0000",
+      "published_utc": "2026-12-22T10:58:39+00:00",
+      "summary": "<p>Yubico has begun distributing beta versions of its next-generation YubiKey to customers and partners, giving enterprise security teams an early opportunity to test post-quantum cryptography in hardware-backed authentication and digital signing. The company handed out units at its November 3–4 YubiNation event in San Francisco, where board member Jaya Baloo delivered a keynote on quantum [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption/\">Yubico Pushes Post-Quantum Cryptography Adoption With Next-Generation YubiKeys</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219593",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption",
+      "content_hash": "6a898f1039bd24566acab3c993bee27637baddb982417939b5bba26ec6219ada",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6a898f1039bd24566acab3c993bee27637baddb982417939b5bba26ec6219ada",
+        "FEEDBURNER": "6a898f1039bd24566acab3c993bee27637baddb982417939b5bba26ec6219ada"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Microsoft Integrates OpenAI’s GPT-6.3 Astra Into Microsoft 365 Copilot",
+      "url": "https://gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot/",
+      "published": "Tue, 22 Dec 2026 10:47:06 +0000",
+      "published_utc": "2026-12-22T10:47:06+00:00",
+      "summary": "<p>Microsoft added OpenAI’s GPT-6.3 Astra to Microsoft 365 Copilot on December 17, 2026, expanding the selection of AI models available to enterprise users. Eligible users can select Astra in Copilot for Copilot, Word, Excel, PowerPoint, and Copilot Studio. Copilot Chat is receiving the model separately through Frontier, Microsoft’s early access program, rather than through an [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot/\">Microsoft Integrates OpenAI’s GPT-6.3 Astra Into Microsoft 365 Copilot</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219582",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot",
+      "content_hash": "339e17dbf18c539af7d878f9130f66024e5ea0dc25440d35a32b2e7918400d8c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "339e17dbf18c539af7d878f9130f66024e5ea0dc25440d35a32b2e7918400d8c",
+        "FEEDBURNER": "339e17dbf18c539af7d878f9130f66024e5ea0dc25440d35a32b2e7918400d8c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones",
+      "url": "https://gbhackers.com/google-messages-zero-click-vulnerability/",
+      "published": "Tue, 22 Dec 2026 10:33:42 +0000",
+      "published_utc": "2026-12-22T10:33:42+00:00",
+      "summary": "<p>Google has fixed a vulnerability in Google Messages that allowed a remote sender to run native code inside the app on an Android phone without any action from the recipient. Security researcher Gabriele Digregorio disclosed the finding on December 21, 2026, after demonstrating that the app’s background processing of Rich Communication Services attachments could be [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/google-messages-zero-click-vulnerability/\">Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219571",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/google-messages-zero-click-vulnerability",
+      "content_hash": "fe232ccc709510512db4853b5e0ca28b868fd4fcb6743922d57e37d415cb9368",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "fe232ccc709510512db4853b5e0ca28b868fd4fcb6743922d57e37d415cb9368",
+        "FEEDBURNER": "fe232ccc709510512db4853b5e0ca28b868fd4fcb6743922d57e37d415cb9368"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
+      "url": "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/",
+      "published": "Tue, 22 Dec 2026 09:45:46 +0000",
+      "published_utc": "2026-12-22T09:45:46+00:00",
+      "summary": "<p>U.S. prosecutors unsealed an indictment on December 21 charging two alleged members of the ShinyHunters hacking group with data theft from more than 60 companies and operating BreachForums, an online marketplace for stolen information. The defendants, Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdalliere, France, were arrested in France [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/\">U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219566",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders",
+      "content_hash": "fa951721d3cdd8e66ff3c6045acfdaedb72996cc57bef1c0e1fd2addfdff4ded",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "fa951721d3cdd8e66ff3c6045acfdaedb72996cc57bef1c0e1fd2addfdff4ded",
+        "FEEDBURNER": "fa951721d3cdd8e66ff3c6045acfdaedb72996cc57bef1c0e1fd2addfdff4ded"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Thousands of Malicious AI Skills Reach Top Skills.sh Rankings With Suspected Fake Install Counts",
+      "url": "https://gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings/",
+      "published": "Tue, 22 Dec 2026 09:31:14 +0000",
+      "published_utc": "2026-12-22T09:31:14+00:00",
+      "summary": "<p>Thousands of AI coding skills linked to a Windows infostealer campaign climbed the skillssh Hot and Trending rankings, placing lookalike packages ahead of legitimate tools. The campaign, dubbed LeaderboardCoup, accounted for roughly 9,100 listings across two waves. Researchers confirmed that thousands carried the loader, but they could not verify whether the directory’s unusually high install [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings/\">Thousands of Malicious AI Skills Reach Top Skills.sh Rankings With Suspected Fake Install Counts</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219554",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings",
+      "content_hash": "2836e8123ed83141f068aa20799110e20d3ea4dff92ea9b18c9fa288fcc35dcd",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2836e8123ed83141f068aa20799110e20d3ea4dff92ea9b18c9fa288fcc35dcd",
+        "FEEDBURNER": "2836e8123ed83141f068aa20799110e20d3ea4dff92ea9b18c9fa288fcc35dcd"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "ARTEX and Hermes AI Agents Target Over 130 US and European Aerospace and Defense Suppliers",
+      "url": "https://gbhackers.com/artex-and-hermes-ai-agents/",
+      "published": "Tue, 22 Dec 2026 08:50:27 +0000",
+      "published_utc": "2026-12-22T08:50:27+00:00",
+      "summary": "<p>Two AI-driven offensive frameworks, ARTEX and Hermes, were found running against more than 130 US and European aerospace and defense organizations. Hunt.io&#8217;s AttackCapture platform found four exposed attacker servers. Between mid-October and late November 2026, they showed AI agents running most of an offensive loop against defense, aerospace, and national research targets in the US [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/artex-and-hermes-ai-agents/\">ARTEX and Hermes AI Agents Target Over 130 US and European Aerospace and Defense Suppliers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219528",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/artex-and-hermes-ai-agents",
+      "content_hash": "f65074709689d0b566537424b53ee53601178d3723d3e84bdf51c1bae8b1c2e8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f65074709689d0b566537424b53ee53601178d3723d3e84bdf51c1bae8b1c2e8",
+        "FEEDBURNER": "f65074709689d0b566537424b53ee53601178d3723d3e84bdf51c1bae8b1c2e8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Microsoft Links ISP Breach to CyberStrikeAI After Hackers Access Subscriber Records",
+      "url": "https://gbhackers.com/cyberstrikeai-powered-attack/",
+      "published": "Tue, 22 Dec 2026 08:26:27 +0000",
+      "published_utc": "2026-12-22T08:26:27+00:00",
+      "summary": "<p>Microsoft has tied an intrusion at an internet service provider to infrastructure running a threat actor-controlled CyberStrikeAI console. The attackers reached subscriber records and spread across servers within minutes. The case shows how agentic offensive frameworks (AOFs) compress the time defenders have to respond. About seven minutes after the earliest command Microsoft recovered, the operator [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cyberstrikeai-powered-attack/\">Microsoft Links ISP Breach to CyberStrikeAI After Hackers Access Subscriber Records</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219502",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/cyberstrikeai-powered-attack",
+      "content_hash": "5ffacc8c236e6f16ab6c91a5b2b1f23406c01f31e7f5d82a51aae2ecf28625f1",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "5ffacc8c236e6f16ab6c91a5b2b1f23406c01f31e7f5d82a51aae2ecf28625f1"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
+    {
+      "title": "Fake LastPass Security Alerts Could Let Hackers Steal Master Passwords and Access Password Vaults",
+      "url": "https://gbhackers.com/fake-lastpass-security-alerts/",
+      "published": "Tue, 22 Dec 2026 07:55:00 +0000",
+      "published_utc": "2026-12-22T07:55:00+00:00",
+      "summary": "<p>LastPass has warned customers about an active phishing campaign, tracked as LimoLane, that impersonates the company with fake account-security notices. The LastPass Threat Intelligence, Mitigation, and Escalation (TIME) team says the campaign began on or around December 16, 2026. It aims to harvest master passwords and one-time codes in real time. LastPass stresses that it [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-lastpass-security-alerts/\">Fake LastPass Security Alerts Could Let Hackers Steal Master Passwords and Access Password Vaults</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=219471",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fake-lastpass-security-alerts",
+      "content_hash": "198d74847872bfdd7896a1bce73ecb2003d16f1b4a62e537c70e2bf6ce061836",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "198d74847872bfdd7896a1bce73ecb2003d16f1b4a62e537c70e2bf6ce061836"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-22T14:31:57.834050+00:00",
+      "first_seen_local": "2026-12-22T09:31:57.834047-05:00",
+      "last_updated_utc": "2026-12-22T14:31:57.834050+00:00",
+      "last_updated_local": "2026-12-22T09:31:57.834047-05:00"
+    },
     {
       "title": "IKEA Confirms Customer Data Theft Following Third-Party Yotpo Data Breach",
       "url": "https://gbhackers.com/ikea-confirms-customer-data-theft/",

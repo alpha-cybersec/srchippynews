@@ -1,227 +1,894 @@
 {
-  "generated_at_utc": "2026-12-23T07:05:51.386405+00:00",
-  "generated_at_local": "2026-12-23T02:05:51.386411-05:00",
-  "article_count": 8,
-  "new_count": 8,
+  "generated_at_utc": "2026-12-23T14:49:26.224301+00:00",
+  "generated_at_local": "2026-12-23T09:49:26.224309-05:00",
+  "article_count": 32,
+  "new_count": 32,
   "updated_count": 0,
   "sources": {
-    "gbhackers": 7,
-    "cybersecuritynews": 1
+    "cybersecuritynews": 12,
+    "gbhackers": 12,
+    "thehackernews": 8
   },
   "articles": [
     {
-      "title": "Hackers Exploit Critical W3C HTML Validator Vulnerability to Breach Internal Systems",
-      "url": "https://gbhackers.com/hackers-exploit-critical-w3c-html-validator-vulnerability/",
-      "published": "Wed, 23 Dec 2026 06:35:26 +0000",
-      "published_utc": "2026-12-23T06:35:26+00:00",
-      "summary": "<p>The World Wide Web Consortium disclosed that an attacker exploited a critical vulnerability in its public HTML validator on December 19, 2026, gaining access to internal systems that held account credentials, member records, and private communications. According to the W3C incident report, the intruder spent about 32 hours moving through the network before the consortium [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-exploit-critical-w3c-html-validator-vulnerability/\">Hackers Exploit Critical W3C HTML Validator Vulnerability to Breach Internal Systems</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219971",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/hackers-exploit-critical-w3c-html-validator-vulnerability",
-      "content_hash": "f676d08a31503b4f8aee0b2af5454c827b64b243bc1494a2330c19805cac0c7a",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "f676d08a31503b4f8aee0b2af5454c827b64b243bc1494a2330c19805cac0c7a"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
-    },
-    {
-      "title": "AI-Powered Hackers Compromise ROM and Game Mod Download Sites to Distribute Malware",
-      "url": "https://gbhackers.com/malicious-game-mods/",
-      "published": "Wed, 23 Dec 2026 06:33:36 +0000",
-      "published_utc": "2026-12-23T06:33:36+00:00",
-      "summary": "<p>An operator left its working files exposed on an open web directory. They show an AI penetration-testing agent swapping download links on five public software, game and ROM sites for a Windows loader. The open directory sat on 48.102.161[.]144, hosted in Stockholm on AS219337 (PLAY2GO – FZCO). It ran Python SimpleHTTP on TCP 8901, with [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-game-mods/\">AI-Powered Hackers Compromise ROM and Game Mod Download Sites to Distribute Malware</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219962",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/malicious-game-mods",
-      "content_hash": "b0a58ffe9d9f0bc02817515e9d4f9f4fe41afd50ba9e6a7e13fce11f30e87e0f",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "b0a58ffe9d9f0bc02817515e9d4f9f4fe41afd50ba9e6a7e13fce11f30e87e0f"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
-    },
-    {
-      "title": "Cloudflare Warns AI Hackers Are Targeting Websites With Weaker Security Protections",
-      "url": "https://gbhackers.com/weak-websites-under-attack/",
-      "published": "Wed, 23 Dec 2026 06:12:03 +0000",
-      "published_utc": "2026-12-23T06:12:03+00:00",
-      "summary": "<p>Cloudflare says attackers are using AI to hit the parts of an organization&#8217;s web footprint that have the weakest defenses. In a December 22 report, its Cloudforce One teams describe a surge in campaigns run by agentic offensive frameworks (AOFs), including nation-state operations against government targets. The company&#8217;s REACT Incident Response Unit has logged a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/weak-websites-under-attack/\">Cloudflare Warns AI Hackers Are Targeting Websites With Weaker Security Protections</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219936",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/weak-websites-under-attack",
-      "content_hash": "90d5060827854ad757205b0bf267b582be73550eced7fef294cc8e6f984297d8",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "90d5060827854ad757205b0bf267b582be73550eced7fef294cc8e6f984297d8"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
-    },
-    {
-      "title": "QuickFetch Supply Chain Attacks Target DigiCert and Barnes & Noble With Card Skimmers",
-      "url": "https://gbhackers.com/quickfetch-supply-chain-attacks/",
-      "published": "Wed, 23 Dec 2026 05:29:20 +0000",
-      "published_utc": "2026-12-23T05:29:20+00:00",
-      "summary": "<p>The QuickFetch threat group tampered with third-party scripts used by DigiCert and Barnes &#38; Noble in December 2026, turning trusted website integrations into a route for payment-skimming malware. Sansec detected a working card skimmer on DigiCert’s shopping cart on December 22, one day after attackers altered a vendor script used by Barnes &#38; Noble. The [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/quickfetch-supply-chain-attacks/\">QuickFetch Supply Chain Attacks Target DigiCert and Barnes &amp; Noble With Card Skimmers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219909",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/quickfetch-supply-chain-attacks",
-      "content_hash": "a747a44dc6d6a30cb5866bba6c397722b7012bb77ede1527cf7df2dd186759dc",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "a747a44dc6d6a30cb5866bba6c397722b7012bb77ede1527cf7df2dd186759dc"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
-    },
-    {
-      "title": "Microsoft Warns Storm-3429 Hackers Access Microsoft 365 Emails Using Stolen Ivanti Credentials",
-      "url": "https://gbhackers.com/storm-3429-cyberattacks/",
-      "published": "Wed, 23 Dec 2026 05:26:20 +0000",
-      "published_utc": "2026-12-23T05:26:20+00:00",
-      "summary": "<p>A threat actor it tracks as Storm-3429 used stolen Ivanti-linked application secrets to sign in to customers&#8217; Microsoft Entra ID tenants and read Microsoft 365 email. Microsoft assesses that the actor automated the campaign with an agentic offensive framework (AOF). Microsoft Defender Experts have investigated the activity since December 18, 2026. Ivanti confirmed that attackers [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/storm-3429-cyberattacks/\">Microsoft Warns Storm-3429 Hackers Access Microsoft 365 Emails Using Stolen Ivanti Credentials</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219887",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/storm-3429-cyberattacks",
-      "content_hash": "a4e42c48676b71b793f1ef128ff530d9333a3d43341ba0a751615ab8de47768a",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "a4e42c48676b71b793f1ef128ff530d9333a3d43341ba0a751615ab8de47768a"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
-    },
-    {
-      "title": "Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach",
-      "url": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
-      "published": "Wed, 23 Dec 2026 05:22:54 +0000",
-      "published_utc": "2026-12-23T05:22:54+00:00",
-      "summary": "<p>Dicker Data’s Microsoft Cloud Solution Provider (CSP) management systems were breached on December 19 and 20, 2026, using stolen credentials and Microsoft Temporary Access Passes to bypass the distributor’s multi-factor authentication (MFA) controls. Dicker Data said the attackers used its existing partner permissions to create user accounts, grant administrator rights and reset passwords inside affected [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/\">Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=187403",
+      "title": "Hackers Turn Popular News Websites Into Traps That Can Steal Data From iPhones",
+      "url": "https://cybersecuritynews.com/steal-data-from-iphones/",
+      "published": "Wed, 23 Dec 2026 14:27:23 +0000",
+      "published_utc": "2026-12-23T14:27:23+00:00",
+      "summary": "<p>Hackers are turning legitimate websites into traps that can steal data from vulnerable iPhones before readers tap anything on the page. A December investigation identified a Turkish-language cryptocurrency news site and a Hong Kong–Shenzhen lifestyle guide among the sites loading an iPhone exploit delivery service. The danger was not in the articles themselves: code added [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/steal-data-from-iphones/\">Hackers Turn Popular News Websites Into Traps That Can Steal Data From iPhones</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187821",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach",
-      "content_hash": "c9a58f06d9924b82189b41e8f9e9aa6d85ed3b0530e74c982b0d197d7c63a98b",
+      "article_key": "cybersecuritynews.com/steal-data-from-iphones",
+      "content_hash": "8d1298e3cad95c21a92ebda7fefaa43938dccb14cd9addc50592830294b6e4db",
       "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
+        "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "c9a58f06d9924b82189b41e8f9e9aa6d85ed3b0530e74c982b0d197d7c63a98b",
-        "FEEDBURNER": "c9a58f06d9924b82189b41e8f9e9aa6d85ed3b0530e74c982b0d197d7c63a98b"
+        "ORIGINAL": "8d1298e3cad95c21a92ebda7fefaa43938dccb14cd9addc50592830294b6e4db"
       },
-      "feed_comparison": "MATCH",
+      "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:45.452317+00:00",
-      "first_seen_local": "2026-12-23T02:05:45.452314-05:00",
-      "last_updated_utc": "2026-12-23T07:05:45.452317+00:00",
-      "last_updated_local": "2026-12-23T02:05:45.452314-05:00"
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
     },
     {
-      "title": "Anthropic’s OSS Scanner Reports Over 85,000 Issues in Just Two Months",
-      "url": "https://gbhackers.com/anthropics-oss-scanner-reports/",
-      "published": "Wed, 23 Dec 2026 05:13:06 +0000",
-      "published_utc": "2026-12-23T05:13:06+00:00",
-      "summary": "<p>Anthropic’s OSS Scanner sent 85,077 issue reports to open-source maintainers between October 15 and December 15, 2026. In its December 22 research update, Anthropic said 594 projects had enrolled in the free, opt-in service and maintainers had patched 21,337 reported issues, about a quarter of the total. The report count is not a tally of [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/anthropics-oss-scanner-reports/\">Anthropic’s OSS Scanner Reports Over 85,000 Issues in Just Two Months</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219884",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/anthropics-oss-scanner-reports",
-      "content_hash": "b9fb8ae759601376f15f75ab037b1162a654fe80313a80144d942f1eddb3bb6e",
+      "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
+      "url": "https://cybersecuritynews.com/playstation-account-security-alert/",
+      "published": "Wed, 23 Dec 2026 14:12:55 +0000",
+      "published_utc": "2026-12-23T14:12:55+00:00",
+      "summary": "<p>Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appeared in the PlayStation App and was also sent by email. It recommends switching to a passkey, keeping account details private and avoiding sites that promise free [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/playstation-account-security-alert/\">Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187822",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/playstation-account-security-alert",
+      "content_hash": "ec1bb0aa0a597f99de85e726cafb67e2cd4e309feeca44a82643ab8be3f2d324",
       "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
+        "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "b9fb8ae759601376f15f75ab037b1162a654fe80313a80144d942f1eddb3bb6e",
-        "FEEDBURNER": "b9fb8ae759601376f15f75ab037b1162a654fe80313a80144d942f1eddb3bb6e"
+        "ORIGINAL": "ec1bb0aa0a597f99de85e726cafb67e2cd4e309feeca44a82643ab8be3f2d324"
       },
-      "feed_comparison": "MATCH",
+      "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
     },
     {
-      "title": "Hackers Use Fake Adobe Sign Requests to Hijack Microsoft 365 Accounts Despite MFA",
-      "url": "https://gbhackers.com/fake-adobe-sign-requests/",
-      "published": "Wed, 23 Dec 2026 05:01:31 +0000",
-      "published_utc": "2026-12-23T05:01:31+00:00",
-      "summary": "<p>A previously unreported adversary-in-the-middle (AiTM) phishing kit called Demon Cookies. It was found behind a Microsoft 365 campaign disguised as an Adobe Sign request. The kit&#8217;s operator panel was labeled &#8220;DEMON v3.5.9 – Cookies Panel,&#8221; and a design brief left in its code suggests AI-assisted development. The campaign began on December 11, 2026. The email&#8217;s [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-adobe-sign-requests/\">Hackers Use Fake Adobe Sign Requests to Hijack Microsoft 365 Accounts Despite MFA</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=219845",
+      "title": "iPhone Users Targeted by Malware Hidden on News Websites Across 6 Countries",
+      "url": "https://gbhackers.com/iphone-users-targeted/",
+      "published": "Wed, 23 Dec 2026 13:49:37 +0000",
+      "published_utc": "2026-12-23T13:49:37+00:00",
+      "summary": "<p>A campaign that uses the Coruna and DarkSword exploit kits to steal cryptocurrency wallets and personal data from iPhones. It also hijacks victims&#8217; Instagram and Telegram accounts. On a vulnerable device, infection can begin as soon as malicious web content loads, with no tap required. Researchers discovered the campaign in early December. It shows how [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/iphone-users-targeted/\">iPhone Users Targeted by Malware Hidden on News Websites Across 6 Countries</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220174",
       "source": "GBHackers",
       "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/fake-adobe-sign-requests",
-      "content_hash": "c3acf5a61905f5e27e1059b61e44f266b71153c08b667bd875e2b2b4f2171238",
+      "article_key": "gbhackers.com/iphone-users-targeted",
+      "content_hash": "b0dd5371cd594f916743101be22d414fd6be225ef63aa922615ae5b306225104",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b0dd5371cd594f916743101be22d414fd6be225ef63aa922615ae5b306225104"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Microsoft IIS NemesIIS Vulnerability Faces Over 406,000 Exploitation Attempts in 12 Days",
+      "url": "https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/",
+      "published": "Wed, 23 Dec 2026 13:48:06 +0000",
+      "published_utc": "2026-12-23T13:48:06+00:00",
+      "summary": "<p>The Shadowserver Foundation recorded 406,697 attempts to exploit NemesIIS from December 9 through December 20, 2026, as attackers targeted a critical flaw affecting Microsoft Internet Information Services deployments running classic ASP.NET. The 12-day count comes from internet-facing honeypots and measures requests, not successful compromises. Activity exceeded 40,000 attempts on December 10 and peaked at 52,776 [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/\">Microsoft IIS NemesIIS Vulnerability Faces Over 406,000 Exploitation Attempts in 12 Days</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220213",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts",
+      "content_hash": "23503ed2dfb99f4927a10ed9b9d95ccc2d81bb618e6dd4b69597b40a9907042e",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "23503ed2dfb99f4927a10ed9b9d95ccc2d81bb618e6dd4b69597b40a9907042e"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code",
+      "url": "https://gbhackers.com/servicenow-ai-platform-zero-day/",
+      "published": "Wed, 23 Dec 2026 13:05:37 +0000",
+      "published_utc": "2026-12-23T13:05:37+00:00",
+      "summary": "<p>ServiceNow confirmed that attackers exploited a critical zero-day vulnerability in its AI Platform before the company fixed it. The flaw, tracked as CVE-2026-138442, allows an unauthenticated attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. ServiceNow described the exploitation as limited and said it directly notified customers it identified as [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/servicenow-ai-platform-zero-day/\">Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220201",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/servicenow-ai-platform-zero-day",
+      "content_hash": "62ac752b4f746d79d8e171e8b8c9e00ad7da13536f10709bc525a36136fcbb6a",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "c3acf5a61905f5e27e1059b61e44f266b71153c08b667bd875e2b2b4f2171238",
-        "FEEDBURNER": "c3acf5a61905f5e27e1059b61e44f266b71153c08b667bd875e2b2b4f2171238"
+        "ORIGINAL": "62ac752b4f746d79d8e171e8b8c9e00ad7da13536f10709bc525a36136fcbb6a",
+        "FEEDBURNER": "62ac752b4f746d79d8e171e8b8c9e00ad7da13536f10709bc525a36136fcbb6a"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-23T07:05:44.777366+00:00",
-      "first_seen_local": "2026-12-23T02:05:44.777363-05:00",
-      "last_updated_utc": "2026-12-23T07:05:44.777366+00:00",
-      "last_updated_local": "2026-12-23T02:05:44.777363-05:00"
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "published": "Wed, 23 Dec 2026 12:56:04 +0000",
+      "published_utc": "2026-12-23T12:56:04+00:00",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7671818861648949799",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "content_hash": "9669ad50f5da35f9a1495be5c00fcdd969c46d101b83786f7345ed74ae5d039f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "9669ad50f5da35f9a1495be5c00fcdd969c46d101b83786f7345ed74ae5d039f",
+        "FEEDBURNER": "9669ad50f5da35f9a1495be5c00fcdd969c46d101b83786f7345ed74ae5d039f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Meta’s WhatsApp Muse AI Agent Exposes Users to Privacy and Prompt Injection Risks",
+      "url": "https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users/",
+      "published": "Wed, 23 Dec 2026 12:55:38 +0000",
+      "published_utc": "2026-12-23T12:55:38+00:00",
+      "summary": "<p>Dutch consumer advocacy group Consumentenbond has advised against using Meta’s Muse AI agent after several days of testing, citing privacy risks for users and their contacts, unclear approval prompts, and the potential for prompt injection. Muse became available in the Netherlands on December 7, 2026, including through WhatsApp. Unlike a chatbot that only answers questions, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users/\">Meta’s WhatsApp Muse AI Agent Exposes Users to Privacy and Prompt Injection Risks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220175",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users",
+      "content_hash": "49ef3878095f3e8b6f9a5c3d4fd9b9483a9e73e326c2d8409f014fa35e2a6f66",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "49ef3878095f3e8b6f9a5c3d4fd9b9483a9e73e326c2d8409f014fa35e2a6f66",
+        "FEEDBURNER": "49ef3878095f3e8b6f9a5c3d4fd9b9483a9e73e326c2d8409f014fa35e2a6f66"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request",
+      "url": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/",
+      "published": "Wed, 23 Dec 2026 12:54:45 +0000",
+      "published_utc": "2026-12-23T12:54:45+00:00",
+      "summary": "<p>A critical Node.js vulnerability allows remote attackers to crash affected server processes by sending malicious JSON to an application. Tracked as CVE-2026-143945, the flaw affects every Node.js 26 release before 26.15.1. The Node.js security team also reproduced remote code execution, making this more than an availability risk. According to the official security advisory, attackers do [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/node-js-json-parse-vulnerability/\">Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187774",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/node-js-json-parse-vulnerability",
+      "content_hash": "d5a716d34b80186bfe4e64304591eadfcbd6a20e16d50dbe450c67e2c2787d0b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d5a716d34b80186bfe4e64304591eadfcbd6a20e16d50dbe450c67e2c2787d0b",
+        "FEEDBURNER": "d5a716d34b80186bfe4e64304591eadfcbd6a20e16d50dbe450c67e2c2787d0b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "published": "Wed, 23 Dec 2026 12:16:48 +0000",
+      "published_utc": "2026-12-23T12:16:48+00:00",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.\n\nThe fix is already in the stable kernels released",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8683247129990050761",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "content_hash": "5e309c52ab6bdbecfc66e8c26c024e8e367c1d8bde1b804ca64cbc055f07324d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5e309c52ab6bdbecfc66e8c26c024e8e367c1d8bde1b804ca64cbc055f07324d",
+        "FEEDBURNER": "5e309c52ab6bdbecfc66e8c26c024e8e367c1d8bde1b804ca64cbc055f07324d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+      "url": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+      "published": "Wed, 23 Dec 2026 12:16:21 +0000",
+      "published_utc": "2026-12-23T12:16:21+00:00",
+      "summary": "<p>Fidelity International has confirmed a data breach affecting some customers of its UK Personal Investing business. An unauthorized third party obtained names, email addresses, dates of birth and postcodes through a platform the company uses to send customer emails. In its customer security notice, Fidelity said the email platform was separate from the systems it [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fidelity-international-data-breach/\">Fidelity International Data Breach Exposes Personal Information Through Email Platform</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187752",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/fidelity-international-data-breach",
+      "content_hash": "b87e84607df9f34ee30bc0ff11e912f1683cdd2884ad98e6ae7c516d0099264b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b87e84607df9f34ee30bc0ff11e912f1683cdd2884ad98e6ae7c516d0099264b",
+        "FEEDBURNER": "b87e84607df9f34ee30bc0ff11e912f1683cdd2884ad98e6ae7c516d0099264b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "published": "Wed, 23 Dec 2026 12:09:21 +0000",
+      "published_utc": "2026-12-23T12:09:21+00:00",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\n\nWhich systems the credentials unlocked, when the access began, and who was behind it remain",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3585869385717779587",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "content_hash": "13dd051cf7aab7e7b5e816dc9925b795c3a28cf169bd91121b6be95ece74e047",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "13dd051cf7aab7e7b5e816dc9925b795c3a28cf169bd91121b6be95ece74e047",
+        "FEEDBURNER": "13dd051cf7aab7e7b5e816dc9925b795c3a28cf169bd91121b6be95ece74e047"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks",
+      "url": "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/",
+      "published": "Wed, 23 Dec 2026 12:08:42 +0000",
+      "published_utc": "2026-12-23T12:08:42+00:00",
+      "summary": "<p>Meta has begun rolling out post-quantum encryption for one-to-one WhatsApp chats on mobile and the web. The upgrade aims to keep private messages safe from future quantum computers, even if someone records encrypted traffic today. In its December 21 engineering announcement, Meta said it would extend the protection to more features and platforms in the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/whatsapp-post-quantum-encryption/\">Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187716",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/whatsapp-post-quantum-encryption",
+      "content_hash": "d0b93529e2fb7367053ca3c9996786198e90be1f7674a627593fc799d8e58c5f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d0b93529e2fb7367053ca3c9996786198e90be1f7674a627593fc799d8e58c5f",
+        "FEEDBURNER": "d0b93529e2fb7367053ca3c9996786198e90be1f7674a627593fc799d8e58c5f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "ValleyRAT Hackers Abuse ManageEngine Endpoint Central to Deploy Browser Data Stealers",
+      "url": "https://cybersecuritynews.com/valleyrat-hackers/",
+      "published": "Wed, 23 Dec 2026 12:05:43 +0000",
+      "published_utc": "2026-12-23T12:05:43+00:00",
+      "summary": "<p>Hackers are installing ManageEngine Endpoint Central on Windows computers already infected with ValleyRAT, then using the legitimate software to carry out further activity. In some cases, researchers found that additional malware was downloaded and run after the agent was installed. One sample collected data from Google Chrome and Microsoft Edge, pointing to information theft as [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/valleyrat-hackers/\">ValleyRAT Hackers Abuse ManageEngine Endpoint Central to Deploy Browser Data Stealers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187743",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/valleyrat-hackers",
+      "content_hash": "c4add0df98e7fd845bcd5afdea5fd89fc6ef6fd2096fcb4a083c796ae1946490",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c4add0df98e7fd845bcd5afdea5fd89fc6ef6fd2096fcb4a083c796ae1946490",
+        "FEEDBURNER": "c4add0df98e7fd845bcd5afdea5fd89fc6ef6fd2096fcb4a083c796ae1946490"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
+      "url": "https://cybersecuritynews.com/dns-security-flaws/",
+      "published": "Wed, 23 Dec 2026 11:53:27 +0000",
+      "published_utc": "2026-12-23T11:53:27+00:00",
+      "summary": "<p>A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that did not exist and marked the reply as authenticated. A fourth resolver [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/dns-security-flaws/\">DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187706",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/dns-security-flaws",
+      "content_hash": "8b31cf255053bc284d279b45bc1e3ba02ae873a2e3d59f2b55af6d3092d74736",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8b31cf255053bc284d279b45bc1e3ba02ae873a2e3d59f2b55af6d3092d74736",
+        "FEEDBURNER": "8b31cf255053bc284d279b45bc1e3ba02ae873a2e3d59f2b55af6d3092d74736"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "Fujifilm Shuts Down Cloud Services Following Unauthorized Access Attempt",
+      "url": "https://gbhackers.com/fujifilm-shuts-down-cloud-services/",
+      "published": "Wed, 23 Dec 2026 11:46:41 +0000",
+      "published_utc": "2026-12-23T11:46:41+00:00",
+      "summary": "<p>Fujifilm Business Innovation temporarily suspended or restricted several cloud services after detecting unauthorized activity in the authentication infrastructure. The company took the affected services offline or limited access at approximately 1 a.m. Japan Standard Time on December 18, 2026. A December 21 notice described an unauthorized access attempt, while a December 23 update confirmed that [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fujifilm-shuts-down-cloud-services/\">Fujifilm Shuts Down Cloud Services Following Unauthorized Access Attempt</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220163",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fujifilm-shuts-down-cloud-services",
+      "content_hash": "f070856ebdf7bb8d3b53a20f653f0d3b39544a2a19f1162b445789766640c09a",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f070856ebdf7bb8d3b53a20f653f0d3b39544a2a19f1162b445789766640c09a",
+        "FEEDBURNER": "f070856ebdf7bb8d3b53a20f653f0d3b39544a2a19f1162b445789766640c09a"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "published": "Wed, 23 Dec 2026 11:43:04 +0000",
+      "published_utc": "2026-12-23T11:43:04+00:00",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3803736164351697229",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "content_hash": "0c860aeed180b56d4fb4094191e964e6962defa61cfef10cb939d36dd53fe208",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "0c860aeed180b56d4fb4094191e964e6962defa61cfef10cb939d36dd53fe208",
+        "FEEDBURNER": "0c860aeed180b56d4fb4094191e964e6962defa61cfef10cb939d36dd53fe208"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "published": "Wed, 23 Dec 2026 11:41:17 +0000",
+      "published_utc": "2026-12-23T11:41:17+00:00",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.\n\n\"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7014730387087414805",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "content_hash": "5680eb5df8eab6af6ca97acb2d0a3642007e8ae3d22a9e2b0cae791d5870aac5",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5680eb5df8eab6af6ca97acb2d0a3642007e8ae3d22a9e2b0cae791d5870aac5",
+        "FEEDBURNER": "5680eb5df8eab6af6ca97acb2d0a3642007e8ae3d22a9e2b0cae791d5870aac5"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Meta Rolls Out Post-Quantum End-to-End Encryption for WhatsApp Messages",
+      "url": "https://gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages/",
+      "published": "Wed, 23 Dec 2026 11:30:10 +0000",
+      "published_utc": "2026-12-23T11:30:10+00:00",
+      "summary": "<p>Meta has begun rolling out hybrid post-quantum end-to-end encryption for WhatsApp, starting with one-to-one messages on mobile and web. The company disclosed the phased rollout on December 21 and expects to extend protection to more features and platforms in the first half of 2027. The WhatsApp update is part of a broader migration, with Meta [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages/\">Meta Rolls Out Post-Quantum End-to-End Encryption for WhatsApp Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220153",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages",
+      "content_hash": "e1db8d59e296fe94a05c3927f8254ef40e2d0599ca786ff0dd153ede460af8cb",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e1db8d59e296fe94a05c3927f8254ef40e2d0599ca786ff0dd153ede460af8cb",
+        "FEEDBURNER": "e1db8d59e296fe94a05c3927f8254ef40e2d0599ca786ff0dd153ede460af8cb"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
+      "url": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
+      "published": "Wed, 23 Dec 2026 11:25:13 +0000",
+      "published_utc": "2026-12-23T11:25:13+00:00",
+      "summary": "<p>ServiceNow confirmed that attackers exploited a critical vulnerability in its AI Platform before the company fixed it. The vulnerability, tracked as CVE-2026-138442, lets an attacker run code on an affected ServiceNow instance without signing in. The company disclosed the issue on December 17, 2026, and said it detected limited exploitation and directly notified customers it [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/servicenow-ai-zero-day/\">Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187713",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/servicenow-ai-zero-day",
+      "content_hash": "655f58f5fb9852cda39f29784d1c18a4492555f525f66471804c5d8ca6547fd4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "655f58f5fb9852cda39f29784d1c18a4492555f525f66471804c5d8ca6547fd4",
+        "FEEDBURNER": "655f58f5fb9852cda39f29784d1c18a4492555f525f66471804c5d8ca6547fd4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password",
+      "url": "https://cybersecuritynews.com/openwrt-router-vulnerability/",
+      "published": "Wed, 23 Dec 2026 11:17:29 +0000",
+      "published_utc": "2026-12-23T11:17:29+00:00",
+      "summary": "<p>OpenWrt has fixed a critical flaw that could let someone take full control of a vulnerable router without knowing its administrator password. The attacker must be able to reach the router’s web management service, but does not need an account or help from a logged-in user. The fix is available in OpenWrt 25.12.7 and later. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openwrt-router-vulnerability/\">OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187076",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/openwrt-router-vulnerability",
+      "content_hash": "80053702ea7a391ab924a6dd777fce13430b55c33a2fadbf8bb6dd0d91e1cad9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "80053702ea7a391ab924a6dd777fce13430b55c33a2fadbf8bb6dd0d91e1cad9",
+        "FEEDBURNER": "80053702ea7a391ab924a6dd777fce13430b55c33a2fadbf8bb6dd0d91e1cad9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "French Bank Crédit Mutuel Arkéa Cyberattack Losses Could Reach €220 Million",
+      "url": "https://gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack/",
+      "published": "Wed, 23 Dec 2026 11:15:56 +0000",
+      "published_utc": "2026-12-23T11:15:56+00:00",
+      "summary": "<p>French prosecutors have put the preliminary cost of a cyberattack on Crédit Mutuel Arkéa at €220 million, more than double the roughly €100 million the lender reported missing in November. The Paris public prosecutor’s office confirmed it had supplied the figure to French business daily Les Echos. However, it cautioned that it was not a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack/\">French Bank Crédit Mutuel Arkéa Cyberattack Losses Could Reach €220 Million</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220143",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack",
+      "content_hash": "69d057c1b42abef0ca837a8977619a884209d271396fcae7bb05b984445f2b24",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "69d057c1b42abef0ca837a8977619a884209d271396fcae7bb05b984445f2b24",
+        "FEEDBURNER": "69d057c1b42abef0ca837a8977619a884209d271396fcae7bb05b984445f2b24"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI",
+      "url": "https://cybersecuritynews.com/game-download-sites/",
+      "published": "Wed, 23 Dec 2026 10:56:04 +0000",
+      "published_utc": "2026-12-23T10:56:04+00:00",
+      "summary": "<p>A Russian-speaking operator hijacked download links on five gaming and software websites, turning familiar download buttons into delivery points for Windows malware. The campaign affected Vimm’s Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World. Instead of building lookalike sites, the operator changed what visitors received from sites they already knew. On Vimm’s Lair, some downloads kept the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/game-download-sites/\">Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187466",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/game-download-sites",
+      "content_hash": "3ca62fccb29e3f739937b8b529b406f1087bef85ab5fec42a5918c45ae8220f9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3ca62fccb29e3f739937b8b529b406f1087bef85ab5fec42a5918c45ae8220f9",
+        "FEEDBURNER": "3ca62fccb29e3f739937b8b529b406f1087bef85ab5fec42a5918c45ae8220f9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "Hackers Abuse ARTEX AI Framework to Automate Credential Theft and Enterprise Network Intrusions",
+      "url": "https://gbhackers.com/hackers-abuse-artex-ai-framework/",
+      "published": "Wed, 23 Dec 2026 10:53:28 +0000",
+      "published_utc": "2026-12-23T10:53:28+00:00",
+      "summary": "<p>An offline review of an ARTEX operator’s files shows how attackers can use an AI-enabled penetration testing framework to pursue multiple intrusion attempts and collect credentials in parallel. Rapid7’s research examined 645 files totaling about 203 MiB, including 3,554 finding records dated November 30 through December 5, 2026. Researchers identified 310 distinct strings that appeared [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-abuse-artex-ai-framework/\">Hackers Abuse ARTEX AI Framework to Automate Credential Theft and Enterprise Network Intrusions</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220124",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/hackers-abuse-artex-ai-framework",
+      "content_hash": "0eb6d5233974451aebd24c41f5bfa3e5b36ba5f6ec4891017c80e5e28e35fed9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "0eb6d5233974451aebd24c41f5bfa3e5b36ba5f6ec4891017c80e5e28e35fed9",
+        "FEEDBURNER": "0eb6d5233974451aebd24c41f5bfa3e5b36ba5f6ec4891017c80e5e28e35fed9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "published": "Wed, 23 Dec 2026 10:00:46 +0000",
+      "published_utc": "2026-12-23T10:00:46+00:00",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.\n\nThe attacker got into the cloud database service last week through a",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5194635781468375940",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "content_hash": "ad9ad0454dc39aa4bad5364499930ea5b72d1926909dcd4d5d12dff7650d1f10",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ad9ad0454dc39aa4bad5364499930ea5b72d1926909dcd4d5d12dff7650d1f10",
+        "FEEDBURNER": "ad9ad0454dc39aa4bad5364499930ea5b72d1926909dcd4d5d12dff7650d1f10"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Hackers Abuse ManageEngine Software to Harvest Chrome and Edge Browser Data",
+      "url": "https://gbhackers.com/manageengine-software-abuse/",
+      "published": "Wed, 23 Dec 2026 09:53:14 +0000",
+      "published_utc": "2026-12-23T09:53:14+00:00",
+      "summary": "<p>A ValleyRAT campaign now installs the legitimate ManageEngine Endpoint Central agent on infected Windows machines. It then drops a Go-based stealer that collects Chrome and Edge data. LevelBlue&#8217;s Global Security Operations Center (GSOC) says it has detected numerous cases since the second half of 2026. The latest wave starts with spam email aimed mainly at [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/manageengine-software-abuse/\">Hackers Abuse ManageEngine Software to Harvest Chrome and Edge Browser Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220083",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/manageengine-software-abuse",
+      "content_hash": "7c11566e925572219ad6a9298c4132499d133a80ad1d9f777fe40ce45bad385f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "7c11566e925572219ad6a9298c4132499d133a80ad1d9f777fe40ce45bad385f",
+        "FEEDBURNER": "7c11566e925572219ad6a9298c4132499d133a80ad1d9f777fe40ce45bad385f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Hackers Can Trick DNS Servers Into Trusting Fake Internet Addresses",
+      "url": "https://gbhackers.com/dns-trust-exploitation/",
+      "published": "Wed, 23 Dec 2026 09:28:06 +0000",
+      "published_utc": "2026-12-23T09:28:06+00:00",
+      "summary": "<p>Researchers have shown that DNSSEC protections can hold within each standard yet fail where the standards meet in a resolver&#8217;s cache. The result is a cache-poisoning attack in which a signed child zone&#8217;s registrant makes vulnerable resolvers return forged answers for nonexistent names in the parent zone, with the authenticated data (AD) bit set. Resolvers [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/dns-trust-exploitation/\">Hackers Can Trick DNS Servers Into Trusting Fake Internet Addresses</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220035",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/dns-trust-exploitation",
+      "content_hash": "fdf5404d4d32a083bdb19571ced1fd00a4cc8b1286aea81ca8442acad4add17e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "fdf5404d4d32a083bdb19571ced1fd00a4cc8b1286aea81ca8442acad4add17e",
+        "FEEDBURNER": "fdf5404d4d32a083bdb19571ced1fd00a4cc8b1286aea81ca8442acad4add17e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Trellix HX Zero-Day Vulnerability Exploited to Gain Unauthorized Control of Appliances",
+      "url": "https://gbhackers.com/trellix-hx-zero-day-vulnerability/",
+      "published": "Wed, 23 Dec 2026 09:27:05 +0000",
+      "published_utc": "2026-12-23T09:27:05+00:00",
+      "summary": "<p>Trellix has confirmed that attackers exploited a zero-day vulnerability that could let an unauthenticated user take control of an internet-facing HX security appliance. The company verified exploitation on December 5, 2026, after receiving reports from a small number of customers. Trellix recommends patching all HX appliances immediately, including systems not directly exposed to the internet. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/trellix-hx-zero-day-vulnerability/\">Trellix HX Zero-Day Vulnerability Exploited to Gain Unauthorized Control of Appliances</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220045",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/trellix-hx-zero-day-vulnerability",
+      "content_hash": "fef54c94593d14b03cb0c32651c32d0df974eb064e2e1555a03d5a62b4420792",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "fef54c94593d14b03cb0c32651c32d0df974eb064e2e1555a03d5a62b4420792"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
+      "url": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
+      "published": "Wed, 23 Dec 2026 09:25:08 +0000",
+      "published_utc": "2026-12-23T09:25:08+00:00",
+      "summary": "<p>Hackers broke into French banking group Crédit Mutuel Arkéa through an outside IT services provider. They diverted funds in early November, according to French business daily Les Echos. The Paris public prosecutor’s office told Reuters it had given the newspaper a €220 million estimate, but stressed the figure was preliminary. It is more than twice [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/\">Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187480",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/credit-mutuel-arkea-cyber-heist",
+      "content_hash": "70ab99bc5dc27a6352e02a713a85b3c2c8376eea7b8109be42844d2f8e326cd0",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "70ab99bc5dc27a6352e02a713a85b3c2c8376eea7b8109be42844d2f8e326cd0"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "Critical Adobe Experience Manager Vulnerability Allows Hackers to Execute Arbitrary Code",
+      "url": "https://gbhackers.com/critical-adobe-experience-manager-vulnerability/",
+      "published": "Wed, 23 Dec 2026 09:02:22 +0000",
+      "published_utc": "2026-12-23T09:02:22+00:00",
+      "summary": "<p>Adobe released security updates for Adobe Experience Manager on December 22, 2026, to address a critical vulnerability that could allow attackers to execute arbitrary code. The flaw, tracked as CVE-2026-121278 in bulletin APSB26-199, affects the standard AEM 6.5 release and the AEM 6.5 Long-Term Support branch. Adobe said it was not aware of exploitation in [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-adobe-experience-manager-vulnerability/\">Critical Adobe Experience Manager Vulnerability Allows Hackers to Execute Arbitrary Code</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220036",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-adobe-experience-manager-vulnerability",
+      "content_hash": "60d80fc8851c6fa1548d2d45df0d521a92c58907672a4239b614b02f366dde71",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "60d80fc8851c6fa1548d2d45df0d521a92c58907672a4239b614b02f366dde71"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:19.806116+00:00",
+      "first_seen_local": "2026-12-23T09:49:19.806113-05:00",
+      "last_updated_utc": "2026-12-23T14:49:19.806116+00:00",
+      "last_updated_local": "2026-12-23T09:49:19.806113-05:00"
+    },
+    {
+      "title": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
+      "url": "https://cybersecuritynews.com/artex-credential-theft/",
+      "published": "Wed, 23 Dec 2026 08:49:57 +0000",
+      "published_utc": "2026-12-23T08:49:57+00:00",
+      "summary": "<p>An operator using the AI-powered ARTEX framework tracked credential collection much like a production line. A progress script checked how many tasks were running, how many findings had arrived in the past hour, and how many credentials the system had collected. Other files showed the operator loading targets and adjusting worker capacity across three virtual [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-credential-theft/\">Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187430",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/artex-credential-theft",
+      "content_hash": "9fca3488e596999bcaad063e856a447067a9566f3fdbf1b14501bcaf310ec32a",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "9fca3488e596999bcaad063e856a447067a9566f3fdbf1b14501bcaf310ec32a"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:20.334854+00:00",
+      "first_seen_local": "2026-12-23T09:49:20.334851-05:00",
+      "last_updated_utc": "2026-12-23T14:49:20.334854+00:00",
+      "last_updated_local": "2026-12-23T09:49:20.334851-05:00"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "published": "Wed, 23 Dec 2026 08:21:46 +0000",
+      "published_utc": "2026-12-23T08:21:46+00:00",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.\n\nThose chats are encrypted",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3079386870709305510",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "content_hash": "2af5d8c84b7fbd61b0cf472a3152127944ad06d12a2bac7a35cecb225a33d516",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2af5d8c84b7fbd61b0cf472a3152127944ad06d12a2bac7a35cecb225a33d516",
+        "FEEDBURNER": "2af5d8c84b7fbd61b0cf472a3152127944ad06d12a2bac7a35cecb225a33d516"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "published": "Wed, 23 Dec 2026 08:06:55 +0000",
+      "published_utc": "2026-12-23T08:06:55+00:00",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stolen credentials alone can leave the attackers a way back in.\n\nThe company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2454247693097848234",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "content_hash": "39bb96f4dfe015a22033fa40529340ca74dac712b5552838440077f5b8df81e6",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "39bb96f4dfe015a22033fa40529340ca74dac712b5552838440077f5b8df81e6",
+        "FEEDBURNER": "39bb96f4dfe015a22033fa40529340ca74dac712b5552838440077f5b8df81e6"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
     }
   ]
 }

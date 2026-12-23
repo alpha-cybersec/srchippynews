@@ -2,8 +2,232 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 177,
+  "article_count": 185,
   "articles": [
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "published": "Wed, 23 Dec 2026 12:56:04 +0000",
+      "published_utc": "2026-12-23T12:56:04+00:00",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7671818861648949799",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "content_hash": "9669ad50f5da35f9a1495be5c00fcdd969c46d101b83786f7345ed74ae5d039f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "9669ad50f5da35f9a1495be5c00fcdd969c46d101b83786f7345ed74ae5d039f",
+        "FEEDBURNER": "9669ad50f5da35f9a1495be5c00fcdd969c46d101b83786f7345ed74ae5d039f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "published": "Wed, 23 Dec 2026 12:16:48 +0000",
+      "published_utc": "2026-12-23T12:16:48+00:00",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.\n\nThe fix is already in the stable kernels released",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8683247129990050761",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "content_hash": "5e309c52ab6bdbecfc66e8c26c024e8e367c1d8bde1b804ca64cbc055f07324d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5e309c52ab6bdbecfc66e8c26c024e8e367c1d8bde1b804ca64cbc055f07324d",
+        "FEEDBURNER": "5e309c52ab6bdbecfc66e8c26c024e8e367c1d8bde1b804ca64cbc055f07324d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "published": "Wed, 23 Dec 2026 12:09:21 +0000",
+      "published_utc": "2026-12-23T12:09:21+00:00",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\n\nWhich systems the credentials unlocked, when the access began, and who was behind it remain",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3585869385717779587",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "content_hash": "13dd051cf7aab7e7b5e816dc9925b795c3a28cf169bd91121b6be95ece74e047",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "13dd051cf7aab7e7b5e816dc9925b795c3a28cf169bd91121b6be95ece74e047",
+        "FEEDBURNER": "13dd051cf7aab7e7b5e816dc9925b795c3a28cf169bd91121b6be95ece74e047"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "published": "Wed, 23 Dec 2026 11:43:04 +0000",
+      "published_utc": "2026-12-23T11:43:04+00:00",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3803736164351697229",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "content_hash": "0c860aeed180b56d4fb4094191e964e6962defa61cfef10cb939d36dd53fe208",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "0c860aeed180b56d4fb4094191e964e6962defa61cfef10cb939d36dd53fe208",
+        "FEEDBURNER": "0c860aeed180b56d4fb4094191e964e6962defa61cfef10cb939d36dd53fe208"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "published": "Wed, 23 Dec 2026 11:41:17 +0000",
+      "published_utc": "2026-12-23T11:41:17+00:00",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.\n\n\"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7014730387087414805",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "content_hash": "5680eb5df8eab6af6ca97acb2d0a3642007e8ae3d22a9e2b0cae791d5870aac5",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5680eb5df8eab6af6ca97acb2d0a3642007e8ae3d22a9e2b0cae791d5870aac5",
+        "FEEDBURNER": "5680eb5df8eab6af6ca97acb2d0a3642007e8ae3d22a9e2b0cae791d5870aac5"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "published": "Wed, 23 Dec 2026 10:00:46 +0000",
+      "published_utc": "2026-12-23T10:00:46+00:00",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.\n\nThe attacker got into the cloud database service last week through a",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5194635781468375940",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "content_hash": "ad9ad0454dc39aa4bad5364499930ea5b72d1926909dcd4d5d12dff7650d1f10",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ad9ad0454dc39aa4bad5364499930ea5b72d1926909dcd4d5d12dff7650d1f10",
+        "FEEDBURNER": "ad9ad0454dc39aa4bad5364499930ea5b72d1926909dcd4d5d12dff7650d1f10"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "published": "Wed, 23 Dec 2026 08:21:46 +0000",
+      "published_utc": "2026-12-23T08:21:46+00:00",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.\n\nThose chats are encrypted",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3079386870709305510",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "content_hash": "2af5d8c84b7fbd61b0cf472a3152127944ad06d12a2bac7a35cecb225a33d516",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2af5d8c84b7fbd61b0cf472a3152127944ad06d12a2bac7a35cecb225a33d516",
+        "FEEDBURNER": "2af5d8c84b7fbd61b0cf472a3152127944ad06d12a2bac7a35cecb225a33d516"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "published": "Wed, 23 Dec 2026 08:06:55 +0000",
+      "published_utc": "2026-12-23T08:06:55+00:00",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stolen credentials alone can leave the attackers a way back in.\n\nThe company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2454247693097848234",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "content_hash": "39bb96f4dfe015a22033fa40529340ca74dac712b5552838440077f5b8df81e6",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "39bb96f4dfe015a22033fa40529340ca74dac712b5552838440077f5b8df81e6",
+        "FEEDBURNER": "39bb96f4dfe015a22033fa40529340ca74dac712b5552838440077f5b8df81e6"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-23T14:49:26.211688+00:00",
+      "first_seen_local": "2026-12-23T09:49:26.211685-05:00",
+      "last_updated_utc": "2026-12-23T14:49:26.211688+00:00",
+      "last_updated_local": "2026-12-23T09:49:26.211685-05:00"
+    },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "url": "http://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",

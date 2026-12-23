@@ -5,14 +5,23 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "FAILED",
-      "http_status": 202,
+      "status": "SUCCESS",
+      "http_status": 200,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "text/html",
-      "feed_title": "",
-      "article_count": 0,
-      "articles": [],
-      "error": "HTTP 202"
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "feed_title": "Cyber Security News",
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach",
+          "url": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
+          "published": "Wed, 23 Dec 2026 05:22:54 +0000",
+          "published_utc": "2026-12-23T05:22:54+00:00",
+          "summary": "<p>Dicker Data’s Microsoft Cloud Solution Provider (CSP) management systems were breached on December 19 and 20, 2026, using stolen credentials and Microsoft Temporary Access Passes to bypass the distributor’s multi-factor authentication (MFA) controls. Dicker Data said the attackers used its existing partner permissions to create user accounts, grant administrator rights and reset passwords inside affected [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/\">Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=187403"
+        }
+      ],
+      "error": ""
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,87 +31,15 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 10,
+      "article_count": 1,
       "articles": [
         {
-          "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
-          "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
-          "published": "Tue, 22 Dec 2026 18:26:55 +0000",
-          "published_utc": "2026-12-22T18:26:55+00:00",
-          "summary": "<p>Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between individual statistics often reveal more than the numbers themselves. Here are three ways to look beyond the headline figures, identify emerging risks, assess detection coverage, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/annual-threat-reports-insights-soc/\">Annual Threat Reports: Finding the Insights That Matter to Your SOC</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187232"
-        },
-        {
-          "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
-          "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
-          "published": "Tue, 22 Dec 2026 17:31:22 +0000",
-          "published_utc": "2026-12-22T17:31:22+00:00",
-          "summary": "<p>Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryptocurrency wallet data. The campaign, named LeaderboardCoup by JFrog Security Research, pushed fake add-ons straight to the top of the directory&#8217;s &#8220;Hot&#8221; and &#8220;Trending&#8221; lists ahead of [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/malicious-ai-coding-skills/\">Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187362"
-        },
-        {
-          "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
-          "url": "https://cybersecuritynews.com/att-59-million-settlement/",
-          "published": "Tue, 22 Dec 2026 16:44:27 +0000",
-          "published_utc": "2026-12-22T16:44:27+00:00",
-          "summary": "<p>AT&#38;T has agreed to pay $59 million to settle claims from 43 state attorneys general that it failed to protect customer data in two separate breaches. The deal, announced on December 17, 2026, also forces the company to change how it secures data, handles vendors and tells customers about incidents. New York Attorney General Letitia [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/att-59-million-settlement/\">AT&#038;T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers&#8217; Information</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187325"
-        },
-        {
-          "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
-          "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-          "published": "Tue, 22 Dec 2026 16:00:29 +0000",
-          "published_utc": "2026-12-22T16:00:29+00:00",
-          "summary": "<p>A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription records. Yazio says user passwords, full credit card numbers and bank account numbers were not affected. The unauthorized access began on November 15, 2026, and Yazio discovered [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/yazio-hacked-users-data-exposed/\">Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187109"
-        },
-        {
-          "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
-          "url": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
-          "published": "Tue, 22 Dec 2026 14:13:05 +0000",
-          "published_utc": "2026-12-22T14:13:05+00:00",
-          "summary": "<p>India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns that some flaws could let attackers run unauthorized code, access sensitive information, or bypass security controls. Apple released iOS 27.3.1 on the same day. If your iPhone [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/\">Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187143"
-        },
-        {
-          "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
-          "url": "https://cybersecuritynews.com/fake-muse-apps/",
-          "published": "Tue, 22 Dec 2026 12:40:48 +0000",
-          "published_utc": "2026-12-22T12:40:48+00:00",
-          "summary": "<p>Apple removed five fake Muse apps from its App Store after a security researcher found they could hijack Facebook accounts even when users completed two-factor authentication (2FA). The apps borrowed the name and logo of Meta’s Muse AI assistant to appear legitimate. Unlike a phishing page that only looks like Facebook, the sign-in page users [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-muse-apps/\">Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187078"
-        },
-        {
-          "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
-          "url": "https://cybersecuritynews.com/iphone-exploit-kits/",
-          "published": "Tue, 22 Dec 2026 12:36:35 +0000",
-          "published_utc": "2026-12-22T12:36:35+00:00",
-          "summary": "<p>Hackers are hiding the Coruna and DarkSword iPhone exploit kits on compromised websites, gambling mirrors, and pages that look like routine verification screens. A December investigation found 871 URLs that matched browser-level signs associated with the kits. Of those, 189 had no detections from the security engines shown in the URL reports. A separate set [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/iphone-exploit-kits/\">Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187014"
-        },
-        {
-          "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
-          "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
-          "published": "Tue, 22 Dec 2026 11:59:07 +0000",
-          "published_utc": "2026-12-22T11:59:07+00:00",
-          "summary": "<p>Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an affected application or run code on its server without signing in. The flaw, tracked as CVE-2026-143945, affects Node.js 26 releases before 26.15.1. The fix is available across the affected Google Cloud products, but whether customers need to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/\">Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187031"
-        },
-        {
-          "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
-          "url": "https://cybersecuritynews.com/defense-suppliers/",
-          "published": "Tue, 22 Dec 2026 11:35:42 +0000",
-          "published_utc": "2026-12-22T11:35:42+00:00",
-          "summary": "<p>AI-powered hackers targeted 130 defense and aerospace organizations in the United States and Europe, while a separate sweep linked to the same activity reached a European aerospace manufacturer’s JFrog Artifactory server. The attackers gained administrator access to that server, and recovered logs show they ran commands on it. The manufacturer was one of hundreds of [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/defense-suppliers/\">AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=186998"
-        },
-        {
-          "title": "PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials",
-          "url": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
-          "published": "Tue, 22 Dec 2026 11:11:33 +0000",
-          "published_utc": "2026-12-22T11:11:33+00:00",
-          "summary": "<p>A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, targeted AWS credentials, source control tokens and authentication data used by AI developer tools. The affected version, pymilvus 3.0.6, was published to the Python Package Index (PyPI) on December 22, 2026, at 07:24:24 UTC. It could run credential-stealing code as soon [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/\">PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187036"
+          "title": "Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach",
+          "url": "https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/",
+          "published": "Wed, 23 Dec 2026 05:22:54 +0000",
+          "published_utc": "2026-12-23T05:22:54+00:00",
+          "summary": "<p>Dicker Data’s Microsoft Cloud Solution Provider (CSP) management systems were breached on December 19 and 20, 2026, using stolen credentials and Microsoft Temporary Access Passes to bypass the distributor’s multi-factor authentication (MFA) controls. Dicker Data said the attackers used its existing partner permissions to create user accounts, grant administrator rights and reset passwords inside affected [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-mfa-in-dicker-data-breach/\">Hackers Bypass Microsoft MFA to Create Admin Accounts in Dicker Data Breach</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=187403"
         }
       ],
       "error": ""

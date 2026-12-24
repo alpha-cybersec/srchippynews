@@ -5,14 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "SUCCESS",
+      "status": "FAILED",
       "http_status": 200,
       "final_url": "https://cybersecuritynews.com/feed/",
       "content_type": "application/rss+xml; charset=UTF-8",
-      "feed_title": "Cyber Security News",
+      "feed_title": "",
       "article_count": 0,
       "articles": [],
-      "error": ""
+      "error": "Posible CAPTCHA/WAF: captcha"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,8 +22,57 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 0,
-      "articles": [],
+      "article_count": 6,
+      "articles": [
+        {
+          "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items",
+          "url": "https://cybersecuritynews.com/six-malicious-chrome-extensions/",
+          "published": "Thu, 24 Dec 2026 13:51:28 +0000",
+          "published_utc": "2026-12-24T13:51:28+00:00",
+          "summary": "<p>Six malicious Chrome extensions posed as unofficial Rust companion tools to steal Steam session cookies and trick players into approving trades that could drain their inventories. Published under the names Rust+WebHelp and Rust+ Helper, the extensions offered working features such as server browsing and game news. The session theft ran in the background, so a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/six-malicious-chrome-extensions/\">Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=187958"
+        },
+        {
+          "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+          "url": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+          "published": "Thu, 24 Dec 2026 09:52:07 +0000",
+          "published_utc": "2026-12-24T09:52:07+00:00",
+          "summary": "<p>WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor. Twelve other hostnames stored an uploaded file, though the records do not show those files running. The six [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/\">Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=187966"
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks",
+          "url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
+          "published": "Thu, 24 Dec 2026 09:49:36 +0000",
+          "published_utc": "2026-12-24T09:49:36+00:00",
+          "summary": "<p>On December 23, 2026, Palo Alto Networks announced plans to acquire Terra Security. This company uses AI agents to test enterprise defenses. The deal would bring Terra’s continuous penetration testing into Cortex, Palo Alto Networks’ security operations platform. The company expects to close the transaction in its fiscal third quarter of 2027, subject to customary [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/\">Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=187957"
+        },
+        {
+          "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+          "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
+          "published": "Thu, 24 Dec 2026 09:26:42 +0000",
+          "published_utc": "2026-12-24T09:26:42+00:00",
+          "summary": "<p>Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. Until it arrives, administrators can require SMB encryption or change how affected systems handle signed connections. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-smb-security-vulnerability/\">Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188008"
+        },
+        {
+          "title": "Enterprise Business VPN in 2027: 10 Ranked",
+          "url": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
+          "published": "Thu, 24 Dec 2026 07:49:40 +0000",
+          "published_utc": "2026-12-24T07:49:40+00:00",
+          "summary": "<p>At enterprise scale secure remote access is a discipline, not a product. Tens of thousands of users across regions and devices need reliable, performant access; policy has to be enforced and audited centrally; and the whole thing increasingly sits inside a larger zero-trust or SASE architecture rather than standing alone as a tunnel. The enterprise [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-enterprise-business-vpn/\">Enterprise Business VPN in 2027: 10 Ranked</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=187184"
+        },
+        {
+          "title": "Business VPN for Small Businesses in 2027: Power Rankings",
+          "url": "https://cybersecuritynews.com/business-vpn-for-small-business/",
+          "published": "Thu, 24 Dec 2026 07:43:27 +0000",
+          "published_utc": "2026-12-24T07:43:27+00:00",
+          "summary": "<p>The business VPN a small company needs in 2027 looks very different from the one it would have bought a few years ago. The job is the same give staff secure access to company resources from wherever they work but the model has shifted from a single tunnel into the office network toward cloud-delivered, zero-trust [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/business-vpn-for-small-business/\">Business VPN for Small Businesses in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=186739"
+        }
+      ],
       "error": ""
     }
   }

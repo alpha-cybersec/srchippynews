@@ -1,68 +1,610 @@
 {
-  "generated_at_utc": "2026-12-24T07:18:56.771602+00:00",
-  "generated_at_local": "2026-12-24T02:18:56.771609-05:00",
-  "article_count": 2,
-  "new_count": 2,
+  "generated_at_utc": "2026-12-24T15:04:05.268262+00:00",
+  "generated_at_local": "2026-12-24T10:04:05.268270-05:00",
+  "article_count": 22,
+  "new_count": 22,
   "updated_count": 0,
   "sources": {
-    "thehackernews": 2
+    "thehackernews": 4,
+    "cybersecuritynews": 6,
+    "gbhackers": 12
   },
   "articles": [
     {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "http://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "published": "Thu, 24 Dec 2026 06:32:03 +0000",
-      "published_utc": "2026-12-24T06:32:03+00:00",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1176628521616954749",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "http://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": "Thu, 24 Dec 2026 14:09:37 +0000",
+      "published_utc": "2026-12-24T14:09:37+00:00",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.\n\nGuardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1910439846162803257",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "content_hash": "25972b4aed1e43155fcc873ca9f4cbff5ed97cdd1f718b34f8f092a3f71a40c0",
+      "article_key": "thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "content_hash": "30516d50f72f25d2c6c9222ff03ca548451b0790f4f259677f7c9833203e44c3",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "25972b4aed1e43155fcc873ca9f4cbff5ed97cdd1f718b34f8f092a3f71a40c0",
-        "FEEDBURNER": "25972b4aed1e43155fcc873ca9f4cbff5ed97cdd1f718b34f8f092a3f71a40c0"
+        "ORIGINAL": "30516d50f72f25d2c6c9222ff03ca548451b0790f4f259677f7c9833203e44c3",
+        "FEEDBURNER": "30516d50f72f25d2c6c9222ff03ca548451b0790f4f259677f7c9833203e44c3"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-24T07:18:56.761413+00:00",
-      "first_seen_local": "2026-12-24T02:18:56.761410-05:00",
-      "last_updated_utc": "2026-12-24T07:18:56.761413+00:00",
-      "last_updated_local": "2026-12-24T02:18:56.761410-05:00"
+      "first_seen_utc": "2026-12-24T15:04:05.258218+00:00",
+      "first_seen_local": "2026-12-24T10:04:05.258216-05:00",
+      "last_updated_utc": "2026-12-24T15:04:05.258218+00:00",
+      "last_updated_local": "2026-12-24T10:04:05.258216-05:00"
     },
     {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "http://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "published": "Thu, 24 Dec 2026 05:48:28 +0000",
-      "published_utc": "2026-12-24T05:48:28+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6967830742349877639",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "http://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": "Thu, 24 Dec 2026 14:06:20 +0000",
+      "published_utc": "2026-12-24T14:06:20+00:00",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied.\n\nThat leaves the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8914844949962372236",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "content_hash": "01d173d1982e49125c79d67277f141251c14cc01362741f2467240627aad28a0",
+      "article_key": "thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "content_hash": "af218013280ae5c694a7e0a5a0861c6eb420d511c2203c16b95c630bd4d8ea99",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "01d173d1982e49125c79d67277f141251c14cc01362741f2467240627aad28a0",
-        "FEEDBURNER": "01d173d1982e49125c79d67277f141251c14cc01362741f2467240627aad28a0"
+        "ORIGINAL": "af218013280ae5c694a7e0a5a0861c6eb420d511c2203c16b95c630bd4d8ea99",
+        "FEEDBURNER": "af218013280ae5c694a7e0a5a0861c6eb420d511c2203c16b95c630bd4d8ea99"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-24T07:18:56.761413+00:00",
-      "first_seen_local": "2026-12-24T02:18:56.761410-05:00",
-      "last_updated_utc": "2026-12-24T07:18:56.761413+00:00",
-      "last_updated_local": "2026-12-24T02:18:56.761410-05:00"
+      "first_seen_utc": "2026-12-24T15:04:05.258218+00:00",
+      "first_seen_local": "2026-12-24T10:04:05.258216-05:00",
+      "last_updated_utc": "2026-12-24T15:04:05.258218+00:00",
+      "last_updated_local": "2026-12-24T10:04:05.258216-05:00"
+    },
+    {
+      "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items",
+      "url": "https://cybersecuritynews.com/six-malicious-chrome-extensions/",
+      "published": "Thu, 24 Dec 2026 13:51:28 +0000",
+      "published_utc": "2026-12-24T13:51:28+00:00",
+      "summary": "<p>Six malicious Chrome extensions posed as unofficial Rust companion tools to steal Steam session cookies and trick players into approving trades that could drain their inventories. Published under the names Rust+WebHelp and Rust+ Helper, the extensions offered working features such as server browsing and game news. The session theft ran in the background, so a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/six-malicious-chrome-extensions/\">Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187958",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/six-malicious-chrome-extensions",
+      "content_hash": "0cc86561057f19311540fb17aa1de7f8c3af9c65cd7aa2ea2d85c1553b3c9988",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "0cc86561057f19311540fb17aa1de7f8c3af9c65cd7aa2ea2d85c1553b3c9988"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.699572+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.699569-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.699572+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.699569-05:00"
+    },
+    {
+      "title": "Hackers Can Hijack Truckers’ Phone Calls to Help Steal Cargo Without Touching a Truck",
+      "url": "https://gbhackers.com/truckers-phone-calls-hijacking/",
+      "published": "Thu, 24 Dec 2026 12:21:12 +0000",
+      "published_utc": "2026-12-24T12:21:12+00:00",
+      "summary": "<p>An active campaign against European freight firms. It combines call-diverting Android spyware, a Windows loader, and a live phishing console, all running from one operator-controlled AWS server. The page credits the app to &#8220;Furet Company&#8221; and shows an inflated 4.8-star rating from 36K reviews. It resolved to 13.63.66[.]26 and served cargo-portal.apk under a TLS certificate [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/truckers-phone-calls-hijacking/\">Hackers Can Hijack Truckers&#8217; Phone Calls to Help Steal Cargo Without Touching a Truck</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220583",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/truckers-phone-calls-hijacking",
+      "content_hash": "5d87ece42d136e558d5a1e9d212667846c7120cfaa9839e8cb1ff2df8320d96e",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5d87ece42d136e558d5a1e9d212667846c7120cfaa9839e8cb1ff2df8320d96e"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords",
+      "url": "https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/",
+      "published": "Thu, 24 Dec 2026 12:20:16 +0000",
+      "published_utc": "2026-12-24T12:20:16+00:00",
+      "summary": "<p>An active WhatsApp account theft campaign targeting small and midsize businesses across Asia-Pacific, primarily in Southeast Asia. Attackers send fake invoices and other business documents through WhatsApp, then use a legitimate remote management agent to deploy two malware families. WA Extractor targets WhatsApp Web sessions, while WA Sync also collects browser cookies and saved passwords, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/\">WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220570",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/wa-sync-malware-steals-whatsapp-sessions",
+      "content_hash": "7217a2f2368abff671dff671c3a416ae1bee16fe697a3599ae4bf392c0980ac6",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "7217a2f2368abff671dff671c3a416ae1bee16fe697a3599ae4bf392c0980ac6"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall",
+      "url": "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/",
+      "published": "Thu, 24 Dec 2026 09:58:12 +0000",
+      "published_utc": "2026-12-24T09:58:12+00:00",
+      "summary": "<p>An attacker used an OPNsense firewall on an Indonesian university network to run a mass exploitation campaign against WordPress sites, deploying working web shells on six sites across five organizations. A seventh site executed a test file but rejected the web shell, while another 12 hostnames stored attacker files without executing them. The firewall hosted [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/\">Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220541",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/hackers-exploit-wordpress-file-upload-plugins",
+      "content_hash": "aea28c1b6243cb006c3c480e6c2d0e507eda24b65e4e882c1c5ae69a84b9eaef",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "aea28c1b6243cb006c3c480e6c2d0e507eda24b65e4e882c1c5ae69a84b9eaef",
+        "FEEDBURNER": "aea28c1b6243cb006c3c480e6c2d0e507eda24b65e4e882c1c5ae69a84b9eaef"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+      "url": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
+      "published": "Thu, 24 Dec 2026 09:52:07 +0000",
+      "published_utc": "2026-12-24T09:52:07+00:00",
+      "summary": "<p>WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor. Twelve other hostnames stored an uploaded file, though the records do not show those files running. The six [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/\">Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187966",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/wordpress-file-upload-plugins-flaws",
+      "content_hash": "f572ff1197dfe97e8a788e3d5225ad7a6ff483e62947c38920ba1fefbdd20a78",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "f572ff1197dfe97e8a788e3d5225ad7a6ff483e62947c38920ba1fefbdd20a78"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.699572+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.699569-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.699572+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.699569-05:00"
+    },
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks",
+      "url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
+      "published": "Thu, 24 Dec 2026 09:49:36 +0000",
+      "published_utc": "2026-12-24T09:49:36+00:00",
+      "summary": "<p>On December 23, 2026, Palo Alto Networks announced plans to acquire Terra Security. This company uses AI agents to test enterprise defenses. The deal would bring Terra’s continuous penetration testing into Cortex, Palo Alto Networks’ security operations platform. The company expects to close the transaction in its fiscal third quarter of 2027, subject to customary [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/\">Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187957",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security",
+      "content_hash": "76e6b95b5314484657da0a18b7fd96b27ec99ff06ce19eec4ad37f5729f97999",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "76e6b95b5314484657da0a18b7fd96b27ec99ff06ce19eec4ad37f5729f97999"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.699572+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.699569-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.699572+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.699569-05:00"
+    },
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Agentic Offensive Security",
+      "url": "https://gbhackers.com/palo-alto-networks-to-acquire-terra-security/",
+      "published": "Thu, 24 Dec 2026 09:39:02 +0000",
+      "published_utc": "2026-12-24T09:39:02+00:00",
+      "summary": "<p>Palo Alto Networks announced that it intends to acquire Terra Security. This company uses AI agents to test enterprise defenses. The proposed deal would bring Terra’s continuous penetration testing and red teaming capabilities into the Cortex security operations platform. Palo Alto Networks expects the transaction to close in its fiscal third quarter of 2027, subject [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/palo-alto-networks-to-acquire-terra-security/\">Palo Alto Networks to Acquire Terra Security to Strengthen Agentic Offensive Security</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220523",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/palo-alto-networks-to-acquire-terra-security",
+      "content_hash": "e4566d5f4e06b871c7d128a1c69d4246e97680c6975b3c5d1ddf92ad14e7ee8b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e4566d5f4e06b871c7d128a1c69d4246e97680c6975b3c5d1ddf92ad14e7ee8b",
+        "FEEDBURNER": "e4566d5f4e06b871c7d128a1c69d4246e97680c6975b3c5d1ddf92ad14e7ee8b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+      "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
+      "published": "Thu, 24 Dec 2026 09:26:42 +0000",
+      "published_utc": "2026-12-24T09:26:42+00:00",
+      "summary": "<p>Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. Until it arrives, administrators can require SMB encryption or change how affected systems handle signed connections. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-smb-security-vulnerability/\">Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=188008",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/windows-11-smb-security-vulnerability",
+      "content_hash": "0c480edfec9c8c17c8a4349ef08bf986c98dc3a2458ec7505f1d377e7e67d433",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "0c480edfec9c8c17c8a4349ef08bf986c98dc3a2458ec7505f1d377e7e67d433"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.699572+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.699569-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.699572+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.699569-05:00"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "http://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published": "Thu, 24 Dec 2026 09:24:19 +0000",
+      "published_utc": "2026-12-24T09:24:19+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-9089989560468821958",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "content_hash": "c262b7bf82b7051d2a8a7147bab85ec009ecc8088542325a5d789f4995857ce7",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c262b7bf82b7051d2a8a7147bab85ec009ecc8088542325a5d789f4995857ce7",
+        "FEEDBURNER": "c262b7bf82b7051d2a8a7147bab85ec009ecc8088542325a5d789f4995857ce7"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:05.258218+00:00",
+      "first_seen_local": "2026-12-24T10:04:05.258216-05:00",
+      "last_updated_utc": "2026-12-24T15:04:05.258218+00:00",
+      "last_updated_local": "2026-12-24T10:04:05.258216-05:00"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "http://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "published": "Thu, 24 Dec 2026 09:24:16 +0000",
+      "published_utc": "2026-12-24T09:24:16+00:00",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4635151500471084307",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "content_hash": "baa45a34f341d6da1b11643b487706b6f9198504b36fc92964494b0e853f8a58",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "baa45a34f341d6da1b11643b487706b6f9198504b36fc92964494b0e853f8a58",
+        "FEEDBURNER": "baa45a34f341d6da1b11643b487706b6f9198504b36fc92964494b0e853f8a58"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:05.258218+00:00",
+      "first_seen_local": "2026-12-24T10:04:05.258216-05:00",
+      "last_updated_utc": "2026-12-24T15:04:05.258218+00:00",
+      "last_updated_local": "2026-12-24T10:04:05.258216-05:00"
+    },
+    {
+      "title": "Firewalls by Price in 2027: 10 Compared on Value",
+      "url": "https://gbhackers.com/firewall-pricing-comparison/",
+      "published": "Thu, 24 Dec 2026 07:52:55 +0000",
+      "published_utc": "2026-12-24T07:52:55+00:00",
+      "summary": "<p>Firewall pricing is a trap for the unwary, because the number on the quote is rarely the number you pay. The appliance is the entry fee; the recurring security subscription threat prevention, filtering, URL categorisation, updates is where the real money goes, often dwarfing the hardware over a three- or five-year life. Add support tiers, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/firewall-pricing-comparison/\">Firewalls by Price in 2027: 10 Compared on Value</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220239",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/firewall-pricing-comparison",
+      "content_hash": "c9f2355a4e30d42d7cc8e7bb9bf84942b1309d0daf9353a752840ded685bc8dc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c9f2355a4e30d42d7cc8e7bb9bf84942b1309d0daf9353a752840ded685bc8dc",
+        "FEEDBURNER": "c9f2355a4e30d42d7cc8e7bb9bf84942b1309d0daf9353a752840ded685bc8dc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Beyond Fortinet: 10 Firewall Alternatives Compared for 2027",
+      "url": "https://gbhackers.com/fortinet-alternatives/",
+      "published": "Thu, 24 Dec 2026 07:50:46 +0000",
+      "published_utc": "2026-12-24T07:50:46+00:00",
+      "summary": "<p>Fortinet earned its place in thousands of networks honestly strong performance, broad features, and pricing that undercut the premium names. But plenty of teams reach a point where they want to look elsewhere, and the reasons are consistent: a preference for best-in-class prevention over all-round value, a wish to consolidate on a different vendor’s ecosystem, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fortinet-alternatives/\">Beyond Fortinet: 10 Firewall Alternatives Compared for 2027</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220133",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fortinet-alternatives",
+      "content_hash": "6a95aae4ded159c5dd5b03ad49289972976a28576fdb123ed7ef21a6b468d6bf",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6a95aae4ded159c5dd5b03ad49289972976a28576fdb123ed7ef21a6b468d6bf",
+        "FEEDBURNER": "6a95aae4ded159c5dd5b03ad49289972976a28576fdb123ed7ef21a6b468d6bf"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Enterprise Business VPN in 2027: 10 Ranked",
+      "url": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
+      "published": "Thu, 24 Dec 2026 07:49:40 +0000",
+      "published_utc": "2026-12-24T07:49:40+00:00",
+      "summary": "<p>At enterprise scale secure remote access is a discipline, not a product. Tens of thousands of users across regions and devices need reliable, performant access; policy has to be enforced and audited centrally; and the whole thing increasingly sits inside a larger zero-trust or SASE architecture rather than standing alone as a tunnel. The enterprise [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-enterprise-business-vpn/\">Enterprise Business VPN in 2027: 10 Ranked</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=187184",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/best-enterprise-business-vpn",
+      "content_hash": "3f2f131a5f0e9e9bbb5f964a92808e5fa99f62e40d470cf6c6beb9150a48e3a7",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "3f2f131a5f0e9e9bbb5f964a92808e5fa99f62e40d470cf6c6beb9150a48e3a7"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.699572+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.699569-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.699572+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.699569-05:00"
+    },
+    {
+      "title": "Open-Source Firewalls for 2027: Our 10 Top Picks",
+      "url": "https://gbhackers.com/open-source-firewall/",
+      "published": "Thu, 24 Dec 2026 07:45:55 +0000",
+      "published_utc": "2026-12-24T07:45:55+00:00",
+      "summary": "<p>Open-source firewalls are chosen for reasons that run deeper than price. The licence fee being zero is pleasant, but the real draw for a serious team is the source itself the ability to audit exactly what the code does, extend it to fit a workflow no vendor anticipated, and avoid tying the perimeter to a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/open-source-firewall/\">Open-Source Firewalls for 2027: Our 10 Top Picks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220034",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/open-source-firewall",
+      "content_hash": "7af7a86f80d63d9152877ffb971f460febc402e207a88c73e3be46565d5c823a",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "7af7a86f80d63d9152877ffb971f460febc402e207a88c73e3be46565d5c823a",
+        "FEEDBURNER": "7af7a86f80d63d9152877ffb971f460febc402e207a88c73e3be46565d5c823a"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Business VPN for Small Businesses in 2027: Power Rankings",
+      "url": "https://cybersecuritynews.com/business-vpn-for-small-business/",
+      "published": "Thu, 24 Dec 2026 07:43:27 +0000",
+      "published_utc": "2026-12-24T07:43:27+00:00",
+      "summary": "<p>The business VPN a small company needs in 2027 looks very different from the one it would have bought a few years ago. The job is the same give staff secure access to company resources from wherever they work but the model has shifted from a single tunnel into the office network toward cloud-delivered, zero-trust [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/business-vpn-for-small-business/\">Business VPN for Small Businesses in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=186739",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/business-vpn-for-small-business",
+      "content_hash": "f5356decfd4100d9a32a6e1d6d819cd47de78eb486dc7463daf5943cee5374d9",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "f5356decfd4100d9a32a6e1d6d819cd47de78eb486dc7463daf5943cee5374d9"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.699572+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.699569-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.699572+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.699569-05:00"
+    },
+    {
+      "title": "WA Sync and WA Extractor Malware Steal WhatsApp Sessions, Browser Cookies and Saved Passwords",
+      "url": "https://gbhackers.com/wa-sync-and-wa-extractor-malware/",
+      "published": "Thu, 24 Dec 2026 07:00:03 +0000",
+      "published_utc": "2026-12-24T07:00:03+00:00",
+      "summary": "<p>Acronis Threat Research Unit (TRU) has uncovered an active WhatsApp account-theft operation aimed at small and medium businesses in Asia-Pacific, mainly Southeast Asia. A single operator or small team abuses a legitimate remote-management product to hijack corporate accounts and send fake invoices to trusted contacts. Earlier tools in the same line date from February 2026, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/wa-sync-and-wa-extractor-malware/\">WA Sync and WA Extractor Malware Steal WhatsApp Sessions, Browser Cookies and Saved Passwords</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220401",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/wa-sync-and-wa-extractor-malware",
+      "content_hash": "5f47e91ff010df4ccee82131fc73108f84ef85e31e79ef8be6a25ecfc6e2423d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5f47e91ff010df4ccee82131fc73108f84ef85e31e79ef8be6a25ecfc6e2423d",
+        "FEEDBURNER": "5f47e91ff010df4ccee82131fc73108f84ef85e31e79ef8be6a25ecfc6e2423d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
+      "url": "https://gbhackers.com/agentic-ai-attack/",
+      "published": "Thu, 24 Dec 2026 06:13:46 +0000",
+      "published_utc": "2026-12-24T06:13:46+00:00",
+      "summary": "<p>Research has exposed how threat actors running Agentic Offensive Frameworks (AOFs) left their servers open to the internet. The exposed work files, configurations, and agent conversations show how operators delegate tasks, what they target, and what the operations cost. One recovered ARTEX task summary describes an export of about 19.25 million records from six production [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/agentic-ai-attack/\">Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220345",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/agentic-ai-attack",
+      "content_hash": "d2ad03484f4a764ea476007e635840984eead479754062339a465d6209491b8a",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d2ad03484f4a764ea476007e635840984eead479754062339a465d6209491b8a",
+        "FEEDBURNER": "d2ad03484f4a764ea476007e635840984eead479754062339a465d6209491b8a"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Critical Node.js JSON.parse Vulnerability Allows Hackers to Execute Code Remotely",
+      "url": "https://gbhackers.com/critical-node-js-json-parse-vulnerability/",
+      "published": "Thu, 24 Dec 2026 05:43:28 +0000",
+      "published_utc": "2026-12-24T05:43:28+00:00",
+      "summary": "<p>The Node.js Project has fixed a critical memory corruption vulnerability in JSON.parse() that can allow unauthenticated attackers to crash applications or execute arbitrary code on a server. Tracked as CVE-2026-143945, the flaw affects every Node.js 26 release through 26.15.0. Organizations running the affected branch should upgrade to Node.js 26.15.1 or later and restart their applications. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-node-js-json-parse-vulnerability/\">Critical Node.js JSON.parse Vulnerability Allows Hackers to Execute Code Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220362",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-node-js-json-parse-vulnerability",
+      "content_hash": "a3ef4fe8426b5132906a64219d665c0708e892ffbcd3e41417ce0195f20d7226",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a3ef4fe8426b5132906a64219d665c0708e892ffbcd3e41417ce0195f20d7226",
+        "FEEDBURNER": "a3ef4fe8426b5132906a64219d665c0708e892ffbcd3e41417ce0195f20d7226"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Sony Warns PlayStation Users to Secure Their Accounts Amid PS5 Account Hijacking Reports",
+      "url": "https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports/",
+      "published": "Thu, 24 Dec 2026 05:31:31 +0000",
+      "published_utc": "2026-12-24T05:31:31+00:00",
+      "summary": "<p>Sony is urging PlayStation users to review their account security after reports of PlayStation Network account hijacking, including a case in which a player said he had already enabled a passkey. The notice appeared by email and in the PlayStation App on December 22. It recommends switching to passkey sign-in, keeping account information private and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports/\">Sony Warns PlayStation Users to Secure Their Accounts Amid PS5 Account Hijacking Reports</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220332",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports",
+      "content_hash": "ed0eeea17ce20d7f32a256fcdf437f843411ac106a384016e3723d636b8ed8df",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "ed0eeea17ce20d7f32a256fcdf437f843411ac106a384016e3723d636b8ed8df"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
+    },
+    {
+      "title": "Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases",
+      "url": "https://gbhackers.com/github-actions-secrets/",
+      "published": "Thu, 24 Dec 2026 05:28:52 +0000",
+      "published_utc": "2026-12-24T05:28:52+00:00",
+      "summary": "<p>A compromise of the PyPI package pyxcp to a wider malware distribution operation on GitHub. The operation combines credential theft from GitHub Actions, trojanized release assets and abuse of PyPI trusted publishing. It uncovered credential theft and Windows malware distribution across a maintainer&#8217;s GitHub repositories, and the same binary turned up in dozens of unrelated [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/github-actions-secrets/\">Hackers Steal GitHub Actions Secrets and Distribute Windows Malware Through Project Releases</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=220308",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/github-actions-secrets",
+      "content_hash": "33f6d1e185d97a47bd90f91698a94b65497d1d02e8f0f3adcfb9c5b0b227f5fd",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "33f6d1e185d97a47bd90f91698a94b65497d1d02e8f0f3adcfb9c5b0b227f5fd"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T15:04:01.279944+00:00",
+      "first_seen_local": "2026-12-24T10:04:01.279941-05:00",
+      "last_updated_utc": "2026-12-24T15:04:01.279944+00:00",
+      "last_updated_local": "2026-12-24T10:04:01.279941-05:00"
     }
   ]
 }

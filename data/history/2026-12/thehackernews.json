@@ -2,8 +2,64 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 190,
+  "article_count": 192,
   "articles": [
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "http://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "published": "Thu, 24 Dec 2026 06:32:03 +0000",
+      "published_utc": "2026-12-24T06:32:03+00:00",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1176628521616954749",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "content_hash": "25972b4aed1e43155fcc873ca9f4cbff5ed97cdd1f718b34f8f092a3f71a40c0",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "25972b4aed1e43155fcc873ca9f4cbff5ed97cdd1f718b34f8f092a3f71a40c0",
+        "FEEDBURNER": "25972b4aed1e43155fcc873ca9f4cbff5ed97cdd1f718b34f8f092a3f71a40c0"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T07:18:56.761413+00:00",
+      "first_seen_local": "2026-12-24T02:18:56.761410-05:00",
+      "last_updated_utc": "2026-12-24T07:18:56.761413+00:00",
+      "last_updated_local": "2026-12-24T02:18:56.761410-05:00"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "http://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "published": "Thu, 24 Dec 2026 05:48:28 +0000",
+      "published_utc": "2026-12-24T05:48:28+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6967830742349877639",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "content_hash": "01d173d1982e49125c79d67277f141251c14cc01362741f2467240627aad28a0",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "01d173d1982e49125c79d67277f141251c14cc01362741f2467240627aad28a0",
+        "FEEDBURNER": "01d173d1982e49125c79d67277f141251c14cc01362741f2467240627aad28a0"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-24T07:18:56.761413+00:00",
+      "first_seen_local": "2026-12-24T02:18:56.761410-05:00",
+      "last_updated_utc": "2026-12-24T07:18:56.761413+00:00",
+      "last_updated_local": "2026-12-24T02:18:56.761410-05:00"
+    },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",

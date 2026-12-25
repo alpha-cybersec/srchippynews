@@ -2,8 +2,64 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 200,
+  "article_count": 202,
   "articles": [
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "http://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "published": "Fri, 25 Dec 2026 10:01:01 +0000",
+      "published_utc": "2026-12-25T10:01:01+00:00",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4279379239691194113",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "content_hash": "6147da6cece45e4373acbb5025f3031f5d30b4de82b6c753a8bacefece3baa2f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6147da6cece45e4373acbb5025f3031f5d30b4de82b6c753a8bacefece3baa2f",
+        "FEEDBURNER": "6147da6cece45e4373acbb5025f3031f5d30b4de82b6c753a8bacefece3baa2f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-25T15:08:53.600081+00:00",
+      "first_seen_local": "2026-12-25T10:08:53.600078-05:00",
+      "last_updated_utc": "2026-12-25T15:08:53.600081+00:00",
+      "last_updated_local": "2026-12-25T10:08:53.600078-05:00"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "http://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "published": "Fri, 25 Dec 2026 09:15:38 +0000",
+      "published_utc": "2026-12-25T09:15:38+00:00",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2919194206617418101",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "content_hash": "525e90569a26fc20304051506dd8c5b9fa9a6a7e68349e203e7530fd4cbc66f0",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "525e90569a26fc20304051506dd8c5b9fa9a6a7e68349e203e7530fd4cbc66f0",
+        "FEEDBURNER": "525e90569a26fc20304051506dd8c5b9fa9a6a7e68349e203e7530fd4cbc66f0"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-25T15:08:53.600081+00:00",
+      "first_seen_local": "2026-12-25T10:08:53.600078-05:00",
+      "last_updated_utc": "2026-12-25T15:08:53.600081+00:00",
+      "last_updated_local": "2026-12-25T10:08:53.600078-05:00"
+    },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "url": "http://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",

@@ -5,14 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "SUCCESS",
-      "http_status": 200,
+      "status": "FAILED",
+      "http_status": 202,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "feed_title": "Cyber Security News",
+      "content_type": "text/html",
+      "feed_title": "",
       "article_count": 0,
       "articles": [],
-      "error": ""
+      "error": "HTTP 202"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,8 +22,17 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 0,
-      "articles": [],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+          "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+          "published": "Fri, 25 Dec 2026 12:45:18 +0000",
+          "published_utc": "2026-12-25T12:45:18+00:00",
+          "summary": "<p>Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 million KFC app members. That figure describes the scope of the investigation, not the number [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kfc-japan-data-breach/\">KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188322"
+        }
+      ],
       "error": ""
     }
   }

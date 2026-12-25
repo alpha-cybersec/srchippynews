@@ -5,14 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "FAILED",
-      "http_status": 202,
+      "status": "SUCCESS",
+      "http_status": 200,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "text/html",
-      "feed_title": "",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "feed_title": "Cyber Security News",
       "article_count": 0,
       "articles": [],
-      "error": "HTTP 202"
+      "error": ""
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -22,89 +22,8 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 10,
-      "articles": [
-        {
-          "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-          "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-          "published": "Thu, 24 Dec 2026 17:33:56 +0000",
-          "published_utc": "2026-12-24T17:33:56+00:00",
-          "summary": "<p>CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender temporarily suspended some digital banking services after detecting the activity. It said those services were back online when it notified the Bombay Stock Exchange and the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/csb-bank-cyber-incident/\">CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188295"
-        },
-        {
-          "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-          "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-          "published": "Thu, 24 Dec 2026 16:03:50 +0000",
-          "published_utc": "2026-12-24T16:03:50+00:00",
-          "summary": "<p>Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new version of CorpMDM, was disguised as a freight-exchange app. The same campaign used a fake fleet-tracking download to target Windows computers and phishing pages to capture [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-target-trucking-firms/\">Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188280"
-        },
-        {
-          "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
-          "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
-          "published": "Thu, 24 Dec 2026 15:30:57 +0000",
-          "published_utc": "2026-12-24T15:30:57+00:00",
-          "summary": "<p>Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described the export of approximately 19.25 million records from six production database tables in nine minutes. Microsoft confirmed the types of information extracted, but the record [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-finds-artex-hackers/\">Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188254"
-        },
-        {
-          "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts",
-          "url": "https://cybersecuritynews.com/new-sourcekit/",
-          "published": "Thu, 24 Dec 2026 14:54:38 +0000",
-          "published_utc": "2026-12-24T14:54:38+00:00",
-          "summary": "<p>A newly disclosed phishing kit called SOURCEKIT lists Gmail and Outlook among its built-in targets and advertises the ability to steal both passwords and signed-in browser sessions. The service also lists Yahoo and AOL and claims to support custom targets. The disclosure identifies infrastructure tied to the kit, but it does not confirm that any [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-sourcekit/\">New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188251"
-        },
-        {
-          "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
-          "url": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/",
-          "published": "Thu, 24 Dec 2026 14:32:16 +0000",
-          "published_utc": "2026-12-24T14:32:16+00:00",
-          "summary": "<p>Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python Package Index (PyPI), where two malicious versions of pyxcp, a package used to communicate with automotive and embedded control units, were published on December 9, 2026. Both versions [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/\">Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188241"
-        },
-        {
-          "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items",
-          "url": "https://cybersecuritynews.com/six-malicious-chrome-extensions/",
-          "published": "Thu, 24 Dec 2026 13:51:28 +0000",
-          "published_utc": "2026-12-24T13:51:28+00:00",
-          "summary": "<p>Six malicious Chrome extensions posed as unofficial Rust companion tools to steal Steam session cookies and trick players into approving trades that could drain their inventories. Published under the names Rust+WebHelp and Rust+ Helper, the extensions offered working features such as server browsing and game news. The session theft ran in the background, so a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/six-malicious-chrome-extensions/\">Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187958"
-        },
-        {
-          "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
-          "url": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
-          "published": "Thu, 24 Dec 2026 09:52:07 +0000",
-          "published_utc": "2026-12-24T09:52:07+00:00",
-          "summary": "<p>WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor. Twelve other hostnames stored an uploaded file, though the records do not show those files running. The six [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/\">Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187966"
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks",
-          "url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
-          "published": "Thu, 24 Dec 2026 09:49:36 +0000",
-          "published_utc": "2026-12-24T09:49:36+00:00",
-          "summary": "<p>On December 23, 2026, Palo Alto Networks announced plans to acquire Terra Security. This company uses AI agents to test enterprise defenses. The deal would bring Terra’s continuous penetration testing into Cortex, Palo Alto Networks’ security operations platform. The company expects to close the transaction in its fiscal third quarter of 2027, subject to customary [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/\">Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187957"
-        },
-        {
-          "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
-          "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
-          "published": "Thu, 24 Dec 2026 09:26:42 +0000",
-          "published_utc": "2026-12-24T09:26:42+00:00",
-          "summary": "<p>Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV260003 that it was developing a security update. Until it arrives, administrators can require SMB encryption or change how affected systems handle signed connections. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-smb-security-vulnerability/\">Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188008"
-        },
-        {
-          "title": "Enterprise Business VPN in 2027: 10 Ranked",
-          "url": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
-          "published": "Thu, 24 Dec 2026 07:49:40 +0000",
-          "published_utc": "2026-12-24T07:49:40+00:00",
-          "summary": "<p>At enterprise scale secure remote access is a discipline, not a product. Tens of thousands of users across regions and devices need reliable, performant access; policy has to be enforced and audited centrally; and the whole thing increasingly sits inside a larger zero-trust or SASE architecture rather than standing alone as a tunnel. The enterprise [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-enterprise-business-vpn/\">Enterprise Business VPN in 2027: 10 Ranked</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=187184"
-        }
-      ],
+      "article_count": 0,
+      "articles": [],
       "error": ""
     }
   }

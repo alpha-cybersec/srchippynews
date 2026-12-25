@@ -2,8 +2,92 @@
   "month": "2026-12",
   "source": "The Hacker News",
   "source_slug": "thehackernews",
-  "article_count": 197,
+  "article_count": 200,
   "articles": [
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "http://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "published": "Fri, 25 Dec 2026 06:53:34 +0000",
+      "published_utc": "2026-12-25T06:53:34+00:00",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-627899991460489780",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "content_hash": "a50f9570aa41f696a0602bff23fac135815040c27106bd4519a22ce2b35bb4e0",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a50f9570aa41f696a0602bff23fac135815040c27106bd4519a22ce2b35bb4e0",
+        "FEEDBURNER": "a50f9570aa41f696a0602bff23fac135815040c27106bd4519a22ce2b35bb4e0"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-25T07:35:33.756810+00:00",
+      "first_seen_local": "2026-12-25T02:35:33.756808-05:00",
+      "last_updated_utc": "2026-12-25T07:35:33.756810+00:00",
+      "last_updated_local": "2026-12-25T02:35:33.756808-05:00"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "http://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "published": "Fri, 25 Dec 2026 06:09:38 +0000",
+      "published_utc": "2026-12-25T06:09:38+00:00",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3664131164894216586",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "content_hash": "dc561ba516a2d156f55d1f6f0bdf1da72caf4f2231e2ada74b8a9260a4b8fbd1",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "dc561ba516a2d156f55d1f6f0bdf1da72caf4f2231e2ada74b8a9260a4b8fbd1",
+        "FEEDBURNER": "dc561ba516a2d156f55d1f6f0bdf1da72caf4f2231e2ada74b8a9260a4b8fbd1"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-25T07:35:33.756810+00:00",
+      "first_seen_local": "2026-12-25T02:35:33.756808-05:00",
+      "last_updated_utc": "2026-12-25T07:35:33.756810+00:00",
+      "last_updated_local": "2026-12-25T02:35:33.756808-05:00"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "http://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "published": "Fri, 25 Dec 2026 05:46:28 +0000",
+      "published_utc": "2026-12-25T05:46:28+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-598763100503988439",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "content_hash": "b03ff1831d79be57633e035a3a29b6e3c9e0b81b2e0a75882e3d38652b28f7c3",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b03ff1831d79be57633e035a3a29b6e3c9e0b81b2e0a75882e3d38652b28f7c3",
+        "FEEDBURNER": "b03ff1831d79be57633e035a3a29b6e3c9e0b81b2e0a75882e3d38652b28f7c3"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-25T07:35:33.756810+00:00",
+      "first_seen_local": "2026-12-25T02:35:33.756808-05:00",
+      "last_updated_utc": "2026-12-25T07:35:33.756810+00:00",
+      "last_updated_local": "2026-12-25T02:35:33.756808-05:00"
+    },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",

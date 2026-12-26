@@ -10,79 +10,15 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 9,
+      "article_count": 1,
       "articles": [
         {
-          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-          "published": "Fri, 25 Dec 2026 22:10:54 +0000",
-          "published_utc": "2026-12-25T22:10:54+00:00",
-          "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-801441467004660949"
-        },
-        {
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "published": "Fri, 25 Dec 2026 18:28:52 +0000",
-          "published_utc": "2026-12-25T18:28:52+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7214252789687937349"
-        },
-        {
-          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-          "published": "Fri, 25 Dec 2026 17:19:21 +0000",
-          "published_utc": "2026-12-25T17:19:21+00:00",
-          "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.\n\n\"Earlier this morning we detected a deposit processing bug that was exploited",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7571500094385809300"
-        },
-        {
-          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-          "published": "Fri, 25 Dec 2026 15:53:47 +0000",
-          "published_utc": "2026-12-25T15:53:47+00:00",
-          "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8617539462953089635"
-        },
-        {
-          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-          "published": "Fri, 25 Dec 2026 10:01:01 +0000",
-          "published_utc": "2026-12-25T10:01:01+00:00",
-          "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4279379239691194113"
-        },
-        {
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "published": "Fri, 25 Dec 2026 09:15:38 +0000",
-          "published_utc": "2026-12-25T09:15:38+00:00",
-          "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2919194206617418101"
-        },
-        {
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "published": "Fri, 25 Dec 2026 06:53:34 +0000",
-          "published_utc": "2026-12-25T06:53:34+00:00",
-          "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-627899991460489780"
-        },
-        {
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-          "published": "Fri, 25 Dec 2026 06:09:38 +0000",
-          "published_utc": "2026-12-25T06:09:38+00:00",
-          "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3664131164894216586"
-        },
-        {
-          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-          "published": "Fri, 25 Dec 2026 05:46:28 +0000",
-          "published_utc": "2026-12-25T05:46:28+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-598763100503988439"
+          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+          "url": "http://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "published": "Sat, 26 Dec 2026 06:46:11 +0000",
+          "published_utc": "2026-12-26T06:46:11+00:00",
+          "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3469340998077421764"
         }
       ],
       "error": ""
@@ -95,79 +31,15 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 9,
+      "article_count": 1,
       "articles": [
         {
-          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-          "published": "Sat, 26 Dec 2026 03:40:54 +0530",
-          "published_utc": "2026-12-25T22:10:54+00:00",
-          "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-          "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-        },
-        {
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "published": "Fri, 25 Dec 2026 23:58:52 +0530",
-          "published_utc": "2026-12-25T18:28:52+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-          "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-        },
-        {
-          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-          "published": "Fri, 25 Dec 2026 22:49:21 +0530",
-          "published_utc": "2026-12-25T17:19:21+00:00",
-          "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.\n\n\"Earlier this morning we detected a deposit processing bug that was exploited",
-          "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-        },
-        {
-          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-          "published": "Fri, 25 Dec 2026 21:23:47 +0530",
-          "published_utc": "2026-12-25T15:53:47+00:00",
-          "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.\n\nUpdating the usual",
-          "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-        },
-        {
-          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-          "published": "Fri, 25 Dec 2026 15:31:01 +0530",
-          "published_utc": "2026-12-25T10:01:01+00:00",
-          "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.\n\n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-          "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-        },
-        {
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "published": "Fri, 25 Dec 2026 14:45:38 +0530",
-          "published_utc": "2026-12-25T09:15:38+00:00",
-          "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-          "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-        },
-        {
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "published": "Fri, 25 Dec 2026 12:23:34 +0530",
-          "published_utc": "2026-12-25T06:53:34+00:00",
-          "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
-          "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-        },
-        {
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-          "published": "Fri, 25 Dec 2026 11:39:38 +0530",
-          "published_utc": "2026-12-25T06:09:38+00:00",
-          "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-          "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-        },
-        {
-          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-          "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-          "published_utc": "2026-12-25T05:46:28+00:00",
-          "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-          "id": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+          "published_utc": "2026-12-26T06:46:11+00:00",
+          "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+          "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
         }
       ],
       "error": ""

@@ -5,31 +5,14 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "SUCCESS",
-      "http_status": 200,
+      "status": "FAILED",
+      "http_status": 202,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "feed_title": "Cyber Security News",
-      "article_count": 2,
-      "articles": [
-        {
-          "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
-          "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
-          "published": "Sun, 27 Dec 2026 07:24:54 +0000",
-          "published_utc": "2026-12-27T07:24:54+00:00",
-          "summary": "<p>New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 24. Police Chief Information Officer Matt Winter told RNZ that the shutdown contained the attack and that core police [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-zealand-police-cyberattack/\">Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188764"
-        },
-        {
-          "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
-          "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
-          "published": "Sun, 27 Dec 2026 05:50:22 +0000",
-          "published_utc": "2026-12-27T05:50:22+00:00",
-          "summary": "<p>Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the likely target. JFrog did not confirm that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hugging-face-ai-models-attacks/\">Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-          "id": "https://cybersecuritynews.com/?p=188159"
-        }
-      ],
-      "error": ""
+      "content_type": "text/html",
+      "feed_title": "",
+      "article_count": 0,
+      "articles": [],
+      "error": "HTTP 202"
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",
@@ -39,8 +22,16 @@
       "final_url": "https://feeds.feedburner.com/cyber-security-news",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "Cyber Security News",
-      "article_count": 2,
+      "article_count": 3,
       "articles": [
+        {
+          "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+          "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+          "published": "Sun, 27 Dec 2026 17:06:17 +0000",
+          "published_utc": "2026-12-27T17:06:17+00:00",
+          "summary": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) Catalog on December 23, 2026. The CISA alert cites evidence that attackers have already used all four flaws. The entries carry a December 26 deadline for federal civilian agencies. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/\">CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188230"
+        },
         {
           "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
           "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",

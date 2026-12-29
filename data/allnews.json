@@ -1,262 +1,402 @@
 {
-  "generated_at_utc": "2026-12-29T09:56:54.652238+00:00",
-  "generated_at_local": "2026-12-29T04:56:54.652250-05:00",
-  "article_count": 9,
-  "new_count": 9,
+  "generated_at_utc": "2026-12-29T17:53:04.069424+00:00",
+  "generated_at_local": "2026-12-29T12:53:04.069437-05:00",
+  "article_count": 14,
+  "new_count": 14,
   "updated_count": 0,
   "sources": {
-    "cybersecuritynews": 6,
-    "thehackernews": 1,
-    "gbhackers": 2
+    "gbhackers": 3,
+    "cybersecuritynews": 4,
+    "thehackernews": 7
   },
   "articles": [
     {
-      "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
-      "url": "https://cybersecuritynews.com/citrix-xenmobile-flaw/",
-      "published": "Tue, 29 Dec 2026 09:22:12 +0000",
-      "published_utc": "2026-12-29T09:22:12+00:00",
-      "summary": "<p>Citrix has confirmed that attackers are exploiting a critical flaw in Citrix Endpoint Management XenMobile Server, the software businesses run on their own servers to manage employee devices. The flaw, tracked as CVE-2026-90436, can let a remote attacker run code on a vulnerable server without signing in. Cloud Software Group urged customers to install the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/citrix-xenmobile-flaw/\">Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=189240",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/citrix-xenmobile-flaw",
-      "content_hash": "783c4bcf0253a664051fb0436a98f80101efbfdebafd146ca11ebbad94cdf5e0",
+      "title": "Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Model Codes",
+      "url": "https://gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes/",
+      "published": "Tue, 29 Dec 2026 16:55:12 +0000",
+      "published_utc": "2026-12-29T16:55:12+00:00",
+      "summary": "<p>A hacker abused an employee credential to enter a Google testing environment on December 24 and 25, then copied code from two Gemini 4 AI models. Google confirmed the theft on December 29, 2026. The affected models are Gemini 4 Hydrogen and Gemini 4 Carbon. Both are live products, not experimental builds. Google has since [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes/\">Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Model Codes</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221304",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes",
+      "content_hash": "4e1ab0e6ebf49b5938daf64cfc5efc01add67d92d0de530356770d079fd1f9a2",
       "detected_via": [
         "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "783c4bcf0253a664051fb0436a98f80101efbfdebafd146ca11ebbad94cdf5e0"
+        "ORIGINAL": "4e1ab0e6ebf49b5938daf64cfc5efc01add67d92d0de530356770d079fd1f9a2"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:50.133858+00:00",
-      "first_seen_local": "2026-12-29T04:56:50.133856-05:00",
-      "last_updated_utc": "2026-12-29T09:56:50.133858+00:00",
-      "last_updated_local": "2026-12-29T04:56:50.133856-05:00"
+      "first_seen_utc": "2026-12-29T17:52:59.828129+00:00",
+      "first_seen_local": "2026-12-29T12:52:59.828126-05:00",
+      "last_updated_utc": "2026-12-29T17:52:59.828129+00:00",
+      "last_updated_local": "2026-12-29T12:52:59.828126-05:00"
     },
     {
-      "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
-      "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
-      "published": "Tue, 29 Dec 2026 08:56:13 +0000",
-      "published_utc": "2026-12-29T08:56:13+00:00",
-      "summary": "<p>The BunkerBuster flaw (CVE-2026-157642) exploits Linux IPv6 traffic handling to let remote attackers access services blocked by server firewalls. Researchers demonstrated the bypass on Ubuntu and Arch Linux, showing that a service could be reached over the public IPv6 internet without removing the rule meant to protect it. The official CVE record was published on [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-firewalls-bypass-flaw/\">13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=189246",
+      "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+      "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+      "published": "Tue, 29 Dec 2026 16:36:27 +0000",
+      "published_utc": "2026-12-29T16:36:27+00:00",
+      "summary": "<p>Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models. The company says it has found no sign that customer, user, or training data was accessed. The breach took place on December 24 and 25, 2026. Google disclosed it [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-gemini-hacked/\">Google Gemini Hacked &#8211; Attackers Steal Data from Two Gemini 4 AI Models</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189608",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/linux-firewalls-bypass-flaw",
-      "content_hash": "07c5e1d7609e35b67af6da8bf4f4022c127e81411948028c12924f673e928cc8",
+      "article_key": "cybersecuritynews.com/google-gemini-hacked",
+      "content_hash": "b97ee2bd60c6e92641af3c64a609f0e887dd23dbb2391fc5287319e2470e02fa",
       "detected_via": [
         "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "07c5e1d7609e35b67af6da8bf4f4022c127e81411948028c12924f673e928cc8"
+        "ORIGINAL": "b97ee2bd60c6e92641af3c64a609f0e887dd23dbb2391fc5287319e2470e02fa"
       },
       "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:50.133858+00:00",
-      "first_seen_local": "2026-12-29T04:56:50.133856-05:00",
-      "last_updated_utc": "2026-12-29T09:56:50.133858+00:00",
-      "last_updated_local": "2026-12-29T04:56:50.133856-05:00"
+      "first_seen_utc": "2026-12-29T17:53:00.411553+00:00",
+      "first_seen_local": "2026-12-29T12:53:00.411550-05:00",
+      "last_updated_utc": "2026-12-29T17:53:00.411553+00:00",
+      "last_updated_local": "2026-12-29T12:53:00.411550-05:00"
     },
     {
-      "title": "AI Code Review Tools in 2027: 10 Leaders Scored",
-      "url": "https://cybersecuritynews.com/ai-code-review-tools/",
-      "published": "Tue, 29 Dec 2026 08:15:10 +0000",
-      "published_utc": "2026-12-29T08:15:10+00:00",
-      "summary": "<p>In a mature software organisation, the pull request is the last checkpoint before code becomes someone else’s problem. It is where a colleague asks whether the change is correct, whether it is safe, and whether it belongs. That checkpoint is under strain. Automated agents now open pull requests at a pace no review rota was [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-code-review-tools/\">AI Code Review Tools in 2027: 10 Leaders Scored</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=188857",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ai-code-review-tools",
-      "content_hash": "c1b4e9bb7541116c1d6633f240847b0f0ceafa873afe77f65e3b81e0b7a30e8e",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "c1b4e9bb7541116c1d6633f240847b0f0ceafa873afe77f65e3b81e0b7a30e8e",
-        "FEEDBURNER": "c1b4e9bb7541116c1d6633f240847b0f0ceafa873afe77f65e3b81e0b7a30e8e"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:50.133858+00:00",
-      "first_seen_local": "2026-12-29T04:56:50.133856-05:00",
-      "last_updated_utc": "2026-12-29T09:56:50.133858+00:00",
-      "last_updated_local": "2026-12-29T04:56:50.133856-05:00"
-    },
-    {
-      "title": "AhnLab Warns of Suspected AI-Assisted Attacks Stealing Cloud Credentials and Corporate Data",
-      "url": "https://cybersecuritynews.com/ai-assisted-attacks/",
-      "published": "Tue, 29 Dec 2026 08:02:31 +0000",
-      "published_utc": "2026-12-29T08:02:31+00:00",
-      "summary": "<p>AhnLab has warned that attackers are stealing cloud credentials from internet-facing servers and using legitimate cloud services to take corporate data. In a December 28 report, the security company said the main stages of the intrusions it examined generally unfolded within a few days. Investigators found signs that artificial intelligence may have helped speed up [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-assisted-attacks/\">AhnLab Warns of Suspected AI-Assisted Attacks Stealing Cloud Credentials and Corporate Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=189264",
-      "source": "Cyber Security News",
-      "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/ai-assisted-attacks",
-      "content_hash": "be5319ee103be47fe462b2c724ea59e3f5a555807f13800b0be559faba838b88",
-      "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "be5319ee103be47fe462b2c724ea59e3f5a555807f13800b0be559faba838b88",
-        "FEEDBURNER": "be5319ee103be47fe462b2c724ea59e3f5a555807f13800b0be559faba838b88"
-      },
-      "feed_comparison": "MATCH",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:50.133858+00:00",
-      "first_seen_local": "2026-12-29T04:56:50.133856-05:00",
-      "last_updated_utc": "2026-12-29T09:56:50.133858+00:00",
-      "last_updated_local": "2026-12-29T04:56:50.133856-05:00"
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "http://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "published": "Tue, 29 Dec 2026 07:50:25 +0000",
-      "published_utc": "2026-12-29T07:50:25+00:00",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6242037666850525537",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "http://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published": "Tue, 29 Dec 2026 16:11:48 +0000",
+      "published_utc": "2026-12-29T16:11:48+00:00",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1663749191308520278",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "content_hash": "81a97fa148d6a32c4cdfc84d2f965d2ffdee33e4947416edad0490183f0c4670",
+      "article_key": "thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "content_hash": "c07dceb13aab2988b578f5c26a29adfcf8aaa123a6a36e0499856eff85f7f57c",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "81a97fa148d6a32c4cdfc84d2f965d2ffdee33e4947416edad0490183f0c4670",
-        "FEEDBURNER": "81a97fa148d6a32c4cdfc84d2f965d2ffdee33e4947416edad0490183f0c4670"
+        "ORIGINAL": "c07dceb13aab2988b578f5c26a29adfcf8aaa123a6a36e0499856eff85f7f57c",
+        "FEEDBURNER": "c07dceb13aab2988b578f5c26a29adfcf8aaa123a6a36e0499856eff85f7f57c"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:54.642249+00:00",
-      "first_seen_local": "2026-12-29T04:56:54.642247-05:00",
-      "last_updated_utc": "2026-12-29T09:56:54.642249+00:00",
-      "last_updated_local": "2026-12-29T04:56:54.642247-05:00"
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
     },
     {
-      "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
-      "url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/",
-      "published": "Tue, 29 Dec 2026 06:28:51 +0000",
-      "published_utc": "2026-12-29T06:28:51+00:00",
-      "summary": "<p>An attacker exploited a previously unknown flaw in Ansible Galaxy, the public registry for Ansible automation collections and roles, according to security firm Lava. The intrusion reportedly began on December 7, 2026, and exposed Amazon Web Services access keys and Galaxy administrator credentials. The Ansible community confirmed the security incident on December 28 but did [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/\">Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=189251",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "http://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "published": "Tue, 29 Dec 2026 16:11:45 +0000",
+      "published_utc": "2026-12-29T16:11:45+00:00",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5557200153997888284",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "content_hash": "5cf8463596fd259029a322d1bca4eeea2874536a4d2127eb113f7f157aa6e59f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5cf8463596fd259029a322d1bca4eeea2874536a4d2127eb113f7f157aa6e59f",
+        "FEEDBURNER": "5cf8463596fd259029a322d1bca4eeea2874536a4d2127eb113f7f157aa6e59f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "http://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "published": "Tue, 29 Dec 2026 16:07:53 +0000",
+      "published_utc": "2026-12-29T16:07:53+00:00",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5446126996008891384",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "content_hash": "2ad42774ad153de89d18b618b5ca68d9e7e9879112da4d6cec373f7dd22d10b4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2ad42774ad153de89d18b618b5ca68d9e7e9879112da4d6cec373f7dd22d10b4",
+        "FEEDBURNER": "2ad42774ad153de89d18b618b5ca68d9e7e9879112da4d6cec373f7dd22d10b4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "http://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "published": "Tue, 29 Dec 2026 12:46:39 +0000",
+      "published_utc": "2026-12-29T12:46:39+00:00",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1574044649073147557",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "content_hash": "5c19449eb4375d1eb55c206346c6cb14a5bb193d96f721994b4acb38e1c78d6e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5c19449eb4375d1eb55c206346c6cb14a5bb193d96f721994b4acb38e1c78d6e",
+        "FEEDBURNER": "5c19449eb4375d1eb55c206346c6cb14a5bb193d96f721994b4acb38e1c78d6e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "http://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "published": "Tue, 29 Dec 2026 12:31:15 +0000",
+      "published_utc": "2026-12-29T12:31:15+00:00",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8648683774297858020",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "content_hash": "c2afe2f6bcf6fddc282a18b2ca8b4df3b33e031a169530615a8275c5cf021589",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c2afe2f6bcf6fddc282a18b2ca8b4df3b33e031a169530615a8275c5cf021589",
+        "FEEDBURNER": "c2afe2f6bcf6fddc282a18b2ca8b4df3b33e031a169530615a8275c5cf021589"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "http://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "published": "Tue, 29 Dec 2026 12:15:11 +0000",
+      "published_utc": "2026-12-29T12:15:11+00:00",
+      "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6768584811989108972",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "content_hash": "da304b1dab6388d561f77546db6d1a8e0a2fb4db712cb7ddd1e7cf170cd1c773",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "da304b1dab6388d561f77546db6d1a8e0a2fb4db712cb7ddd1e7cf170cd1c773",
+        "FEEDBURNER": "da304b1dab6388d561f77546db6d1a8e0a2fb4db712cb7ddd1e7cf170cd1c773"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "http://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "published": "Tue, 29 Dec 2026 12:03:05 +0000",
+      "published_utc": "2026-12-29T12:03:05+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6979181737284662329",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "content_hash": "e5df74331e5165c622c780cc50a95ec4069100c926fbd39c94e62e25e6305b12",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e5df74331e5165c622c780cc50a95ec4069100c926fbd39c94e62e25e6305b12",
+        "FEEDBURNER": "e5df74331e5165c622c780cc50a95ec4069100c926fbd39c94e62e25e6305b12"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:53:04.056417+00:00",
+      "first_seen_local": "2026-12-29T12:53:04.056414-05:00",
+      "last_updated_utc": "2026-12-29T17:53:04.056417+00:00",
+      "last_updated_local": "2026-12-29T12:53:04.056414-05:00"
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+      "url": "https://cybersecuritynews.com/apache-activemq-flaw/",
+      "published": "Tue, 29 Dec 2026 11:14:58 +0000",
+      "published_utc": "2026-12-29T11:14:58+00:00",
+      "summary": "<p>Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker run malicious code without logging in. The flaw, tracked as CVE-2026-149118, affects brokers running a vulnerable release that have a WebSocket connector an attacker can reach. Apache recommends upgrading to 5.19.13 or 6.4.1, depending on the release branch. Both [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-activemq-flaw/\">Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=188941",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day",
-      "content_hash": "ddb76904c97c77ddc20ff044cf1aa2646c80854a5c040e2cc04edb3d0a27dcdd",
+      "article_key": "cybersecuritynews.com/apache-activemq-flaw",
+      "content_hash": "240f6d1203e55a04f2380c4b81542c604cabf38b797e178a6c00ba17d23e5f3d",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "ddb76904c97c77ddc20ff044cf1aa2646c80854a5c040e2cc04edb3d0a27dcdd",
-        "FEEDBURNER": "ddb76904c97c77ddc20ff044cf1aa2646c80854a5c040e2cc04edb3d0a27dcdd"
+        "ORIGINAL": "240f6d1203e55a04f2380c4b81542c604cabf38b797e178a6c00ba17d23e5f3d",
+        "FEEDBURNER": "240f6d1203e55a04f2380c4b81542c604cabf38b797e178a6c00ba17d23e5f3d"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:50.133858+00:00",
-      "first_seen_local": "2026-12-29T04:56:50.133856-05:00",
-      "last_updated_utc": "2026-12-29T09:56:50.133858+00:00",
-      "last_updated_local": "2026-12-29T04:56:50.133856-05:00"
+      "first_seen_utc": "2026-12-29T17:53:00.411553+00:00",
+      "first_seen_local": "2026-12-29T12:53:00.411550-05:00",
+      "last_updated_utc": "2026-12-29T17:53:00.411553+00:00",
+      "last_updated_local": "2026-12-29T12:53:00.411550-05:00"
     },
     {
-      "title": "Hackers Breach Ansible Galaxy, Putting Cloud Credentials and GitHub Tokens at Risk",
-      "url": "https://gbhackers.com/ansible-galaxy-breach/",
-      "published": "Tue, 29 Dec 2026 05:52:22 +0000",
-      "published_utc": "2026-12-29T05:52:22+00:00",
-      "summary": "<p>The Ansible community confirmed on 28 December 2026 that attackers compromised Ansible Galaxy (galaxy.ansible.com), the public registry most teams use to download Ansible collections and roles. The site has been offline since 26 December. Public reporting says the attacker obtained AWS access keys and administrative credentials. Red Hat has not said whether any published collection [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/ansible-galaxy-breach/\">Hackers Breach Ansible Galaxy, Putting Cloud Credentials and GitHub Tokens at Risk</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=221213",
+      "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+      "url": "https://gbhackers.com/citrix-cloud-data-breach/",
+      "published": "Tue, 29 Dec 2026 11:09:14 +0000",
+      "published_utc": "2026-12-29T11:09:14+00:00",
+      "summary": "<p>Cloud Software Group has disclosed that an attacker broke into the production environment of its Citrix Endpoint Management(CEM) cloud service on 24 December 2026 and copied customer data. The attacker got in through CVE-2026-90436, a flaw in the Apache Axis 1.4 third-party component. Citrix Cloud Data Breach The attacker took control of one CEM cloud [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/citrix-cloud-data-breach/\">Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221255",
       "source": "GBHackers",
       "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/ansible-galaxy-breach",
-      "content_hash": "1c178464e30ede24c43d5d41e77119860a61d305438371f0765587e6bd35cadd",
+      "article_key": "gbhackers.com/citrix-cloud-data-breach",
+      "content_hash": "43052b07d18824339b18a1582c9da80d9775f27ef8386b58e6720f8d5ccff4c5",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "1c178464e30ede24c43d5d41e77119860a61d305438371f0765587e6bd35cadd",
-        "FEEDBURNER": "1c178464e30ede24c43d5d41e77119860a61d305438371f0765587e6bd35cadd"
+        "ORIGINAL": "43052b07d18824339b18a1582c9da80d9775f27ef8386b58e6720f8d5ccff4c5",
+        "FEEDBURNER": "43052b07d18824339b18a1582c9da80d9775f27ef8386b58e6720f8d5ccff4c5"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:49.526638+00:00",
-      "first_seen_local": "2026-12-29T04:56:49.526635-05:00",
-      "last_updated_utc": "2026-12-29T09:56:49.526638+00:00",
-      "last_updated_local": "2026-12-29T04:56:49.526635-05:00"
+      "first_seen_utc": "2026-12-29T17:52:59.828129+00:00",
+      "first_seen_local": "2026-12-29T12:52:59.828126-05:00",
+      "last_updated_utc": "2026-12-29T17:52:59.828129+00:00",
+      "last_updated_local": "2026-12-29T12:52:59.828126-05:00"
     },
     {
-      "title": "Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents",
-      "url": "https://cybersecuritynews.com/xmlseclibs-php-library-flaw/",
-      "published": "Tue, 29 Dec 2026 05:21:02 +0000",
-      "published_utc": "2026-12-29T05:21:02+00:00",
-      "summary": "<p>A flaw in xmlseclibs, a PHP library with more than 101 million installs on Packagist, can cause affected applications to accept forged XML signatures as valid. Maintainer Rob Richards disclosed the issue on December 26 in GitHub advisory GHSA-mwcm-wf7h-hmgq. The advisory rates the flaw High, not Critical, and lists no CVE ID. Fixes are available [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/xmlseclibs-php-library-flaw/\">Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=188912",
+      "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
+      "url": "https://cybersecuritynews.com/halo2shell-0-day-exploit/",
+      "published": "Tue, 29 Dec 2026 10:31:12 +0000",
+      "published_utc": "2026-12-29T10:31:12+00:00",
+      "summary": "<p>Halo Service Solutions confirmed on December 28, 2026, that attackers had exploited the Halo2Shell zero-day vulnerability on some unpatched, self-hosted Halo instances. The flaw affects Halo’s ticket creation API and can let attackers gain administrator access without logging in. Halo said it had patched all vendor-hosted instances, including trials and test environments, and had found [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/halo2shell-0-day-exploit/\">Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189273",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/xmlseclibs-php-library-flaw",
-      "content_hash": "7d07cc01be881c2135a17002ee897473a427bb636659f260540c02db9601fc18",
+      "article_key": "cybersecuritynews.com/halo2shell-0-day-exploit",
+      "content_hash": "615bb98abcfb56b24e3df01fe084b56cb6da5da389c5511dbeb0fc5ec71d2d16",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "7d07cc01be881c2135a17002ee897473a427bb636659f260540c02db9601fc18",
-        "FEEDBURNER": "7d07cc01be881c2135a17002ee897473a427bb636659f260540c02db9601fc18"
+        "ORIGINAL": "615bb98abcfb56b24e3df01fe084b56cb6da5da389c5511dbeb0fc5ec71d2d16",
+        "FEEDBURNER": "615bb98abcfb56b24e3df01fe084b56cb6da5da389c5511dbeb0fc5ec71d2d16"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:50.133858+00:00",
-      "first_seen_local": "2026-12-29T04:56:50.133856-05:00",
-      "last_updated_utc": "2026-12-29T09:56:50.133858+00:00",
-      "last_updated_local": "2026-12-29T04:56:50.133856-05:00"
+      "first_seen_utc": "2026-12-29T17:53:00.411553+00:00",
+      "first_seen_local": "2026-12-29T12:53:00.411550-05:00",
+      "last_updated_utc": "2026-12-29T17:53:00.411553+00:00",
+      "last_updated_local": "2026-12-29T12:53:00.411550-05:00"
     },
     {
-      "title": "Hackers Steal Cloud Keys From Exposed Servers to Access and Leak Company Data",
-      "url": "https://gbhackers.com/cloud-credential-theft/",
-      "published": "Tue, 29 Dec 2026 05:04:30 +0000",
-      "published_utc": "2026-12-29T05:04:30+00:00",
-      "summary": "<p>Threat actors are compromising internet-facing servers, taking the cloud credentials stored on them, and using legitimate provider APIs to map infrastructure and exfiltrate internal data. Some of these intrusions show signs of AI-assisted automation, and the whole sequence often unfolds within days. Analysts describe a consistent sequence. Attackers exploit a vulnerability in an exposed service, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cloud-credential-theft/\">Hackers Steal Cloud Keys From Exposed Servers to Access and Leak Company Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=221187",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/cloud-credential-theft",
-      "content_hash": "220d39ab50b8b41a7de58eb5cdcb1ea995f3ad834b58000c7102b1555816a719",
+      "title": "Top 10 Best Data Privacy Management Software in 2027 [Ranked & Scored]",
+      "url": "https://cybersecuritynews.com/best-data-privacy-management/",
+      "published": "Tue, 29 Dec 2026 10:19:24 +0000",
+      "published_utc": "2026-12-29T10:19:24+00:00",
+      "summary": "<p>Privacy stopped being a policy problem and became a data-engineering problem: you cannot fulfill a deletion request against data you cannot find, and in 2027 more US states, deeper AI-governance rules, and shrinking DSAR deadlines punish teams still running privacy on spreadsheets. We scored ten platforms across discovery depth, DSAR automation, consent orchestration, and mid-market [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/best-data-privacy-management/\">Top 10 Best Data Privacy Management Software in 2027 [Ranked &amp; Scored]</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=167670",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/best-data-privacy-management",
+      "content_hash": "fb02b92ef0501340f096551ab0b9f5e36cce97f38a1703bdc6e20f1ad8883471",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "220d39ab50b8b41a7de58eb5cdcb1ea995f3ad834b58000c7102b1555816a719",
-        "FEEDBURNER": "220d39ab50b8b41a7de58eb5cdcb1ea995f3ad834b58000c7102b1555816a719"
+        "ORIGINAL": "fb02b92ef0501340f096551ab0b9f5e36cce97f38a1703bdc6e20f1ad8883471",
+        "FEEDBURNER": "fb02b92ef0501340f096551ab0b9f5e36cce97f38a1703bdc6e20f1ad8883471"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T09:56:49.526638+00:00",
-      "first_seen_local": "2026-12-29T04:56:49.526635-05:00",
-      "last_updated_utc": "2026-12-29T09:56:49.526638+00:00",
-      "last_updated_local": "2026-12-29T04:56:49.526635-05:00"
+      "first_seen_utc": "2026-12-29T17:53:00.411553+00:00",
+      "first_seen_local": "2026-12-29T12:53:00.411550-05:00",
+      "last_updated_utc": "2026-12-29T17:53:00.411553+00:00",
+      "last_updated_local": "2026-12-29T12:53:00.411550-05:00"
+    },
+    {
+      "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
+      "url": "https://gbhackers.com/microsoft-teams-file-protection/",
+      "published": "Tue, 29 Dec 2026 09:09:39 +0000",
+      "published_utc": "2026-12-29T09:09:39+00:00",
+      "summary": "<p>Microsoft Teams now blocks messages that contain potentially weaponizable file types in chats and channels. The protection is on by default, and it aims to stop file-based attacks from spreading through workplace conversations. Microsoft Teams File Protection When a user sends a message with an attachment, Teams scans it and checks the file extension against [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-teams-file-protection/\">Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221242",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/microsoft-teams-file-protection",
+      "content_hash": "d9361c866f8af9ee91662e7159c909c62d5851e4025a4af09efbed4c3b7d4791",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d9361c866f8af9ee91662e7159c909c62d5851e4025a4af09efbed4c3b7d4791",
+        "FEEDBURNER": "d9361c866f8af9ee91662e7159c909c62d5851e4025a4af09efbed4c3b7d4791"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-29T17:52:59.828129+00:00",
+      "first_seen_local": "2026-12-29T12:52:59.828126-05:00",
+      "last_updated_utc": "2026-12-29T17:52:59.828129+00:00",
+      "last_updated_local": "2026-12-29T12:52:59.828126-05:00"
     }
   ]
 }

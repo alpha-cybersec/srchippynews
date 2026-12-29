@@ -5,14 +5,95 @@
     "ORIGINAL": {
       "label": "CyberSecurityNews-ORIGINAL",
       "endpoint": "https://cybersecuritynews.com/feed/",
-      "status": "FAILED",
-      "http_status": 202,
+      "status": "SUCCESS",
+      "http_status": 200,
       "final_url": "https://cybersecuritynews.com/feed/",
-      "content_type": "text/html",
-      "feed_title": "",
-      "article_count": 0,
-      "articles": [],
-      "error": "HTTP 202"
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "feed_title": "Cyber Security News",
+      "article_count": 10,
+      "articles": [
+        {
+          "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
+          "url": "https://cybersecuritynews.com/fake-teams-meetings/",
+          "published": "Mon, 28 Dec 2026 13:57:12 +0000",
+          "published_utc": "2026-12-28T13:57:12+00:00",
+          "summary": "<p>North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cloverworm and also known as BlueNoroff, stole nearly two terabytes of data, including crypto wallet files, recovery phrases, and corporate credentials. The victim [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-teams-meetings/\">North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=189078"
+        },
+        {
+          "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
+          "url": "https://cybersecuritynews.com/ai-hacking-agents/",
+          "published": "Mon, 28 Dec 2026 13:54:41 +0000",
+          "published_utc": "2026-12-28T13:54:41+00:00",
+          "summary": "<p>A single operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure in just over 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other businesses. One of those systems was later identified as a honeypot, a decoy designed to attract intruders. The figures come [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-hacking-agents/\">AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=189072"
+        },
+        {
+          "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus",
+          "url": "https://cybersecuritynews.com/silver-fox-hackers-2/",
+          "published": "Mon, 28 Dec 2026 13:07:48 +0000",
+          "published_utc": "2026-12-28T13:07:48+00:00",
+          "summary": "<p>A Telegram message disguised as an urgent purchase order led to a ValleyRAT infection at an organization in Belarus in October 2026. The message carried a ZIP archive containing a malicious Windows shortcut. Running that shortcut set off a series of downloads that ended with a remote access trojan capable of taking screenshots, running commands, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/silver-fox-hackers-2/\">Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=189011"
+        },
+        {
+          "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+          "url": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
+          "published": "Mon, 28 Dec 2026 12:54:49 +0000",
+          "published_utc": "2026-12-28T12:54:49+00:00",
+          "summary": "<p>New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography. The guide includes a read-only audit prompt and a companion skill for artificial intelligence (AI) coding agents. &#8220;What are we sending over the wire today that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/\">Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188934"
+        },
+        {
+          "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes",
+          "url": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
+          "published": "Mon, 28 Dec 2026 12:38:20 +0000",
+          "published_utc": "2026-12-28T12:38:20+00:00",
+          "summary": "<p>A newly identified Android malware sample poses as a File Manager app but can access a phone’s front and rear cameras, watch its screen, and read text messages. The malicious installer, CoreServices.apk, contains a remote access trojan (RAT), a program that lets an operator monitor or control an infected device from elsewhere. The ability to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/\">New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188991"
+        },
+        {
+          "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+          "url": "https://cybersecuritynews.com/linux-tcp-rce-exploit/",
+          "published": "Mon, 28 Dec 2026 12:31:59 +0000",
+          "published_utc": "2026-12-28T12:31:59+00:00",
+          "summary": "<p>Security researcher Hyunwoo Kim demonstrated that two previously patched Linux kernel vulnerabilities can be chained to achieve remote code execution (RCE) with root privileges on an older Debian server without logging in. In research published December 24, 2026, Kim showed that a standard Nginx listener on Debian 9.1 “Stretch” was enough to expose the vulnerable [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-tcp-rce-exploit/\">Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=189032"
+        },
+        {
+          "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+          "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
+          "published": "Mon, 28 Dec 2026 12:07:57 +0000",
+          "published_utc": "2026-12-28T12:07:57+00:00",
+          "summary": "<p>WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately, Wordfence detected malware on about 606,000 sites, up 5.7%. The figures measure different things: one counts requests, including repeat traffic, while the other counts sites [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-target-wordpress-websites/\">Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188888"
+        },
+        {
+          "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+          "url": "https://cybersecuritynews.com/new-windows-malware/",
+          "published": "Mon, 28 Dec 2026 10:51:32 +0000",
+          "published_utc": "2026-12-28T10:51:32+00:00",
+          "summary": "<p>A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment details, and cryptocurrency wallet data. It also tampers with the Discord desktop app, where it can capture new [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-windows-malware/\">New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188880"
+        },
+        {
+          "title": "Anthropic’s Claude Desktop Quietly Scanned Users’ PCs for Hardware and Security Details",
+          "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
+          "published": "Mon, 28 Dec 2026 10:16:23 +0000",
+          "published_utc": "2026-12-28T10:16:23+00:00",
+          "summary": "<p>Anthropic says it has switched off a Claude Desktop experiment that checked computers used by some account holders for signs of abuse. A researcher who examined the app found that the Windows version could gather hardware identifiers, check whether Microsoft Defender and BitLocker were enabled, and count keyboard and mouse activity inside the Claude window. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/claude-desktop-device-check/\">Anthropic&#8217;s Claude Desktop Quietly Scanned Users&#8217; PCs for Hardware and Security Details</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188889"
+        },
+        {
+          "title": "HYFLOCK Ransomware Targets Mexico’s Energy Sector With Tools for Network Takeover",
+          "url": "https://cybersecuritynews.com/hyflock-ransomware-targets/",
+          "published": "Mon, 28 Dec 2026 09:46:39 +0000",
+          "published_utc": "2026-12-28T09:46:39+00:00",
+          "summary": "<p>The HYFLOCK ransomware group listed Mexico’s Secretariat of Energy, known as SENER, as an alleged victim on December 10, 2026. A separate review of files found on an exposed server uncovered scripts for mapping Windows networks, testing account access, and locating shared resources in environments referenced in the material. The group’s post does not independently [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hyflock-ransomware-targets/\">HYFLOCK Ransomware Targets Mexico&#8217;s Energy Sector With Tools for Network Takeover</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+          "id": "https://cybersecuritynews.com/?p=188854"
+        }
+      ],
+      "error": ""
     },
     "FEEDBURNER": {
       "label": "CyberSecurityNews-FEEDBURNER",

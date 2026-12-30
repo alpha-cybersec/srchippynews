@@ -1,12 +1,206 @@
 {
   "date": "2026-12-30",
-  "article_count": 23,
+  "article_count": 32,
   "sources": {
-    "thehackernews": 3,
-    "cybersecuritynews": 13,
-    "gbhackers": 7
+    "thehackernews": 5,
+    "gbhackers": 12,
+    "cybersecuritynews": 15
   },
   "articles": [
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "http://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": "Wed, 30 Dec 2026 15:18:58 +0000",
+      "published_utc": "2026-12-30T15:18:58+00:00",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1794042207641567004",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "content_hash": "5dcc45e9c8fc7564d9542e7df9208090b3e0a193310530be82df80956d9dab7f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5dcc45e9c8fc7564d9542e7df9208090b3e0a193310530be82df80956d9dab7f",
+        "FEEDBURNER": "5dcc45e9c8fc7564d9542e7df9208090b3e0a193310530be82df80956d9dab7f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:20.454882+00:00",
+      "first_seen_local": "2026-12-30T14:24:20.454878-05:00",
+      "last_updated_utc": "2026-12-30T19:24:20.454882+00:00",
+      "last_updated_local": "2026-12-30T14:24:20.454878-05:00"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "http://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published": "Wed, 30 Dec 2026 15:07:26 +0000",
+      "published_utc": "2026-12-30T15:07:26+00:00",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1949116151143624764",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "content_hash": "b9cf81081f0e5c18f7a4095485d359466c13560ee4d57b2bb962d3219d7b7e42",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b9cf81081f0e5c18f7a4095485d359466c13560ee4d57b2bb962d3219d7b7e42",
+        "FEEDBURNER": "b9cf81081f0e5c18f7a4095485d359466c13560ee4d57b2bb962d3219d7b7e42"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:20.454882+00:00",
+      "first_seen_local": "2026-12-30T14:24:20.454878-05:00",
+      "last_updated_utc": "2026-12-30T19:24:20.454882+00:00",
+      "last_updated_local": "2026-12-30T14:24:20.454878-05:00"
+    },
+    {
+      "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
+      "url": "https://gbhackers.com/critical-unifi-os-vulnerability/",
+      "published": "Wed, 30 Dec 2026 14:29:35 +0000",
+      "published_utc": "2026-12-30T14:29:35+00:00",
+      "summary": "<p>Ubiquiti has disclosed a critical UniFi OS vulnerability that could let an attacker with network access bypass authentication and gain unauthorized access to an affected host device. Tracked as CVE-2026-162357, the session isolation flaw carries a CVSS v3.1 score of 9.0. Ubiquiti describes the issue in Security Advisory Bulletin 075, dated December 30, 2026, and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-unifi-os-vulnerability/\">Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221524",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-unifi-os-vulnerability",
+      "content_hash": "ea7ecd2f08060aa06c9ef950e79db6251f3aa3eb05594aac9ef7c5bf845fb745",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ea7ecd2f08060aa06c9ef950e79db6251f3aa3eb05594aac9ef7c5bf845fb745"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:16.404732+00:00",
+      "first_seen_local": "2026-12-30T14:24:16.404729-05:00",
+      "last_updated_utc": "2026-12-30T19:24:16.404732+00:00",
+      "last_updated_local": "2026-12-30T14:24:16.404729-05:00"
+    },
+    {
+      "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
+      "url": "https://gbhackers.com/fake-chrome-updater/",
+      "published": "Wed, 30 Dec 2026 13:37:58 +0000",
+      "published_utc": "2026-12-30T13:37:58+00:00",
+      "summary": "<p>Jamf Threat Labs has uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool that poses as a Google Chrome updater. It steals credentials and wallets, and it also gives operators hidden control of the victim&#8217;s browser sessions. Fake Chrome Updater Victims are told to paste a curl command into Terminal. The command [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-chrome-updater/\">Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221468",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/fake-chrome-updater",
+      "content_hash": "01bbcd6589899da433336fc7f41b278421c7a5d3f2bc28c3b75c3f9cd6a61ef4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "01bbcd6589899da433336fc7f41b278421c7a5d3f2bc28c3b75c3f9cd6a61ef4",
+        "FEEDBURNER": "01bbcd6589899da433336fc7f41b278421c7a5d3f2bc28c3b75c3f9cd6a61ef4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:16.404732+00:00",
+      "first_seen_local": "2026-12-30T14:24:16.404729-05:00",
+      "last_updated_utc": "2026-12-30T19:24:16.404732+00:00",
+      "last_updated_local": "2026-12-30T14:24:16.404729-05:00"
+    },
+    {
+      "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords",
+      "url": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/",
+      "published": "Wed, 30 Dec 2026 12:50:55 +0000",
+      "published_utc": "2026-12-30T12:50:55+00:00",
+      "summary": "<p>Hackers are hiding the addresses of servers that receive stolen iPhone passwords inside copies of Nike, Facebook and Telegram logos. The P7 iPhone stealer downloads the images from public cloud storage after a device is compromised. The logos do not infect phones, and the findings do not point to a breach of any of the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-hide-malware-servers-2/\">Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189938",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-hide-malware-servers-2",
+      "content_hash": "ee58962b75e7b2db8661d8f9569c7402ceb6015210e11bbf650cad965d54bf11",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ee58962b75e7b2db8661d8f9569c7402ceb6015210e11bbf650cad965d54bf11",
+        "FEEDBURNER": "ee58962b75e7b2db8661d8f9569c7402ceb6015210e11bbf650cad965d54bf11"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:17.074981+00:00",
+      "first_seen_local": "2026-12-30T14:24:17.074977-05:00",
+      "last_updated_utc": "2026-12-30T19:24:17.074981+00:00",
+      "last_updated_local": "2026-12-30T14:24:17.074977-05:00"
+    },
+    {
+      "title": "Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges",
+      "url": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
+      "published": "Wed, 30 Dec 2026 12:50:12 +0000",
+      "published_utc": "2026-12-30T12:50:12+00:00",
+      "summary": "<p>Hackers used stolen Amazon Web Services (AWS) credentials from eight identities across four accounts, reading secrets and pulling cloud server startup data at a speed that points to automation. In the busiest burst, a single role session made 56 requests for Amazon EC2 user data in 141 milliseconds. The activity ran from September 30 to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/\">Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189879",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-use-stolen-aws-credentials",
+      "content_hash": "96eb1483399b732f2ecd80543e97875e68f8463c27711ca98500fc582ff1471c",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "96eb1483399b732f2ecd80543e97875e68f8463c27711ca98500fc582ff1471c",
+        "FEEDBURNER": "96eb1483399b732f2ecd80543e97875e68f8463c27711ca98500fc582ff1471c"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:17.074981+00:00",
+      "first_seen_local": "2026-12-30T14:24:17.074977-05:00",
+      "last_updated_utc": "2026-12-30T19:24:17.074981+00:00",
+      "last_updated_local": "2026-12-30T14:24:17.074977-05:00"
+    },
+    {
+      "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
+      "url": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
+      "published": "Wed, 30 Dec 2026 11:54:09 +0000",
+      "published_utc": "2026-12-30T11:54:09+00:00",
+      "summary": "<p>The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment services. Reuters reported on December 30 that the central bank issued a confidential written advisory the previous week, citing three people familiar with [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/\">RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221491",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks",
+      "content_hash": "3908a3d5e3aa31b5ab10f79e11ce151037d0f03c482b96bbbf7e3928a6409926",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3908a3d5e3aa31b5ab10f79e11ce151037d0f03c482b96bbbf7e3928a6409926",
+        "FEEDBURNER": "3908a3d5e3aa31b5ab10f79e11ce151037d0f03c482b96bbbf7e3928a6409926"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:16.404732+00:00",
+      "first_seen_local": "2026-12-30T14:24:16.404729-05:00",
+      "last_updated_utc": "2026-12-30T19:24:16.404732+00:00",
+      "last_updated_local": "2026-12-30T14:24:16.404729-05:00"
+    },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "url": "http://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -34,6 +228,34 @@
       "last_updated_local": "2026-12-30T06:45:18.465420-05:00"
     },
     {
+      "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
+      "url": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
+      "published": "Wed, 30 Dec 2026 11:42:41 +0000",
+      "published_utc": "2026-12-30T11:42:41+00:00",
+      "summary": "<p>Researchers disclosed BunkerBuster on December 28, 2026, a Linux kernel vulnerability that can let remote attackers reach services blocked by a host firewall. Tracked as CVE-2026-157642, the flaw affects IPv6 traffic on vulnerable systems. With support from OpenAI, the researchers reproduced the bypass on Ubuntu and Arch Linux. They showed that a restricted service was [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/bunkerbuster-linux-kernel-flaw/\">BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221481",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/bunkerbuster-linux-kernel-flaw",
+      "content_hash": "2d71a1fb890b308f39bc723669518ae0b28615b78d42ab3de71413a641138ff1",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2d71a1fb890b308f39bc723669518ae0b28615b78d42ab3de71413a641138ff1",
+        "FEEDBURNER": "2d71a1fb890b308f39bc723669518ae0b28615b78d42ab3de71413a641138ff1"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:16.404732+00:00",
+      "first_seen_local": "2026-12-30T14:24:16.404729-05:00",
+      "last_updated_utc": "2026-12-30T19:24:16.404732+00:00",
+      "last_updated_local": "2026-12-30T14:24:16.404729-05:00"
+    },
+    {
       "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
       "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
       "published": "Wed, 30 Dec 2026 11:35:20 +0000",
@@ -58,6 +280,34 @@
       "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
       "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
       "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
+      "url": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
+      "published": "Wed, 30 Dec 2026 11:34:56 +0000",
+      "published_utc": "2026-12-30T11:34:56+00:00",
+      "summary": "<p>Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pages, malicious websites, and destinations blocked by company policy accessible even when Defender reports a block. The Microsoft 365 Message Center advisory, published December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/\">Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221469",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/microsoft-warns-ios-27-connectivity-assist",
+      "content_hash": "b234f00ce1c0a9a50f7472e3099938189599a43646aa5ad4b868fe3f585af90f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b234f00ce1c0a9a50f7472e3099938189599a43646aa5ad4b868fe3f585af90f",
+        "FEEDBURNER": "b234f00ce1c0a9a50f7472e3099938189599a43646aa5ad4b868fe3f585af90f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T19:24:16.404732+00:00",
+      "first_seen_local": "2026-12-30T14:24:16.404729-05:00",
+      "last_updated_utc": "2026-12-30T19:24:16.404732+00:00",
+      "last_updated_local": "2026-12-30T14:24:16.404729-05:00"
     },
     {
       "title": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages",

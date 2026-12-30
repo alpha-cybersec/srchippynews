@@ -1,69 +1,642 @@
 {
-  "generated_at_utc": "2026-12-30T03:42:04.100822+00:00",
-  "generated_at_local": "2026-12-29T22:42:04.100941-05:00",
-  "article_count": 2,
-  "new_count": 2,
+  "generated_at_utc": "2026-12-30T11:45:18.477880+00:00",
+  "generated_at_local": "2026-12-30T06:45:18.477888-05:00",
+  "article_count": 23,
+  "new_count": 23,
   "updated_count": 0,
   "sources": {
-    "thehackernews": 1,
-    "cybersecuritynews": 1
+    "thehackernews": 3,
+    "cybersecuritynews": 13,
+    "gbhackers": 7
   },
   "articles": [
     {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "published": "Wed, 30 Dec 2026 02:38:42 +0000",
-      "published_utc": "2026-12-30T02:38:42+00:00",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7292254562690605410",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "http://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "published": "Wed, 30 Dec 2026 11:42:48 +0000",
+      "published_utc": "2026-12-30T11:42:48+00:00",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1742262900241828225",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "content_hash": "d3980e0f6f9786bccc2e48cf71d432e2c879fc3997144ab5ad4311c923089f6f",
+      "article_key": "thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "content_hash": "2f7d36b412f8f3fa390a730902be6e974ae1e97196dde509795ed3145d4534a6",
       "detected_via": [
-        "ORIGINAL",
-        "FEEDBURNER"
+        "ORIGINAL"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "d3980e0f6f9786bccc2e48cf71d432e2c879fc3997144ab5ad4311c923089f6f",
-        "FEEDBURNER": "d3980e0f6f9786bccc2e48cf71d432e2c879fc3997144ab5ad4311c923089f6f"
+        "ORIGINAL": "2f7d36b412f8f3fa390a730902be6e974ae1e97196dde509795ed3145d4534a6"
       },
-      "feed_comparison": "MATCH",
+      "feed_comparison": "SINGLE_ENDPOINT",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-30T03:42:04.084081+00:00",
-      "first_seen_local": "2026-12-29T22:42:04.084079-05:00",
-      "last_updated_utc": "2026-12-30T03:42:04.084081+00:00",
-      "last_updated_local": "2026-12-29T22:42:04.084079-05:00"
+      "first_seen_utc": "2026-12-30T11:45:18.465423+00:00",
+      "first_seen_local": "2026-12-30T06:45:18.465420-05:00",
+      "last_updated_utc": "2026-12-30T11:45:18.465423+00:00",
+      "last_updated_local": "2026-12-30T06:45:18.465420-05:00"
     },
     {
-      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
-      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
-      "published": "Wed, 30 Dec 2026 02:33:22 +0000",
-      "published_utc": "2026-12-30T02:33:22+00:00",
-      "summary": "<p>A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the su utility displayed a password prompt. The glibc project disclosed CVE-2026-136270 on December 8, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-glibc-privilege-escalation/\">26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-      "id": "https://cybersecuritynews.com/?p=189628",
+      "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+      "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
+      "published": "Wed, 30 Dec 2026 11:35:20 +0000",
+      "published_utc": "2026-12-30T11:35:20+00:00",
+      "summary": "<p>Hackers are exploiting CVE-2026-81735, a critical vulnerability in ByteDance’s open-source UI-TARS project that lets attackers run commands on a developer’s machine without a password. VulnCheck’s advisory rates the flaw 10.0 under CVSS 4.0 and lists it in the company’s Known Exploited Vulnerabilities catalog. ByteDance fixed the unsafe default on GitHub, but the fix never made [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/\">Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189409",
       "source": "Cyber Security News",
       "source_slug": "cybersecuritynews",
-      "article_key": "cybersecuritynews.com/linux-glibc-privilege-escalation",
-      "content_hash": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504",
+      "article_key": "cybersecuritynews.com/bytedance-ui-tars-vulnerability",
+      "content_hash": "07ac56a1679c339b3f7e993ee747ea19e70e0577f2c0d79c8e66d79d7b556c56",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "07ac56a1679c339b3f7e993ee747ea19e70e0577f2c0d79c8e66d79d7b556c56"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages",
+      "url": "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/",
+      "published": "Wed, 30 Dec 2026 11:18:47 +0000",
+      "published_utc": "2026-12-30T11:18:47+00:00",
+      "summary": "<p>A hacker using the name dlresv published a database dump from Voided on December 28, 2026, exposing 14,435 accounts and thousands of private messages. The leak contained 14,079 message records, representing 10,402 unique messages after duplicates were removed. The messages span February 11, 2025, through December 27, 2026, covering nearly the entire life of the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-breach-cybercrime-forum/\">Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189806",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-breach-cybercrime-forum",
+      "content_hash": "5e89fb603b499601f9f2fc258a5ede9a5c7478a9a56dd483b5b2964d348e2890",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5e89fb603b499601f9f2fc258a5ede9a5c7478a9a56dd483b5b2964d348e2890"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+      "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
+      "published": "Wed, 30 Dec 2026 11:03:59 +0000",
+      "published_utc": "2026-12-30T11:03:59+00:00",
+      "summary": "<p>Ubiquiti has released security updates for 10 UniFi OS vulnerabilities, including a critical login bypass that can give an attacker unauthorized access to a device. The issue, tracked as CVE-2026-162357, affects products ranging from Dream Machines and Cloud Gateways to video recorders, storage appliances, and self-hosted UniFi OS Server installations. Three of the 10 vulnerabilities [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/\">Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189908",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/ubiquiti-unifi-os-login-bypass",
+      "content_hash": "70dd2933f00296d341b3bef0b1cc247a1dc4199b9b6ea5a8d9f54af1acb0dfca",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "70dd2933f00296d341b3bef0b1cc247a1dc4199b9b6ea5a8d9f54af1acb0dfca"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
+      "url": "https://gbhackers.com/malicious-browser-extensions-3/",
+      "published": "Wed, 30 Dec 2026 10:54:23 +0000",
+      "published_utc": "2026-12-30T10:54:23+00:00",
+      "summary": "<p>FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OTPs), mainly from Brazilian targets. The attackers pose as Microsoft components throughout the chain. Fortinet Uncovers Malicious Chrome and Edge Extensions The attack starts with heavily obfuscated JScript files [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-browser-extensions-3/\">Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221398",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/malicious-browser-extensions-3",
+      "content_hash": "85d4124d8f203d0337f5e63d8c624710e338cbffac3540f44213864fe7c1f971",
+      "detected_via": [
+        "ORIGINAL"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "85d4124d8f203d0337f5e63d8c624710e338cbffac3540f44213864fe7c1f971"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
+    },
+    {
+      "title": "Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk",
+      "url": "https://cybersecuritynews.com/mistral-ai-breach/",
+      "published": "Wed, 30 Dec 2026 10:29:57 +0000",
+      "published_utc": "2026-12-30T10:29:57+00:00",
+      "summary": "<p>Mistral AI confirmed that an unidentified intruder accessed a limited number of Vibe cloud workspaces in November 2026, putting customer source code, uploaded files, and API keys at risk. The French AI company told AFP on December 27 that it contained the intrusion within hours, revoked stolen system credentials and shut down all affected workspaces. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/mistral-ai-breach/\">Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=188879",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/mistral-ai-breach",
+      "content_hash": "4b8db35ecfa9a2543d14d440a5dff8bb2f2e6542860c8d000c8ff2616c4ca7a4",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504",
-        "FEEDBURNER": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504"
+        "ORIGINAL": "4b8db35ecfa9a2543d14d440a5dff8bb2f2e6542860c8d000c8ff2616c4ca7a4",
+        "FEEDBURNER": "4b8db35ecfa9a2543d14d440a5dff8bb2f2e6542860c8d000c8ff2616c4ca7a4"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-30T03:41:59.740860+00:00",
-      "first_seen_local": "2026-12-29T22:41:59.740857-05:00",
-      "last_updated_utc": "2026-12-30T03:41:59.740860+00:00",
-      "last_updated_local": "2026-12-29T22:41:59.740857-05:00"
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password",
+      "url": "https://cybersecuritynews.com/cacti-zero-day-vulnerability/",
+      "published": "Wed, 30 Dec 2026 10:27:22 +0000",
+      "published_utc": "2026-12-30T10:27:22+00:00",
+      "summary": "<p>A critical zero-day in Cacti, an open-source network monitoring tool, could let a remote attacker create a permanent administrator account without knowing an existing password. The flaw affects certain deployments that run Cacti behind NGINX and PHP-FPM. The GitHub security advisory, published December 27, lists Cacti 1.2.0 through 1.2.31 as affected and also flags the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cacti-zero-day-vulnerability/\">Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=188819",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/cacti-zero-day-vulnerability",
+      "content_hash": "2a295825578187acecf3176fea5425ba34f503ae2cf961b103461d33277060dc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "2a295825578187acecf3176fea5425ba34f503ae2cf961b103461d33277060dc",
+        "FEEDBURNER": "2a295825578187acecf3176fea5425ba34f503ae2cf961b103461d33277060dc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks",
+      "url": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks/",
+      "published": "Wed, 30 Dec 2026 10:23:01 +0000",
+      "published_utc": "2026-12-30T10:23:01+00:00",
+      "summary": "<p>Microsoft warned that iPhones running iOS 27 may open phishing and other blocked websites even when Microsoft Defender for Endpoint reports blocking them. The company linked the issue to Apple’s Connectivity Assist feature and advised users to turn it off while keeping Defender Web Protection enabled. Microsoft has not given a timeline for a permanent [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ios-27-defender-phishing-blocks/\">Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189740",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/ios-27-defender-phishing-blocks",
+      "content_hash": "6539273f25588195d81599407ad6b7142220cdf2947448155de30c6c1dbf6380",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "6539273f25588195d81599407ad6b7142220cdf2947448155de30c6c1dbf6380",
+        "FEEDBURNER": "6539273f25588195d81599407ad6b7142220cdf2947448155de30c6c1dbf6380"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution",
+      "url": "https://cybersecuritynews.com/laravel-livewire-vulnerability/",
+      "published": "Wed, 30 Dec 2026 10:15:31 +0000",
+      "published_utc": "2026-12-30T10:15:31+00:00",
+      "summary": "<p>Livewire maintainers have patched a critical vulnerability that lets attackers run PHP code on vulnerable Laravel servers without signing in. The flaw affects Livewire 4.3.2 through 4.4.13 when an attacker can reach a component that uses Livewire’s built-in pagination feature. Maintainers released 4.4.14 to fix the issue and say there is no workaround other than [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/laravel-livewire-vulnerability/\">Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189661",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/laravel-livewire-vulnerability",
+      "content_hash": "3f3db69c17a17468127f2cc3fa28dcf692dad7b213b8164d56b39ac20ca04cb7",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3f3db69c17a17468127f2cc3fa28dcf692dad7b213b8164d56b39ac20ca04cb7",
+        "FEEDBURNER": "3f3db69c17a17468127f2cc3fa28dcf692dad7b213b8164d56b39ac20ca04cb7"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+      "url": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
+      "published": "Wed, 30 Dec 2026 10:09:22 +0000",
+      "published_utc": "2026-12-30T10:09:22+00:00",
+      "summary": "<p>Hackers exploited zero-day flaws in PaperCut NG and MF to run code on business print servers exposed to the internet. PaperCut released versions 26.0.8 and 25.0.15 on December 29, 2026, after confirming a small number of attacks before the fixes became available. The company said on December 30 that it had not confirmed another wave [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/papercut-zero-day-flaws/\">Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189720",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/papercut-zero-day-flaws",
+      "content_hash": "d0b083ad6eed1e4645eadfe11491c7cd4d1d1d4b2d4e71d7fbd69b8050806e76",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d0b083ad6eed1e4645eadfe11491c7cd4d1d1d4b2d4e71d7fbd69b8050806e76",
+        "FEEDBURNER": "d0b083ad6eed1e4645eadfe11491c7cd4d1d1d4b2d4e71d7fbd69b8050806e76"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "14-Year-Old Linux ConfusedTCP Flaw Lets Hackers Crash Servers Remotely Without Login",
+      "url": "https://cybersecuritynews.com/linux-confusedtcp-flaw/",
+      "published": "Wed, 30 Dec 2026 09:55:44 +0000",
+      "published_utc": "2026-12-30T09:55:44+00:00",
+      "summary": "<p>A Linux kernel vulnerability dubbed ConfusedTCP lets a remote attacker crash an unpatched server without logging in. In a cloud test, a server running Nginx on a default Ubuntu 24.04 setup suffered a kernel panic after 48 minutes, researcher Juan Agustin Niccolini reported. The flaw is in Linux networking code, not Nginx. The web server [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-confusedtcp-flaw/\">14-Year-Old Linux ConfusedTCP Flaw Lets Hackers Crash Servers Remotely Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189640",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/linux-confusedtcp-flaw",
+      "content_hash": "f0537fbd36f7679d7dafcb8a52119fa02bf57b68d256beeb3bb85104fc146741",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f0537fbd36f7679d7dafcb8a52119fa02bf57b68d256beeb3bb85104fc146741",
+        "FEEDBURNER": "f0537fbd36f7679d7dafcb8a52119fa02bf57b68d256beeb3bb85104fc146741"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
+      "url": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
+      "published": "Wed, 30 Dec 2026 09:15:41 +0000",
+      "published_utc": "2026-12-30T09:15:41+00:00",
+      "summary": "<p>Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attackers moved approximately ₹3.63 crore through more than 100 unauthorized transfers in 17 minutes on December 19, 2026. The parent company confirmed the vendor incident in a December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/jio-payments-bank-suffers-cyberattack/\">Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221414",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/jio-payments-bank-suffers-cyberattack",
+      "content_hash": "cf9b9bd10f9ec89cc523ceccf46c6aa3ecfca4350dde5624093350570c270c3b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "cf9b9bd10f9ec89cc523ceccf46c6aa3ecfca4350dde5624093350570c270c3b",
+        "FEEDBURNER": "cf9b9bd10f9ec89cc523ceccf46c6aa3ecfca4350dde5624093350570c270c3b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
+    },
+    {
+      "title": "Fake Chrome Update Installs Mac Malware That Steals Passwords and Hijacks Browser Sessions",
+      "url": "https://cybersecuritynews.com/fake-chrome-update/",
+      "published": "Wed, 30 Dec 2026 09:05:42 +0000",
+      "published_utc": "2026-12-30T09:05:42+00:00",
+      "summary": "<p>A fake Google Chrome update is being used to install RPG Stealer, Mac malware that steals saved passwords and gives attackers remote access to accounts that are already signed in. The infection starts when a user runs a command in Terminal. Once installed, the malware can open a hidden copy of Chrome or Firefox and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-chrome-update/\">Fake Chrome Update Installs Mac Malware That Steals Passwords and Hijacks Browser Sessions</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189686",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/fake-chrome-update",
+      "content_hash": "b92852f786da3ea9bc4cea5a234b0a5b9b84a8779ea73304a40baa24578aa914",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b92852f786da3ea9bc4cea5a234b0a5b9b84a8779ea73304a40baa24578aa914",
+        "FEEDBURNER": "b92852f786da3ea9bc4cea5a234b0a5b9b84a8779ea73304a40baa24578aa914"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes",
+      "url": "https://cybersecuritynews.com/jio-payments-bank-cyber-incident/",
+      "published": "Wed, 30 Dec 2026 08:19:59 +0000",
+      "published_utc": "2026-12-30T08:19:59+00:00",
+      "summary": "<p>Jio Financial Services confirmed on December 30 that a cyber incident affected a vendor system used by its wholly owned subsidiary, Jio Payments Bank. The bank detected the incident on December 19 and shut down the affected system within 32 minutes. The disclosure followed reports that ₹3.63 crore had been moved in 111 unauthorized transfers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/jio-payments-bank-cyber-incident/\">Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189669",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/jio-payments-bank-cyber-incident",
+      "content_hash": "be3beefe77455e717c463e2adf2a8c71c2783a044b8b214bfa46784370b4cdaf",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "be3beefe77455e717c463e2adf2a8c71c2783a044b8b214bfa46784370b4cdaf"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Hackers Use Fake Microsoft Updates to Install Browser Malware That Steals Banking Passwords",
+      "url": "https://cybersecuritynews.com/fake-microsoft-updates/",
+      "published": "Wed, 30 Dec 2026 08:09:47 +0000",
+      "published_utc": "2026-12-30T08:09:47+00:00",
+      "summary": "<p>Hackers are disguising malicious Windows scripts as Microsoft updates to install a browser extension that can steal banking credentials, PINs, one-time passwords, and session cookies. The extension poses as a generic viewer, but it can monitor what people enter on selected websites. That puts users at risk even when they visit their bank’s real website [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-microsoft-updates/\">Hackers Use Fake Microsoft Updates to Install Browser Malware That Steals Banking Passwords</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189682",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/fake-microsoft-updates",
+      "content_hash": "53c7c804df261799b115cecfc57fafad80caef882a27ad3eb95a35f09574ce6c",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "53c7c804df261799b115cecfc57fafad80caef882a27ad3eb95a35f09574ce6c"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "http://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "published": "Wed, 30 Dec 2026 07:57:59 +0000",
+      "published_utc": "2026-12-30T07:57:59+00:00",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4702372437477707161",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "content_hash": "d480ccc87044c3f47797ede0f80aff990606c0c3e1e89f12243790c55f3fe9a4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d480ccc87044c3f47797ede0f80aff990606c0c3e1e89f12243790c55f3fe9a4",
+        "FEEDBURNER": "d480ccc87044c3f47797ede0f80aff990606c0c3e1e89f12243790c55f3fe9a4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:18.465423+00:00",
+      "first_seen_local": "2026-12-30T06:45:18.465420-05:00",
+      "last_updated_utc": "2026-12-30T11:45:18.465423+00:00",
+      "last_updated_local": "2026-12-30T06:45:18.465420-05:00"
+    },
+    {
+      "title": "Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials",
+      "url": "https://cybersecuritynews.com/apache-software-foundation-breach/",
+      "published": "Wed, 30 Dec 2026 07:14:59 +0000",
+      "published_utc": "2026-12-30T07:14:59+00:00",
+      "summary": "<p>The Apache Software Foundation (ASF) disclosed that someone gained unauthorized access to parts of its internal infrastructure through a public Apache Syncope demo. The foundation detected the intrusion on December 8, 2026, and disclosed it in a December 21 security notice. The intruder reached some internal systems, backups, and credentials stored in those backups. Apache [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apache-software-foundation-breach/\">Apache Software Foundation Hacked via Public Demo, Exposing Internal Backups and Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189662",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/apache-software-foundation-breach",
+      "content_hash": "1c00619fb21d0d49d2d860593e76de5439e4c6432e74400c15686e876f55c03a",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "1c00619fb21d0d49d2d860593e76de5439e4c6432e74400c15686e876f55c03a"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:15.048424+00:00",
+      "first_seen_local": "2026-12-30T06:45:15.048421-05:00",
+      "last_updated_utc": "2026-12-30T11:45:15.048424+00:00",
+      "last_updated_local": "2026-12-30T06:45:15.048421-05:00"
+    },
+    {
+      "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
+      "url": "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
+      "published": "Wed, 30 Dec 2026 07:01:21 +0000",
+      "published_utc": "2026-12-30T07:01:21+00:00",
+      "summary": "<p>Attackers chained up to four zero-day vulnerabilities to execute code remotely on internet-facing PaperCut Application Servers before fixes became available. PaperCut released NG and MF versions 26.0.8 and 25.0.15 on December 29, 2026, following a small number of targeted attacks. In its security bulletin, the company said it had not confirmed a subsequent wave and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/\">Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221390",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities",
+      "content_hash": "0928ba2f5ef00e05614280dae346024b4b4ff3ab5d632850b6b6653c907e58f7",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "0928ba2f5ef00e05614280dae346024b4b4ff3ab5d632850b6b6653c907e58f7",
+        "FEEDBURNER": "0928ba2f5ef00e05614280dae346024b4b4ff3ab5d632850b6b6653c907e58f7"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
+    },
+    {
+      "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution",
+      "url": "https://gbhackers.com/critical-laravel-livewire-vulnerability/",
+      "published": "Wed, 30 Dec 2026 06:39:13 +0000",
+      "published_utc": "2026-12-30T06:39:13+00:00",
+      "summary": "<p>Livewire maintainers have patched a critical vulnerability that could let unauthenticated attackers execute arbitrary PHP code on affected Laravel servers. The GitHub security advisory, published December 29, 2026, tracks the flaw as GHSA-cj62-77f8-5j8p. It affects versions 4.3.2 through 4.4.13 of the livewire/livewire Composer package. Version 4.4.14 contains the fix. The advisory lists no known CVE. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-laravel-livewire-vulnerability/\">Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221379",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-laravel-livewire-vulnerability",
+      "content_hash": "61e8c24c07f09bd4e3ac84c5b56627f4d2733fc412dfe21f25d804ed50154dd4",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "61e8c24c07f09bd4e3ac84c5b56627f4d2733fc412dfe21f25d804ed50154dd4",
+        "FEEDBURNER": "61e8c24c07f09bd4e3ac84c5b56627f4d2733fc412dfe21f25d804ed50154dd4"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
+    },
+    {
+      "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
+      "url": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
+      "published": "Wed, 30 Dec 2026 06:23:08 +0000",
+      "published_utc": "2026-12-30T06:23:08+00:00",
+      "summary": "<p>TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controller. Tracked as CVE-2026-126502, the vulnerability received a CVSS v4.0 score of 9.3. The TP-Link security advisory lists fixes for Windows and Linux software deployments and for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-tp-link-omada-controller-flaw/\">Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221374",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/critical-tp-link-omada-controller-flaw",
+      "content_hash": "f25c530dd20a6973162346d089a35eae0610f050da10a4a4742a130082125f4f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f25c530dd20a6973162346d089a35eae0610f050da10a4a4742a130082125f4f",
+        "FEEDBURNER": "f25c530dd20a6973162346d089a35eae0610f050da10a4a4742a130082125f4f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
+    },
+    {
+      "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
+      "url": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/",
+      "published": "Wed, 30 Dec 2026 05:48:59 +0000",
+      "published_utc": "2026-12-30T05:48:59+00:00",
+      "summary": "<p>A Linux kernel vulnerability dubbed ConfusedTCP allows remote attackers to crash unpatched servers that run both IPv4 and IPv6 and expose a TCP port. Publicly disclosed on December 29, 2026, the flaw is tracked as CVE-2026-157840 and carries a reported CVSS 3.1 score of 8.1. It affects the kernel networking stack rather than the application [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/\">ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221365",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw",
+      "content_hash": "415a3abe94817610550bbbd9ef476770fe87c3379b0e53c5178b2f601d56f59a",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "415a3abe94817610550bbbd9ef476770fe87c3379b0e53c5178b2f601d56f59a",
+        "FEEDBURNER": "415a3abe94817610550bbbd9ef476770fe87c3379b0e53c5178b2f601d56f59a"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "http://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "published": "Wed, 30 Dec 2026 05:18:45 +0000",
+      "published_utc": "2026-12-30T05:18:45+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8324832808789241684",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "content_hash": "974c5abb6981c2fde702064f429fcf8e1bb21161da566b96f2e01844b6cc7aed",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "974c5abb6981c2fde702064f429fcf8e1bb21161da566b96f2e01844b6cc7aed",
+        "FEEDBURNER": "974c5abb6981c2fde702064f429fcf8e1bb21161da566b96f2e01844b6cc7aed"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:18.465423+00:00",
+      "first_seen_local": "2026-12-30T06:45:18.465420-05:00",
+      "last_updated_utc": "2026-12-30T11:45:18.465423+00:00",
+      "last_updated_local": "2026-12-30T06:45:18.465420-05:00"
+    },
+    {
+      "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
+      "url": "https://gbhackers.com/26-year-old-linux-glibc-flaw/",
+      "published": "Wed, 30 Dec 2026 05:07:06 +0000",
+      "published_utc": "2026-12-30T05:07:06+00:00",
+      "summary": "<p>A 26-year-old flaw in the GNU C Library lets attackers with an existing foothold on affected Linux systems gain root privileges without a password. Tracked as CVE-2026-136270, the vulnerability affects upstream glibc versions 2.2 through 2.44 and carries a CVSS 3.1 score of 7.8. The glibc project disclosed the issue on December 8, 2026, and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/26-year-old-linux-glibc-flaw/\">26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221353",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/26-year-old-linux-glibc-flaw",
+      "content_hash": "30b98853ce52f2cc8e9bc3dce53de9712302150604b1043855d5076ff41a9bd5",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "30b98853ce52f2cc8e9bc3dce53de9712302150604b1043855d5076ff41a9bd5",
+        "FEEDBURNER": "30b98853ce52f2cc8e9bc3dce53de9712302150604b1043855d5076ff41a9bd5"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T11:45:14.511282+00:00",
+      "first_seen_local": "2026-12-30T06:45:14.511279-05:00",
+      "last_updated_utc": "2026-12-30T11:45:14.511282+00:00",
+      "last_updated_local": "2026-12-30T06:45:14.511279-05:00"
     }
   ]
 }

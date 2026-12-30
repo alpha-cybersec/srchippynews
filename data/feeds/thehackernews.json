@@ -10,79 +10,31 @@
       "final_url": "https://thehackernews.com/feeds/posts/default?alt=rss&redirect=false",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "The Hacker News | #1 Trusted Source for Cybersecurity News",
-      "article_count": 9,
+      "article_count": 3,
       "articles": [
         {
-          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-          "published": "Wed, 30 Dec 2026 02:38:42 +0000",
-          "published_utc": "2026-12-30T02:38:42+00:00",
-          "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7292254562690605410"
+          "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+          "url": "http://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+          "published": "Wed, 30 Dec 2026 11:42:48 +0000",
+          "published_utc": "2026-12-30T11:42:48+00:00",
+          "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1742262900241828225"
         },
         {
-          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-          "published": "Tue, 29 Dec 2026 16:11:48 +0000",
-          "published_utc": "2026-12-29T16:11:48+00:00",
-          "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1663749191308520278"
+          "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+          "url": "http://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+          "published": "Wed, 30 Dec 2026 07:57:59 +0000",
+          "published_utc": "2026-12-30T07:57:59+00:00",
+          "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4702372437477707161"
         },
         {
-          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-          "published": "Tue, 29 Dec 2026 16:11:45 +0000",
-          "published_utc": "2026-12-29T16:11:45+00:00",
-          "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5557200153997888284"
-        },
-        {
-          "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-          "published": "Tue, 29 Dec 2026 16:07:53 +0000",
-          "published_utc": "2026-12-29T16:07:53+00:00",
-          "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-5446126996008891384"
-        },
-        {
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "published": "Tue, 29 Dec 2026 12:46:39 +0000",
-          "published_utc": "2026-12-29T12:46:39+00:00",
-          "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-1574044649073147557"
-        },
-        {
-          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-          "published": "Tue, 29 Dec 2026 12:31:15 +0000",
-          "published_utc": "2026-12-29T12:31:15+00:00",
-          "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8648683774297858020"
-        },
-        {
-          "title": "A Defensive Framework to Mitigate Agentic Attacks",
-          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-          "published": "Tue, 29 Dec 2026 12:15:11 +0000",
-          "published_utc": "2026-12-29T12:15:11+00:00",
-          "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6768584811989108972"
-        },
-        {
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "published": "Tue, 29 Dec 2026 12:03:05 +0000",
-          "published_utc": "2026-12-29T12:03:05+00:00",
-          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6979181737284662329"
-        },
-        {
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "published": "Tue, 29 Dec 2026 07:50:25 +0000",
-          "published_utc": "2026-12-29T07:50:25+00:00",
-          "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
-          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6242037666850525537"
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "http://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "published": "Wed, 30 Dec 2026 05:18:45 +0000",
+          "published_utc": "2026-12-30T05:18:45+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+          "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8324832808789241684"
         }
       ],
       "error": ""
@@ -95,79 +47,23 @@
       "final_url": "https://feeds.feedburner.com/TheHackersNews",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "The Hacker News",
-      "article_count": 9,
+      "article_count": 2,
       "articles": [
         {
-          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-          "published": "Wed, 30 Dec 2026 08:08:42 +0530",
-          "published_utc": "2026-12-30T02:38:42+00:00",
-          "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
-          "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+          "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+          "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+          "published_utc": "2026-12-30T07:57:59+00:00",
+          "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+          "id": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
         },
         {
-          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-          "published": "Tue, 29 Dec 2026 21:41:48 +0530",
-          "published_utc": "2026-12-29T16:11:48+00:00",
-          "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
-          "id": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-        },
-        {
-          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-          "published": "Tue, 29 Dec 2026 21:41:45 +0530",
-          "published_utc": "2026-12-29T16:11:45+00:00",
-          "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-          "id": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-        },
-        {
-          "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-          "published": "Tue, 29 Dec 2026 21:37:53 +0530",
-          "published_utc": "2026-12-29T16:07:53+00:00",
-          "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-          "id": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
-        },
-        {
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "published": "Tue, 29 Dec 2026 18:16:39 +0530",
-          "published_utc": "2026-12-29T12:46:39+00:00",
-          "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-          "id": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
-        },
-        {
-          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-          "published": "Tue, 29 Dec 2026 18:01:15 +0530",
-          "published_utc": "2026-12-29T12:31:15+00:00",
-          "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
-          "id": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-        },
-        {
-          "title": "A Defensive Framework to Mitigate Agentic Attacks",
-          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-          "published": "Tue, 29 Dec 2026 17:45:11 +0530",
-          "published_utc": "2026-12-29T12:15:11+00:00",
-          "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-          "id": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
-        },
-        {
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "published": "Tue, 29 Dec 2026 17:33:05 +0530",
-          "published_utc": "2026-12-29T12:03:05+00:00",
-          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
-          "id": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
-        },
-        {
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "published": "Tue, 29 Dec 2026 13:20:25 +0530",
-          "published_utc": "2026-12-29T07:50:25+00:00",
-          "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
-          "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+          "published_utc": "2026-12-30T05:18:45+00:00",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+          "id": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
         }
       ],
       "error": ""

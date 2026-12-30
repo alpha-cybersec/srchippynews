@@ -2,8 +2,36 @@
   "month": "2026-12",
   "source": "Cyber Security News",
   "source_slug": "cybersecuritynews",
-  "article_count": 283,
+  "article_count": 284,
   "articles": [
+    {
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+      "published": "Wed, 30 Dec 2026 02:33:22 +0000",
+      "published_utc": "2026-12-30T02:33:22+00:00",
+      "summary": "<p>A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the su utility displayed a password prompt. The glibc project disclosed CVE-2026-136270 on December 8, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-glibc-privilege-escalation/\">26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189628",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/linux-glibc-privilege-escalation",
+      "content_hash": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504",
+        "FEEDBURNER": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-30T03:41:59.740860+00:00",
+      "first_seen_local": "2026-12-29T22:41:59.740857-05:00",
+      "last_updated_utc": "2026-12-30T03:41:59.740860+00:00",
+      "last_updated_local": "2026-12-29T22:41:59.740857-05:00"
+    },
     {
       "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
       "url": "https://cybersecuritynews.com/google-gemini-hacked/",

@@ -1,90 +1,69 @@
 {
-  "generated_at_utc": "2026-12-29T23:26:18.233585+00:00",
-  "generated_at_local": "2026-12-29T18:26:18.233594-05:00",
-  "article_count": 3,
-  "new_count": 3,
+  "generated_at_utc": "2026-12-30T03:42:04.100822+00:00",
+  "generated_at_local": "2026-12-29T22:42:04.100941-05:00",
+  "article_count": 2,
+  "new_count": 2,
   "updated_count": 0,
   "sources": {
-    "gbhackers": 3
+    "thehackernews": 1,
+    "cybersecuritynews": 1
   },
   "articles": [
     {
-      "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
-      "url": "https://gbhackers.com/bytedance-ui-tars-vulnerability/",
-      "published": "Tue, 29 Dec 2026 19:11:15 +0000",
-      "published_utc": "2026-12-29T19:11:15+00:00",
-      "summary": "<p>Attackers are exploiting a maximum-severity flaw in ByteDance&#8217;s open-source UI-TARS-desktop. It lets anyone who can reach an exposed MCP server run commands on a developer&#8217;s machine without credentials. Pluto Security researchers found the bug. VulnCheck assigned CVE-2026-81735 and added it to its Known Exploited Vulnerabilities (KEV) catalog. ByteDance UI-TARS Vulnerability UI-TARS-desktop is ByteDance&#8217;s open-source AI [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/bytedance-ui-tars-vulnerability/\">Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=221339",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/bytedance-ui-tars-vulnerability",
-      "content_hash": "fd86462ff4866444905324606db9623a2e3f4543ed0b00fd056cbcae6c8aacbc",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "published": "Wed, 30 Dec 2026 02:38:42 +0000",
+      "published_utc": "2026-12-30T02:38:42+00:00",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-7292254562690605410",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "content_hash": "d3980e0f6f9786bccc2e48cf71d432e2c879fc3997144ab5ad4311c923089f6f",
       "detected_via": [
-        "ORIGINAL"
+        "ORIGINAL",
+        "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "fd86462ff4866444905324606db9623a2e3f4543ed0b00fd056cbcae6c8aacbc"
+        "ORIGINAL": "d3980e0f6f9786bccc2e48cf71d432e2c879fc3997144ab5ad4311c923089f6f",
+        "FEEDBURNER": "d3980e0f6f9786bccc2e48cf71d432e2c879fc3997144ab5ad4311c923089f6f"
       },
-      "feed_comparison": "SINGLE_ENDPOINT",
+      "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T23:26:12.883432+00:00",
-      "first_seen_local": "2026-12-29T18:26:12.883429-05:00",
-      "last_updated_utc": "2026-12-29T23:26:12.883432+00:00",
-      "last_updated_local": "2026-12-29T18:26:12.883429-05:00"
+      "first_seen_utc": "2026-12-30T03:42:04.084081+00:00",
+      "first_seen_local": "2026-12-29T22:42:04.084079-05:00",
+      "last_updated_utc": "2026-12-30T03:42:04.084081+00:00",
+      "last_updated_local": "2026-12-29T22:42:04.084079-05:00"
     },
     {
-      "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
-      "url": "https://gbhackers.com/linux-firewall-flaw/",
-      "published": "Tue, 29 Dec 2026 18:37:13 +0000",
-      "published_utc": "2026-12-29T18:37:13+00:00",
-      "summary": "<p>Researchers at Ikotas Labs have disclosed BunkerBuster, a Linux kernel IPv6 flaw tracked as CVE-2026-157642. It lets a remote attacker reach services that a host firewall explicitly blocks from external access. Linux Firewall Flaw The Linux host firewall checks fields such as the protocol and destination port to decide whether to allow a packet. When [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/linux-firewall-flaw/\">13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=221327",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/linux-firewall-flaw",
-      "content_hash": "dede9478c51e5a4b215be60373d9bf6d729fc0e84f54529b9aabb77023d2c7f8",
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+      "published": "Wed, 30 Dec 2026 02:33:22 +0000",
+      "published_utc": "2026-12-30T02:33:22+00:00",
+      "summary": "<p>A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the su utility displayed a password prompt. The glibc project disclosed CVE-2026-136270 on December 8, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/linux-glibc-privilege-escalation/\">26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=189628",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/linux-glibc-privilege-escalation",
+      "content_hash": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504",
       "detected_via": [
-        "ORIGINAL"
+        "ORIGINAL",
+        "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "dede9478c51e5a4b215be60373d9bf6d729fc0e84f54529b9aabb77023d2c7f8"
+        "ORIGINAL": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504",
+        "FEEDBURNER": "bab1bbfb0106aa2f6d87a0b891c783fd14ab4461496648999b1708fa8486e504"
       },
-      "feed_comparison": "SINGLE_ENDPOINT",
+      "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2026-12-29T23:26:12.883432+00:00",
-      "first_seen_local": "2026-12-29T18:26:12.883429-05:00",
-      "last_updated_utc": "2026-12-29T23:26:12.883432+00:00",
-      "last_updated_local": "2026-12-29T18:26:12.883429-05:00"
-    },
-    {
-      "title": "GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval",
-      "url": "https://gbhackers.com/growi-security-flaw/",
-      "published": "Tue, 29 Dec 2026 18:12:08 +0000",
-      "published_utc": "2026-12-29T18:12:08+00:00",
-      "summary": "<p>A high-severity authorization flaw in GROWI, the open-source wiki platform, lets blocked users reactivate their own accounts without any administrator action. The maintainers published the advisory (GHSA-fv4h-6phg-fmv2) on December 28, 2026. They rate it High, with a CVSS score of 8.1. GROWI Security Flaw The invitation activation API did not check that the caller was [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/growi-security-flaw/\">GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=221269",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/growi-security-flaw",
-      "content_hash": "97990794581a862c5bda69541ff483654f2f778794fc5e29ce12ccf0f06bf48b",
-      "detected_via": [
-        "ORIGINAL"
-      ],
-      "endpoint_content_hashes": {
-        "ORIGINAL": "97990794581a862c5bda69541ff483654f2f778794fc5e29ce12ccf0f06bf48b"
-      },
-      "feed_comparison": "SINGLE_ENDPOINT",
-      "canonical_endpoint": "ORIGINAL",
-      "event_type": "NEW",
-      "version": 1,
-      "first_seen_utc": "2026-12-29T23:26:12.883432+00:00",
-      "first_seen_local": "2026-12-29T18:26:12.883429-05:00",
-      "last_updated_utc": "2026-12-29T23:26:12.883432+00:00",
-      "last_updated_local": "2026-12-29T18:26:12.883429-05:00"
+      "first_seen_utc": "2026-12-30T03:41:59.740860+00:00",
+      "first_seen_local": "2026-12-29T22:41:59.740857-05:00",
+      "last_updated_utc": "2026-12-30T03:41:59.740860+00:00",
+      "last_updated_local": "2026-12-29T22:41:59.740857-05:00"
     }
   ]
 }

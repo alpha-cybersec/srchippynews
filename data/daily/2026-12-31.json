@@ -1,11 +1,712 @@
 {
   "date": "2026-12-31",
-  "article_count": 5,
+  "article_count": 30,
   "sources": {
-    "cybersecuritynews": 2,
-    "gbhackers": 3
+    "thehackernews": 5,
+    "gbhackers": 13,
+    "cybersecuritynews": 12
   },
   "articles": [
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "http://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "published": "Thu, 31 Dec 2026 15:17:26 +0000",
+      "published_utc": "2026-12-31T15:17:26+00:00",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6610609031493356195",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "content_hash": "1a30b2107be61c610c447f8f701f368d2690ab5c2b5520e64ced7513f06ce902",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "1a30b2107be61c610c447f8f701f368d2690ab5c2b5520e64ced7513f06ce902",
+        "FEEDBURNER": "1a30b2107be61c610c447f8f701f368d2690ab5c2b5520e64ced7513f06ce902"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:40.615409+00:00",
+      "first_seen_local": "2026-12-31T11:17:40.615406-05:00",
+      "last_updated_utc": "2026-12-31T16:17:40.615409+00:00",
+      "last_updated_local": "2026-12-31T11:17:40.615406-05:00"
+    },
+    {
+      "title": "SynkLoader Malware Steals 43.8GB of Corporate Data Through Fake IT Support Attacks",
+      "url": "https://gbhackers.com/synkloader-malware/",
+      "published": "Thu, 31 Dec 2026 13:29:45 +0000",
+      "published_utc": "2026-12-31T13:29:45+00:00",
+      "summary": "<p>A fake IT support campaign delivered SynkLoader variants and let attackers pull about 43.8 GB of corporate data into cloud storage. Researcher Or Cohen tracked the activity between Nov. 20 and Dec. 10, 2026. It produced three confirmed intrusions at one organization. Two other organizations showed connections or lookups to the same staging and command-and-control [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/synkloader-malware/\">SynkLoader Malware Steals 43.8GB of Corporate Data Through Fake IT Support Attacks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221933",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/synkloader-malware",
+      "content_hash": "4f309ebcb35ef7463cdaeaa468467df388c92633dc44cd4d64079175e70a3a19",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "4f309ebcb35ef7463cdaeaa468467df388c92633dc44cd4d64079175e70a3a19",
+        "FEEDBURNER": "4f309ebcb35ef7463cdaeaa468467df388c92633dc44cd4d64079175e70a3a19"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "GitHub Actions Security Flaw Triggers Temporary Service Disruption",
+      "url": "https://gbhackers.com/github-actions-security-flaw/",
+      "published": "Thu, 31 Dec 2026 13:15:31 +0000",
+      "published_utc": "2026-12-31T13:15:31+00:00",
+      "summary": "<p>GitHub Actions experienced reduced availability after GitHub moved to contain a potential security issue that could have allowed an attacker to compromise certain workflows. In a December 31 post on X, Vlad F said GitHub had completed patching and that Actions was operating normally. The statement did not confirm that anyone exploited the issue or [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/github-actions-security-flaw/\">GitHub Actions Security Flaw Triggers Temporary Service Disruption</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221959",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/github-actions-security-flaw",
+      "content_hash": "75a58e18ffbb7418743d4f4e60298ffd659c98a88f29f3f5b39a35aa179818a0",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "75a58e18ffbb7418743d4f4e60298ffd659c98a88f29f3f5b39a35aa179818a0",
+        "FEEDBURNER": "75a58e18ffbb7418743d4f4e60298ffd659c98a88f29f3f5b39a35aa179818a0"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "Claude Desktop Sends Private Chat Titles and Account IDs to Third-Party Fraud Tracker",
+      "url": "https://gbhackers.com/claude-desktop-sends-private-chat-titles/",
+      "published": "Thu, 31 Dec 2026 13:07:38 +0000",
+      "published_utc": "2026-12-31T13:07:38+00:00",
+      "summary": "<p>Anthropic’s Claude Desktop application for macOS sent a private conversation title, an account identifier, and device fingerprinting data to fraud detection provider Sift Science, according to cache evidence David Bellamy published. The captured request included a title that revealed a personal health concern, but it did not contain the conversation’s messages. Bellamy’s published cache analysis [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/claude-desktop-sends-private-chat-titles/\">Claude Desktop Sends Private Chat Titles and Account IDs to Third-Party Fraud Tracker</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221954",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/claude-desktop-sends-private-chat-titles",
+      "content_hash": "ed144ef8bd602db9545a30cdbafb91bccbbdec5b6dae463d14e91a27b6635d83",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ed144ef8bd602db9545a30cdbafb91bccbbdec5b6dae463d14e91a27b6635d83",
+        "FEEDBURNER": "ed144ef8bd602db9545a30cdbafb91bccbbdec5b6dae463d14e91a27b6635d83"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks",
+      "url": "https://cybersecuritynews.com/android-post-quantum-secure/",
+      "published": "Thu, 31 Dec 2026 12:54:07 +0000",
+      "published_utc": "2026-12-31T12:54:07+00:00",
+      "summary": "<p>Google plans to bring quantum-resistant encryption to app connections on supported devices running Android 12 and later. The company is targeting January 2027 for a Google Play system update that will make hybrid post-quantum key exchange the preferred option for apps using Android’s default TLS settings. Users will not need to change any settings, but [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/android-post-quantum-secure/\">Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190218",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/android-post-quantum-secure",
+      "content_hash": "598fe703dbf6013ba077d1e7dc8f885417950fb3735cb89f09d68bb5eb8fbef3",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "598fe703dbf6013ba077d1e7dc8f885417950fb3735cb89f09d68bb5eb8fbef3",
+        "FEEDBURNER": "598fe703dbf6013ba077d1e7dc8f885417950fb3735cb89f09d68bb5eb8fbef3"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
+      "url": "https://gbhackers.com/disnyloggerr-access-sale/",
+      "published": "Thu, 31 Dec 2026 12:29:49 +0000",
+      "published_utc": "2026-12-31T12:29:49+00:00",
+      "summary": "<p>A newly created BreachForums account, DisnyLoggerr, is marketing corporate network access and a command-and-control panel. The account was created on December 24, 2026, and quickly posted listings tied to schools, healthcare providers, manufacturers, telecom firms, and logistics companies. The actor also runs a Telegram channel, InfraMarket &#124; Corporate Gateways, which usually carries listings before the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/disnyloggerr-access-sale/\">DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221884",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/disnyloggerr-access-sale",
+      "content_hash": "636082826a5272c00c63d9698cbb9e12b43d44f7a39b4f436067a8e17c203b6a",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "636082826a5272c00c63d9698cbb9e12b43d44f7a39b4f436067a8e17c203b6a",
+        "FEEDBURNER": "636082826a5272c00c63d9698cbb9e12b43d44f7a39b4f436067a8e17c203b6a"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
+      "url": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
+      "published": "Thu, 31 Dec 2026 12:20:15 +0000",
+      "published_utc": "2026-12-31T12:20:15+00:00",
+      "summary": "<p>Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage. The 80 minutes refers to the upload itself, not the time from the first contact with an employee to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-pose-as-it-support/\">Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190222",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-pose-as-it-support",
+      "content_hash": "66a69b80be0a284b30562a774b0489905fbdb47a66ac009feda9841929f5b523",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "66a69b80be0a284b30562a774b0489905fbdb47a66ac009feda9841929f5b523",
+        "FEEDBURNER": "66a69b80be0a284b30562a774b0489905fbdb47a66ac009feda9841929f5b523"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Google to Upgrade Android Network Security to Defend Against Quantum Computing Attacks",
+      "url": "https://gbhackers.com/google-to-upgrade-android-network-security/",
+      "published": "Thu, 31 Dec 2026 12:16:23 +0000",
+      "published_utc": "2026-12-31T12:16:23+00:00",
+      "summary": "<p>Google will upgrade Android’s network security to protect encrypted app traffic against future quantum computing attacks. The company announced the transition on December 29, with hybrid post-quantum key exchange scheduled to become the preferred option for TLS 1.3 on supported devices running Android 12 or later through January 2027. The changes will arrive automatically for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/google-to-upgrade-android-network-security/\">Google to Upgrade Android Network Security to Defend Against Quantum Computing Attacks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221909",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/google-to-upgrade-android-network-security",
+      "content_hash": "43fc2ed2fe66fcb5efc4f97c8142d75cbee3536c6ba6238ef87cb8b58a7e79b3",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "43fc2ed2fe66fcb5efc4f97c8142d75cbee3536c6ba6238ef87cb8b58a7e79b3",
+        "FEEDBURNER": "43fc2ed2fe66fcb5efc4f97c8142d75cbee3536c6ba6238ef87cb8b58a7e79b3"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack",
+      "url": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
+      "published": "Thu, 31 Dec 2026 12:11:54 +0000",
+      "published_utc": "2026-12-31T12:11:54+00:00",
+      "summary": "<p>Crypto.com warned on December 31 that transaction data belonging to some customers of its Exchange trading platform may have been exposed in a security incident at ScyllaDB, a third-party database provider. The company said it had contacted everyone it identified as potentially affected and was still managing the incident. “Customer funds are safe and were [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/crypto-com-scylladb-hack/\">Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190157",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/crypto-com-scylladb-hack",
+      "content_hash": "ddc02e44bafd91529e31160bf82c1d363c03a37b59ee8ed17f801f66e7bbf406",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ddc02e44bafd91529e31160bf82c1d363c03a37b59ee8ed17f801f66e7bbf406",
+        "FEEDBURNER": "ddc02e44bafd91529e31160bf82c1d363c03a37b59ee8ed17f801f66e7bbf406"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale",
+      "url": "https://cybersecuritynews.com/corporate-networks/",
+      "published": "Thu, 31 Dec 2026 12:05:54 +0000",
+      "published_utc": "2026-12-31T12:05:54+00:00",
+      "summary": "<p>A hacker using the name DisnyLoggerr advertised access to networks associated with 20 organizations and separately offered a command-and-control (C2) panel that allegedly held 996 sessions. The listings appeared on BreachForums and Telegram, but neither the number of active sessions nor the scope of the claimed network access has been independently verified. The offers covered [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/corporate-networks/\">Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190170",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/corporate-networks",
+      "content_hash": "a5d42b3ba6eda4b0c61e0eed2ddb8567bd70afd1a2ccc83e49097c146039f0f9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "a5d42b3ba6eda4b0c61e0eed2ddb8567bd70afd1a2ccc83e49097c146039f0f9",
+        "FEEDBURNER": "a5d42b3ba6eda4b0c61e0eed2ddb8567bd70afd1a2ccc83e49097c146039f0f9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack",
+      "url": "https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/",
+      "published": "Thu, 31 Dec 2026 12:02:54 +0000",
+      "published_utc": "2026-12-31T12:02:54+00:00",
+      "summary": "<p>Crypto.com said transaction data belonging to its Exchange customers may have been affected by a security incident at ScyllaDB, one of its third-party service providers. In a statement attributed to Crypto.com on X, the company said it had contacted all potentially affected customers and that customer funds were safe and had never been at risk. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/\">Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221899",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/crypto-com-customer-transaction-data-at-risk",
+      "content_hash": "19ae16f9c7449a8ea76b7ce5cc7827adb1ff9b330c05912092136c7ad1290443",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "19ae16f9c7449a8ea76b7ce5cc7827adb1ff9b330c05912092136c7ad1290443",
+        "FEEDBURNER": "19ae16f9c7449a8ea76b7ce5cc7827adb1ff9b330c05912092136c7ad1290443"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "http://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published": "Thu, 31 Dec 2026 11:54:01 +0000",
+      "published_utc": "2026-12-31T11:54:01+00:00",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.\n\n\"We took",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-4903430098953626106",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "content_hash": "0882a89fa8e07e552533dd848cf1daf7ca4215d08ba3c543bce679d15a580812",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "0882a89fa8e07e552533dd848cf1daf7ca4215d08ba3c543bce679d15a580812",
+        "FEEDBURNER": "0882a89fa8e07e552533dd848cf1daf7ca4215d08ba3c543bce679d15a580812"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:40.615409+00:00",
+      "first_seen_local": "2026-12-31T11:17:40.615406-05:00",
+      "last_updated_utc": "2026-12-31T16:17:40.615409+00:00",
+      "last_updated_local": "2026-12-31T11:17:40.615406-05:00"
+    },
+    {
+      "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut",
+      "url": "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/",
+      "published": "Thu, 31 Dec 2026 11:52:14 +0000",
+      "published_utc": "2026-12-31T11:52:14+00:00",
+      "summary": "<p>The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four PaperCut flaws, three Trellix HX Console flaws, and one Broadcom VMware vCenter flaw. Federal civilian agencies face a January 2, 2027, remediation deadline for six entries and a January [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/\">CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221887",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut",
+      "content_hash": "3dc4b8ee4aad7e285c04dd5494e8dd4543de5b8453d3cd13658583cafee7b26e",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "3dc4b8ee4aad7e285c04dd5494e8dd4543de5b8453d3cd13658583cafee7b26e",
+        "FEEDBURNER": "3dc4b8ee4aad7e285c04dd5494e8dd4543de5b8453d3cd13658583cafee7b26e"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets",
+      "url": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/",
+      "published": "Thu, 31 Dec 2026 11:44:27 +0000",
+      "published_utc": "2026-12-31T11:44:27+00:00",
+      "summary": "<p>Hackers used Google Display Ads to send iPhone users to a fake streaming website that could try to install password-stealing malware. The malware, tracked as P7, targets saved credentials, cryptocurrency wallet data and private messages. On a vulnerable iPhone, the landing page could start the exploit attempt without asking the visitor to download an app, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/\">Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190159",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/hackers-use-google-ads-to-target-iphones",
+      "content_hash": "5844344286f4ec71e01bc465484f95e2497e9f9b46afdb37e7e365e83bc11d50",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "5844344286f4ec71e01bc465484f95e2497e9f9b46afdb37e7e365e83bc11d50",
+        "FEEDBURNER": "5844344286f4ec71e01bc465484f95e2497e9f9b46afdb37e7e365e83bc11d50"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites",
+      "url": "https://gbhackers.com/google-ads-abuse/",
+      "published": "Thu, 31 Dec 2026 11:18:43 +0000",
+      "published_utc": "2026-12-31T11:18:43+00:00",
+      "summary": "<p>A financially motivated operator is using Google display ads to push iPhone exploit kits through fake streaming sites. The kits install a data stealer that iVerify tracks as P7. On December 29, 2026, iVerify said thousands of infected iPhones in more than 90 countries and territories were sending stolen data to the operator&#8217;s servers. The [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/google-ads-abuse/\">Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221810",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/google-ads-abuse",
+      "content_hash": "8cef805100053db2d3a937af17251d48ea002250d037805f195594d412024cdc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "8cef805100053db2d3a937af17251d48ea002250d037805f195594d412024cdc",
+        "FEEDBURNER": "8cef805100053db2d3a937af17251d48ea002250d037805f195594d412024cdc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+      "url": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+      "published": "Thu, 31 Dec 2026 11:08:19 +0000",
+      "published_utc": "2026-12-31T11:08:19+00:00",
+      "summary": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added eight actively exploited flaws to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four vulnerabilities in PaperCut print management software, three in Trellix HX Console, and one in Broadcom’s VMware vCenter. CISA set a January 2, 2027, remediation deadline for six entries [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/\">CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190113",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws",
+      "content_hash": "af594d9be42e17942545142cc597d7230b6504e3d81d2c65fa6fcf0ee50d1979",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "af594d9be42e17942545142cc597d7230b6504e3d81d2c65fa6fcf0ee50d1979",
+        "FEEDBURNER": "af594d9be42e17942545142cc597d7230b6504e3d81d2c65fa6fcf0ee50d1979"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027",
+      "url": "https://cybersecuritynews.com/state-linked-hacktivists/",
+      "published": "Thu, 31 Dec 2026 10:49:21 +0000",
+      "published_utc": "2026-12-31T10:49:21+00:00",
+      "summary": "<p>State-linked and politically aligned hackers put water utilities and power facilities in the spotlight in 2026, as groups better known for knocking websites offline claimed access to systems that control physical equipment. Flashpoint’s year-end review found that pro-Russian groups publicized more claims of industrial intrusions, while U.S. authorities warned about Iranian-affiliated activity targeting water and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/state-linked-hacktivists/\">State-Linked Hacktivists Target Water and Power Systems as Cyber Threats Rise Ahead of 2027</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190098",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/state-linked-hacktivists",
+      "content_hash": "ed7cd45dc4f52c5cea6301247d538dee6bf1699a13b9cd4bbe41da2b7a4f883d",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ed7cd45dc4f52c5cea6301247d538dee6bf1699a13b9cd4bbe41da2b7a4f883d",
+        "FEEDBURNER": "ed7cd45dc4f52c5cea6301247d538dee6bf1699a13b9cd4bbe41da2b7a4f883d"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027",
+      "url": "https://gbhackers.com/state-backed-cyber-threats/",
+      "published": "Thu, 31 Dec 2026 10:42:20 +0000",
+      "published_utc": "2026-12-31T10:42:20+00:00",
+      "summary": "<p>Flashpoint&#8217;s 2026 year-end analysis finds that geopolitical conflict drove hacktivist and state-linked cyber activity throughout the year. The firm expects the same dynamics, with a greater risk to critical infrastructure, to continue in 2027. The findings are part of its 2026 in Review intelligence series, published December 23, 2026. Flashpoint saw no significant self-identified pro-China [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/state-backed-cyber-threats/\">Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221778",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/state-backed-cyber-threats",
+      "content_hash": "c3f1f5e627f00e2cdd3c75af1dbcb20ffbd7fef179d43b682545f95d406ef032",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c3f1f5e627f00e2cdd3c75af1dbcb20ffbd7fef179d43b682545f95d406ef032",
+        "FEEDBURNER": "c3f1f5e627f00e2cdd3c75af1dbcb20ffbd7fef179d43b682545f95d406ef032"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+      "url": "https://cybersecuritynews.com/xchanging-cyberattack/",
+      "published": "Thu, 31 Dec 2026 10:36:33 +0000",
+      "published_utc": "2026-12-31T10:36:33+00:00",
+      "summary": "<p>A cyberattack on Xchanging Italy exposed customer data from around 30 financial firms, including banks, brokers, and asset managers, Reuters reported on December 30, citing a person familiar with the incident. The attack took place in late September and early October 2026, but affected firms only recently told customers that their data had been stolen. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/xchanging-cyberattack/\">Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190056",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/xchanging-cyberattack",
+      "content_hash": "747f04f8b60473d58112fbded42cee4b3803bf10e76c5279f35d80b5e760f362",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "747f04f8b60473d58112fbded42cee4b3803bf10e76c5279f35d80b5e760f362",
+        "FEEDBURNER": "747f04f8b60473d58112fbded42cee4b3803bf10e76c5279f35d80b5e760f362"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "WhatsApp Can Track Users’ Relationships Without Reading Their Encrypted Messages",
+      "url": "https://gbhackers.com/whatsapp-can-track-users-relationships/",
+      "published": "Thu, 31 Dec 2026 10:32:38 +0000",
+      "published_utc": "2026-12-31T10:32:38+00:00",
+      "summary": "<p>WhatsApp for Mac can record when users add a contact, how often they open that person’s profile, and whether they let messages disappear unread, according to research published by Symbolic Software on December 30, 2026. The researchers found no break in end-to-end encryption. The privacy concern is separate from message contents. WhatsApp can generate analytics [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/whatsapp-can-track-users-relationships/\">WhatsApp Can Track Users&#8217; Relationships Without Reading Their Encrypted Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221791",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/whatsapp-can-track-users-relationships",
+      "content_hash": "c092a5fb80725c36af3466cd4307259e9891e6dc57ce62479f3735da905c3cab",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c092a5fb80725c36af3466cd4307259e9891e6dc57ce62479f3735da905c3cab",
+        "FEEDBURNER": "c092a5fb80725c36af3466cd4307259e9891e6dc57ce62479f3735da905c3cab"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:33.789804+00:00",
+      "first_seen_local": "2026-12-31T11:17:33.789801-05:00",
+      "last_updated_utc": "2026-12-31T16:17:33.789804+00:00",
+      "last_updated_local": "2026-12-31T11:17:33.789801-05:00"
+    },
+    {
+      "title": "WhatsApp Can Track 198 Chat Data Fields to Build Profiles of Your Relationships Without Reading Messages",
+      "url": "https://cybersecuritynews.com/whatsapp-chat-metadata/",
+      "published": "Thu, 31 Dec 2026 10:06:36 +0000",
+      "published_utc": "2026-12-31T10:06:36+00:00",
+      "summary": "<p>WhatsApp for Mac can record when you add someone to your contacts, how often you open their profile, and how many of their messages disappear unread. Researchers at Symbolic Software found 198 fields in a single conversation activity record in WhatsApp for Mac version 27.1.19. Their December 30 analysis found no break in end-to-end encryption. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/whatsapp-chat-metadata/\">WhatsApp Can Track 198 Chat Data Fields to Build Profiles of Your Relationships Without Reading Messages</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190116",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/whatsapp-chat-metadata",
+      "content_hash": "ae1f3d7911d33262edcd13d6a3107a7d95ffdd01bc2c995553dc4dbb30a4b981",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ae1f3d7911d33262edcd13d6a3107a7d95ffdd01bc2c995553dc4dbb30a4b981",
+        "FEEDBURNER": "ae1f3d7911d33262edcd13d6a3107a7d95ffdd01bc2c995553dc4dbb30a4b981"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+      "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+      "published": "Thu, 31 Dec 2026 09:09:29 +0000",
+      "published_utc": "2026-12-31T09:09:29+00:00",
+      "summary": "<p>Anthropic says hackers tried to break into its systems around the same time Google suffered a breach that exposed software code from two Gemini 4 models. Anthropic CEO Dario Amodei said the attempts did not compromise his company. The incidents occurred close together, but it remains unclear whether the same people were behind them. “We [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/anthropic-hacking-attempts/\">Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190101",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/anthropic-hacking-attempts",
+      "content_hash": "478a567c37ce529bd9f6ec8be03a0648715176ce15898e0f1d3cb7641e8ae43b",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "478a567c37ce529bd9f6ec8be03a0648715176ce15898e0f1d3cb7641e8ae43b",
+        "FEEDBURNER": "478a567c37ce529bd9f6ec8be03a0648715176ce15898e0f1d3cb7641e8ae43b"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:34.269022+00:00",
+      "first_seen_local": "2026-12-31T11:17:34.269018-05:00",
+      "last_updated_utc": "2026-12-31T16:17:34.269022+00:00",
+      "last_updated_local": "2026-12-31T11:17:34.269018-05:00"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "http://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "published": "Thu, 31 Dec 2026 08:51:31 +0000",
+      "published_utc": "2026-12-31T08:51:31+00:00",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3967249152954052409",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "content_hash": "183ba63dcc276693844750aa863ea21176dd9e6fc890c7c380ea991ebb5e63ee",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "183ba63dcc276693844750aa863ea21176dd9e6fc890c7c380ea991ebb5e63ee",
+        "FEEDBURNER": "183ba63dcc276693844750aa863ea21176dd9e6fc890c7c380ea991ebb5e63ee"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:40.615409+00:00",
+      "first_seen_local": "2026-12-31T11:17:40.615406-05:00",
+      "last_updated_utc": "2026-12-31T16:17:40.615409+00:00",
+      "last_updated_local": "2026-12-31T11:17:40.615406-05:00"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "http://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "published": "Thu, 31 Dec 2026 08:48:35 +0000",
+      "published_utc": "2026-12-31T08:48:35+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6058553254633663733",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "content_hash": "44c2f1212415981355852b1fde9d9b19f3e54d72100f2ebca5afec74259fd99f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "44c2f1212415981355852b1fde9d9b19f3e54d72100f2ebca5afec74259fd99f",
+        "FEEDBURNER": "44c2f1212415981355852b1fde9d9b19f3e54d72100f2ebca5afec74259fd99f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:40.615409+00:00",
+      "first_seen_local": "2026-12-31T11:17:40.615406-05:00",
+      "last_updated_utc": "2026-12-31T16:17:40.615409+00:00",
+      "last_updated_local": "2026-12-31T11:17:40.615406-05:00"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "http://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "published": "Thu, 31 Dec 2026 08:34:19 +0000",
+      "published_utc": "2026-12-31T08:34:19+00:00",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-920360943631774513",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "content_hash": "219af30272c4ecc05c2f291261624e92bb599239fa3ec45088e7dcdaf8225b96",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "219af30272c4ecc05c2f291261624e92bb599239fa3ec45088e7dcdaf8225b96",
+        "FEEDBURNER": "219af30272c4ecc05c2f291261624e92bb599239fa3ec45088e7dcdaf8225b96"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2026-12-31T16:17:40.615409+00:00",
+      "first_seen_local": "2026-12-31T11:17:40.615406-05:00",
+      "last_updated_utc": "2026-12-31T16:17:40.615409+00:00",
+      "last_updated_local": "2026-12-31T11:17:40.615406-05:00"
+    },
     {
       "title": "AI DevOps Tools Power Rankings: 10 Leaders for 2027",
       "url": "https://cybersecuritynews.com/10-leading-ai-devops-tools/",

@@ -10,87 +10,31 @@
       "final_url": "https://gbhackers.com/feed/",
       "content_type": "application/rss+xml; charset=UTF-8",
       "feed_title": "GBHackers Security | #1 Globally Trusted Cyber Security News Platform",
-      "article_count": 10,
+      "article_count": 3,
       "articles": [
         {
-          "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
-          "url": "https://gbhackers.com/critical-unifi-os-vulnerability/",
-          "published": "Wed, 30 Dec 2026 14:29:35 +0000",
-          "published_utc": "2026-12-30T14:29:35+00:00",
-          "summary": "<p>Ubiquiti has disclosed a critical UniFi OS vulnerability that could let an attacker with network access bypass authentication and gain unauthorized access to an affected host device. Tracked as CVE-2026-162357, the session isolation flaw carries a CVSS v3.1 score of 9.0. Ubiquiti describes the issue in Security Advisory Bulletin 075, dated December 30, 2026, and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-unifi-os-vulnerability/\">Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221524"
+          "title": "New Tarantula Stealer Malware Steals Passwords, Browser Cookies and Telegram Sessions",
+          "url": "https://gbhackers.com/tarantula-stealer-malware/",
+          "published": "Thu, 31 Dec 2026 05:31:05 +0000",
+          "published_utc": "2026-12-31T05:31:05+00:00",
+          "summary": "<p>Information stealers now run like SaaS products, and Tarantula Stealer shows it clearly. The vendor&#8217;s 24-hour free trial, built a sample through the operator panel as a customer would, and reverse-engineered it. The vendor advertises on a public Telegram channel. The pitch is an on-demand stealer that is fully undetectable (FUD) against Windows Defender on [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/tarantula-stealer-malware/\">New Tarantula Stealer Malware Steals Passwords, Browser Cookies and Telegram Sessions</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+          "id": "https://gbhackers.com/?p=221626"
         },
         {
-          "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
-          "url": "https://gbhackers.com/fake-chrome-updater/",
-          "published": "Wed, 30 Dec 2026 13:37:58 +0000",
-          "published_utc": "2026-12-30T13:37:58+00:00",
-          "summary": "<p>Jamf Threat Labs has uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool that poses as a Google Chrome updater. It steals credentials and wallets, and it also gives operators hidden control of the victim&#8217;s browser sessions. Fake Chrome Updater Victims are told to paste a curl command into Terminal. The command [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-chrome-updater/\">Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221468"
+          "title": "Amatera Malware Steals Data in 57 Seconds and Deploys Four Additional Payloads",
+          "url": "https://gbhackers.com/amatera-malware-attack/",
+          "published": "Thu, 31 Dec 2026 05:06:19 +0000",
+          "published_utc": "2026-12-31T05:06:19+00:00",
+          "summary": "<p>Amatera, the rebranded ACR Stealer, uploaded about 2.45 MB of harvested data in 57 seconds. It then installed four more implants within three minutes. Researchers watched the whole chain unfold on a domain-joined Windows 10 workstation in a Deception pro environment. The stealer began executing at 10:28:12 UTC and resolved its C2, ipv4.cgroupset[.]cfd, through DNS-over-HTTPS [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/amatera-malware-attack/\">Amatera Malware Steals Data in 57 Seconds and Deploys Four Additional Payloads</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+          "id": "https://gbhackers.com/?p=221565"
         },
         {
-          "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
-          "url": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
-          "published": "Wed, 30 Dec 2026 11:54:09 +0000",
-          "published_utc": "2026-12-30T11:54:09+00:00",
-          "summary": "<p>The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment services. Reuters reported on December 30 that the central bank issued a confidential written advisory the previous week, citing three people familiar with [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/\">RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221491"
-        },
-        {
-          "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
-          "url": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
-          "published": "Wed, 30 Dec 2026 11:42:41 +0000",
-          "published_utc": "2026-12-30T11:42:41+00:00",
-          "summary": "<p>Researchers disclosed BunkerBuster on December 28, 2026, a Linux kernel vulnerability that can let remote attackers reach services blocked by a host firewall. Tracked as CVE-2026-157642, the flaw affects IPv6 traffic on vulnerable systems. With support from OpenAI, the researchers reproduced the bypass on Ubuntu and Arch Linux. They showed that a restricted service was [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/bunkerbuster-linux-kernel-flaw/\">BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221481"
-        },
-        {
-          "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
-          "url": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
-          "published": "Wed, 30 Dec 2026 11:34:56 +0000",
-          "published_utc": "2026-12-30T11:34:56+00:00",
-          "summary": "<p>Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pages, malicious websites, and destinations blocked by company policy accessible even when Defender reports a block. The Microsoft 365 Message Center advisory, published December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/\">Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221469"
-        },
-        {
-          "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
-          "url": "https://gbhackers.com/malicious-browser-extensions-3/",
-          "published": "Wed, 30 Dec 2026 10:54:23 +0000",
-          "published_utc": "2026-12-30T10:54:23+00:00",
-          "summary": "<p>FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OTPs), mainly from Brazilian targets. The attackers pose as Microsoft components throughout the chain. Fortinet Uncovers Malicious Chrome and Edge Extensions The attack starts with heavily obfuscated JScript files [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-browser-extensions-3/\">Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221398"
-        },
-        {
-          "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
-          "url": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
-          "published": "Wed, 30 Dec 2026 09:15:41 +0000",
-          "published_utc": "2026-12-30T09:15:41+00:00",
-          "summary": "<p>Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attackers moved approximately ₹3.63 crore through more than 100 unauthorized transfers in 17 minutes on December 19, 2026. The parent company confirmed the vendor incident in a December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/jio-payments-bank-suffers-cyberattack/\">Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221414"
-        },
-        {
-          "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
-          "url": "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
-          "published": "Wed, 30 Dec 2026 07:01:21 +0000",
-          "published_utc": "2026-12-30T07:01:21+00:00",
-          "summary": "<p>Attackers chained up to four zero-day vulnerabilities to execute code remotely on internet-facing PaperCut Application Servers before fixes became available. PaperCut released NG and MF versions 26.0.8 and 25.0.15 on December 29, 2026, following a small number of targeted attacks. In its security bulletin, the company said it had not confirmed a subsequent wave and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/\">Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221390"
-        },
-        {
-          "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution",
-          "url": "https://gbhackers.com/critical-laravel-livewire-vulnerability/",
-          "published": "Wed, 30 Dec 2026 06:39:13 +0000",
-          "published_utc": "2026-12-30T06:39:13+00:00",
-          "summary": "<p>Livewire maintainers have patched a critical vulnerability that could let unauthenticated attackers execute arbitrary PHP code on affected Laravel servers. The GitHub security advisory, published December 29, 2026, tracks the flaw as GHSA-cj62-77f8-5j8p. It affects versions 4.3.2 through 4.4.13 of the livewire/livewire Composer package. Version 4.4.14 contains the fix. The advisory lists no known CVE. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-laravel-livewire-vulnerability/\">Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221379"
-        },
-        {
-          "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
-          "url": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
-          "published": "Wed, 30 Dec 2026 06:23:08 +0000",
-          "published_utc": "2026-12-30T06:23:08+00:00",
-          "summary": "<p>TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controller. Tracked as CVE-2026-126502, the vulnerability received a CVSS v4.0 score of 9.3. The TP-Link security advisory lists fixes for Windows and Linux software deployments and for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-tp-link-omada-controller-flaw/\">Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221374"
+          "title": "Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages",
+          "url": "https://gbhackers.com/voided-forum-data-breach/",
+          "published": "Thu, 31 Dec 2026 05:02:48 +0000",
+          "published_utc": "2026-12-31T05:02:48+00:00",
+          "summary": "<p>On December 28, 2026, an actor using the handle dlresv published a database dump of Voided, an English-language cracking forum built around combolists. The release covers 14,435 accounts and the forum&#8217;s private message store. It came five days after the same actor claimed a dump of DarkForums. That forum&#8217;s administrator later acknowledged a breach through [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/voided-forum-data-breach/\">Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+          "id": "https://gbhackers.com/?p=221561"
         }
       ],
       "error": ""
@@ -103,87 +47,31 @@
       "final_url": "https://feeds.feedburner.com/gbhackers",
       "content_type": "text/xml; charset=utf-8",
       "feed_title": "GBHackers Security | #1 Globally Trusted Cyber Security News Platform",
-      "article_count": 10,
+      "article_count": 3,
       "articles": [
         {
-          "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
-          "url": "https://gbhackers.com/fake-chrome-updater/",
-          "published": "Wed, 30 Dec 2026 13:37:58 +0000",
-          "published_utc": "2026-12-30T13:37:58+00:00",
-          "summary": "<p>Jamf Threat Labs has uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool that poses as a Google Chrome updater. It steals credentials and wallets, and it also gives operators hidden control of the victim&#8217;s browser sessions. Fake Chrome Updater Victims are told to paste a curl command into Terminal. The command [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/fake-chrome-updater/\">Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221468"
+          "title": "New Tarantula Stealer Malware Steals Passwords, Browser Cookies and Telegram Sessions",
+          "url": "https://gbhackers.com/tarantula-stealer-malware/",
+          "published": "Thu, 31 Dec 2026 05:31:05 +0000",
+          "published_utc": "2026-12-31T05:31:05+00:00",
+          "summary": "<p>Information stealers now run like SaaS products, and Tarantula Stealer shows it clearly. The vendor&#8217;s 24-hour free trial, built a sample through the operator panel as a customer would, and reverse-engineered it. The vendor advertises on a public Telegram channel. The pitch is an on-demand stealer that is fully undetectable (FUD) against Windows Defender on [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/tarantula-stealer-malware/\">New Tarantula Stealer Malware Steals Passwords, Browser Cookies and Telegram Sessions</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+          "id": "https://gbhackers.com/?p=221626"
         },
         {
-          "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
-          "url": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
-          "published": "Wed, 30 Dec 2026 11:54:09 +0000",
-          "published_utc": "2026-12-30T11:54:09+00:00",
-          "summary": "<p>The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment services. Reuters reported on December 30 that the central bank issued a confidential written advisory the previous week, citing three people familiar with [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/\">RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221491"
+          "title": "Amatera Malware Steals Data in 57 Seconds and Deploys Four Additional Payloads",
+          "url": "https://gbhackers.com/amatera-malware-attack/",
+          "published": "Thu, 31 Dec 2026 05:06:19 +0000",
+          "published_utc": "2026-12-31T05:06:19+00:00",
+          "summary": "<p>Amatera, the rebranded ACR Stealer, uploaded about 2.45 MB of harvested data in 57 seconds. It then installed four more implants within three minutes. Researchers watched the whole chain unfold on a domain-joined Windows 10 workstation in a Deception pro environment. The stealer began executing at 10:28:12 UTC and resolved its C2, ipv4.cgroupset[.]cfd, through DNS-over-HTTPS [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/amatera-malware-attack/\">Amatera Malware Steals Data in 57 Seconds and Deploys Four Additional Payloads</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+          "id": "https://gbhackers.com/?p=221565"
         },
         {
-          "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
-          "url": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
-          "published": "Wed, 30 Dec 2026 11:42:41 +0000",
-          "published_utc": "2026-12-30T11:42:41+00:00",
-          "summary": "<p>Researchers disclosed BunkerBuster on December 28, 2026, a Linux kernel vulnerability that can let remote attackers reach services blocked by a host firewall. Tracked as CVE-2026-157642, the flaw affects IPv6 traffic on vulnerable systems. With support from OpenAI, the researchers reproduced the bypass on Ubuntu and Arch Linux. They showed that a restricted service was [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/bunkerbuster-linux-kernel-flaw/\">BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221481"
-        },
-        {
-          "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
-          "url": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
-          "published": "Wed, 30 Dec 2026 11:34:56 +0000",
-          "published_utc": "2026-12-30T11:34:56+00:00",
-          "summary": "<p>Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pages, malicious websites, and destinations blocked by company policy accessible even when Defender reports a block. The Microsoft 365 Message Center advisory, published December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/\">Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221469"
-        },
-        {
-          "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
-          "url": "https://gbhackers.com/malicious-browser-extensions-3/",
-          "published": "Wed, 30 Dec 2026 10:54:23 +0000",
-          "published_utc": "2026-12-30T10:54:23+00:00",
-          "summary": "<p>FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OTPs), mainly from Brazilian targets. The attackers pose as Microsoft components throughout the chain. Fortinet Uncovers Malicious Chrome and Edge Extensions The attack starts with heavily obfuscated JScript files [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-browser-extensions-3/\">Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221398"
-        },
-        {
-          "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
-          "url": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
-          "published": "Wed, 30 Dec 2026 09:15:41 +0000",
-          "published_utc": "2026-12-30T09:15:41+00:00",
-          "summary": "<p>Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attackers moved approximately ₹3.63 crore through more than 100 unauthorized transfers in 17 minutes on December 19, 2026. The parent company confirmed the vendor incident in a December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/jio-payments-bank-suffers-cyberattack/\">Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221414"
-        },
-        {
-          "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
-          "url": "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
-          "published": "Wed, 30 Dec 2026 07:01:21 +0000",
-          "published_utc": "2026-12-30T07:01:21+00:00",
-          "summary": "<p>Attackers chained up to four zero-day vulnerabilities to execute code remotely on internet-facing PaperCut Application Servers before fixes became available. PaperCut released NG and MF versions 26.0.8 and 25.0.15 on December 29, 2026, following a small number of targeted attacks. In its security bulletin, the company said it had not confirmed a subsequent wave and [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/\">Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221390"
-        },
-        {
-          "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution",
-          "url": "https://gbhackers.com/critical-laravel-livewire-vulnerability/",
-          "published": "Wed, 30 Dec 2026 06:39:13 +0000",
-          "published_utc": "2026-12-30T06:39:13+00:00",
-          "summary": "<p>Livewire maintainers have patched a critical vulnerability that could let unauthenticated attackers execute arbitrary PHP code on affected Laravel servers. The GitHub security advisory, published December 29, 2026, tracks the flaw as GHSA-cj62-77f8-5j8p. It affects versions 4.3.2 through 4.4.13 of the livewire/livewire Composer package. Version 4.4.14 contains the fix. The advisory lists no known CVE. [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-laravel-livewire-vulnerability/\">Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221379"
-        },
-        {
-          "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
-          "url": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
-          "published": "Wed, 30 Dec 2026 06:23:08 +0000",
-          "published_utc": "2026-12-30T06:23:08+00:00",
-          "summary": "<p>TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controller. Tracked as CVE-2026-126502, the vulnerability received a CVSS v4.0 score of 9.3. The TP-Link security advisory lists fixes for Windows and Linux software deployments and for [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-tp-link-omada-controller-flaw/\">Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221374"
-        },
-        {
-          "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
-          "url": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/",
-          "published": "Wed, 30 Dec 2026 05:48:59 +0000",
-          "published_utc": "2026-12-30T05:48:59+00:00",
-          "summary": "<p>A Linux kernel vulnerability dubbed ConfusedTCP allows remote attackers to crash unpatched servers that run both IPv4 and IPv6 and expose a TCP port. Publicly disclosed on December 29, 2026, the flaw is tracked as CVE-2026-157840 and carries a reported CVSS 3.1 score of 8.1. It affects the kernel networking stack rather than the application [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/\">ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-          "id": "https://gbhackers.com/?p=221365"
+          "title": "Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages",
+          "url": "https://gbhackers.com/voided-forum-data-breach/",
+          "published": "Thu, 31 Dec 2026 05:02:48 +0000",
+          "published_utc": "2026-12-31T05:02:48+00:00",
+          "summary": "<p>On December 28, 2026, an actor using the handle dlresv published a database dump of Voided, an English-language cracking forum built around combolists. The release covers 14,435 accounts and the forum&#8217;s private message store. It came five days after the same actor claimed a dump of DarkForums. That forum&#8217;s administrator later acknowledged a breach through [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/voided-forum-data-breach/\">Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+          "id": "https://gbhackers.com/?p=221561"
         }
       ],
       "error": ""

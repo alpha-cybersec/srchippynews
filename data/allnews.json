@@ -1,40 +1,236 @@
 {
-  "generated_at_utc": "2027-01-01T02:41:36.692757+00:00",
-  "generated_at_local": "2026-12-31T21:41:36.692763-05:00",
-  "article_count": 1,
-  "new_count": 1,
+  "generated_at_utc": "2027-01-01T10:54:28.334790+00:00",
+  "generated_at_local": "2027-01-01T05:54:28.334801-05:00",
+  "article_count": 8,
+  "new_count": 8,
   "updated_count": 0,
   "sources": {
-    "thehackernews": 1
+    "thehackernews": 4,
+    "gbhackers": 1,
+    "cybersecuritynews": 3
   },
   "articles": [
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "url": "http://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "published": "Fri, 01 Jan 2027 02:03:26 +0000",
-      "published_utc": "2027-01-01T02:03:26+00:00",
-      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.\n\nAI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
-      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6745771336528197545",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "http://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "published": "Fri, 01 Jan 2027 10:32:44 +0000",
+      "published_utc": "2027-01-01T10:32:44+00:00",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.\n\n\"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2682748497161315649",
       "source": "The Hacker News",
       "source_slug": "thehackernews",
-      "article_key": "thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "content_hash": "f44de493045d7225b06b05d49486a0382167f8bbd0353bc2a8f30f9030b54e2d",
+      "article_key": "thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "content_hash": "16919c56a67e3e862cafb27bf7ccac577366d8290bf80b4ca53b8191c5f9bc77",
       "detected_via": [
         "ORIGINAL",
         "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "f44de493045d7225b06b05d49486a0382167f8bbd0353bc2a8f30f9030b54e2d",
-        "FEEDBURNER": "f44de493045d7225b06b05d49486a0382167f8bbd0353bc2a8f30f9030b54e2d"
+        "ORIGINAL": "16919c56a67e3e862cafb27bf7ccac577366d8290bf80b4ca53b8191c5f9bc77",
+        "FEEDBURNER": "16919c56a67e3e862cafb27bf7ccac577366d8290bf80b4ca53b8191c5f9bc77"
       },
       "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2027-01-01T02:41:36.682462+00:00",
-      "first_seen_local": "2026-12-31T21:41:36.682460-05:00",
-      "last_updated_utc": "2027-01-01T02:41:36.682462+00:00",
-      "last_updated_local": "2026-12-31T21:41:36.682460-05:00"
+      "first_seen_utc": "2027-01-01T10:54:28.331250+00:00",
+      "first_seen_local": "2027-01-01T05:54:28.331247-05:00",
+      "last_updated_utc": "2027-01-01T10:54:28.331250+00:00",
+      "last_updated_local": "2027-01-01T05:54:28.331247-05:00"
+    },
+    {
+      "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials",
+      "url": "https://gbhackers.com/zapier-data-breach/",
+      "published": "Fri, 01 Jan 2027 10:13:17 +0000",
+      "published_utc": "2027-01-01T10:13:17+00:00",
+      "summary": "<p>Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member&#8217;s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from March 30 to July 27, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/zapier-data-breach/\">Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=221996",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/zapier-data-breach",
+      "content_hash": "835e8288633f27a42452848dc098ef64a03c6b007286b804033ddf9c61908f44",
+      "detected_via": [
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "FEEDBURNER": "835e8288633f27a42452848dc098ef64a03c6b007286b804033ddf9c61908f44"
+      },
+      "feed_comparison": "SINGLE_ENDPOINT",
+      "canonical_endpoint": "FEEDBURNER",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:24.175088+00:00",
+      "first_seen_local": "2027-01-01T05:54:24.175085-05:00",
+      "last_updated_utc": "2027-01-01T10:54:24.175088+00:00",
+      "last_updated_local": "2027-01-01T05:54:24.175085-05:00"
+    },
+    {
+      "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes",
+      "url": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
+      "published": "Fri, 01 Jan 2027 09:49:19 +0000",
+      "published_utc": "2027-01-01T09:49:19+00:00",
+      "summary": "<p>ProjectDiscovery’s internal security test spilled into public GitHub repositories on January 1, 2027, exposing build credentials and briefly distributing signed test templates to Nuclei users. StepSecurity reported that a leaked personal access token was used to change two sets of GitHub Actions and push templates into an official release. ProjectDiscovery said its own red team [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/\">ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190303",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach",
+      "content_hash": "e2b6aa0d296e3b939330e28e617a4b3232a234aa29ac8ebf435616e385d6ac56",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "e2b6aa0d296e3b939330e28e617a4b3232a234aa29ac8ebf435616e385d6ac56",
+        "FEEDBURNER": "e2b6aa0d296e3b939330e28e617a4b3232a234aa29ac8ebf435616e385d6ac56"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:24.710709+00:00",
+      "first_seen_local": "2027-01-01T05:54:24.710705-05:00",
+      "last_updated_utc": "2027-01-01T10:54:24.710709+00:00",
+      "last_updated_local": "2027-01-01T05:54:24.710705-05:00"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "http://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "published": "Fri, 01 Jan 2027 07:02:29 +0000",
+      "published_utc": "2027-01-01T07:02:29+00:00",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3051672074570451126",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "content_hash": "f0a9ed6f5ef35cd96fc648b0a6442441dfe2a2091e3990abea16be66e6e081d8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f0a9ed6f5ef35cd96fc648b0a6442441dfe2a2091e3990abea16be66e6e081d8",
+        "FEEDBURNER": "f0a9ed6f5ef35cd96fc648b0a6442441dfe2a2091e3990abea16be66e6e081d8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:28.331250+00:00",
+      "first_seen_local": "2027-01-01T05:54:28.331247-05:00",
+      "last_updated_utc": "2027-01-01T10:54:28.331250+00:00",
+      "last_updated_local": "2027-01-01T05:54:28.331247-05:00"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "http://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "published": "Fri, 01 Jan 2027 06:54:38 +0000",
+      "published_utc": "2027-01-01T06:54:38+00:00",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.\n\nThe company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-2628708576771990740",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "content_hash": "792ba9aefb6188ef690a3c048693ba0061080cca39358dacbbd4bf68bb39e539",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "792ba9aefb6188ef690a3c048693ba0061080cca39358dacbbd4bf68bb39e539",
+        "FEEDBURNER": "792ba9aefb6188ef690a3c048693ba0061080cca39358dacbbd4bf68bb39e539"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:28.331250+00:00",
+      "first_seen_local": "2027-01-01T05:54:28.331247-05:00",
+      "last_updated_utc": "2027-01-01T10:54:28.331250+00:00",
+      "last_updated_local": "2027-01-01T05:54:28.331247-05:00"
+    },
+    {
+      "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
+      "url": "https://cybersecuritynews.com/gemini-4-neon-2/",
+      "published": "Fri, 01 Jan 2027 05:51:13 +0000",
+      "published_utc": "2027-01-01T05:51:13+00:00",
+      "summary": "<p>Google’s unreleased Gemini 4 Neon 2 AI identified a deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The issue surfaced in a commit selected as a control because it had no known follow-up fix. The Sashiko design document says the team checked the finding against [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gemini-4-neon-2/\">Google&#8217;s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190241",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/gemini-4-neon-2",
+      "content_hash": "04d63937e005ad64558117d70db10ef0029832cbe9940d600f54d9ec6fc350b0",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "04d63937e005ad64558117d70db10ef0029832cbe9940d600f54d9ec6fc350b0",
+        "FEEDBURNER": "04d63937e005ad64558117d70db10ef0029832cbe9940d600f54d9ec6fc350b0"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:24.710709+00:00",
+      "first_seen_local": "2027-01-01T05:54:24.710705-05:00",
+      "last_updated_utc": "2027-01-01T10:54:24.710709+00:00",
+      "last_updated_local": "2027-01-01T05:54:24.710705-05:00"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "http://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "published": "Fri, 01 Jan 2027 05:47:13 +0000",
+      "published_utc": "2027-01-01T05:47:13+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.\n\nThe agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.\n\n\"",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-3392703673909468941",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "content_hash": "d048abf6d58f4ff0e722bad0ba994d605ca945ac265fddbf6f8ae6839c9ff0f6",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d048abf6d58f4ff0e722bad0ba994d605ca945ac265fddbf6f8ae6839c9ff0f6",
+        "FEEDBURNER": "d048abf6d58f4ff0e722bad0ba994d605ca945ac265fddbf6f8ae6839c9ff0f6"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:28.331250+00:00",
+      "first_seen_local": "2027-01-01T05:54:28.331247-05:00",
+      "last_updated_utc": "2027-01-01T10:54:28.331250+00:00",
+      "last_updated_local": "2027-01-01T05:54:28.331247-05:00"
+    },
+    {
+      "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+      "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+      "published": "Fri, 01 Jan 2027 05:26:30 +0000",
+      "published_utc": "2027-01-01T05:26:30+00:00",
+      "summary": "<p>Hackers who breached Foxit’s Admin Console obtained credentials tied to customer integrations and used stolen application secrets to sign in to Microsoft Entra ID. In its December 31 incident notice, Foxit said attackers accessed some client secrets used for directory synchronization, along with credentials for SAML single sign-on. The company confirmed unauthorized Entra application sign-ins [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/\">Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190292",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/foxit-microsoft-entra-id-breach",
+      "content_hash": "26a29fdd4717682a7d9337c91cab636cf8ada2bda824170cebf6318916b2d9c8",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "26a29fdd4717682a7d9337c91cab636cf8ada2bda824170cebf6318916b2d9c8",
+        "FEEDBURNER": "26a29fdd4717682a7d9337c91cab636cf8ada2bda824170cebf6318916b2d9c8"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-01T10:54:24.710709+00:00",
+      "first_seen_local": "2027-01-01T05:54:24.710705-05:00",
+      "last_updated_utc": "2027-01-01T10:54:24.710709+00:00",
+      "last_updated_local": "2027-01-01T05:54:24.710705-05:00"
     }
   ]
 }

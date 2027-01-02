@@ -1,64 +1,182 @@
 {
-  "generated_at_utc": "2027-01-02T07:02:51.632363+00:00",
-  "generated_at_local": "2027-01-02T02:02:51.632370-05:00",
-  "article_count": 2,
-  "new_count": 2,
+  "generated_at_utc": "2027-01-02T14:23:31.307738+00:00",
+  "generated_at_local": "2027-01-02T09:23:31.307746-05:00",
+  "article_count": 6,
+  "new_count": 6,
   "updated_count": 0,
   "sources": {
-    "gbhackers": 2
+    "thehackernews": 3,
+    "gbhackers": 2,
+    "cybersecuritynews": 1
   },
   "articles": [
     {
-      "title": "ASUS Touchpad Driver Flaw Lets Attackers Execute Code With SYSTEM Privileges",
-      "url": "https://gbhackers.com/asus-touchpad-driver-flaw/",
-      "published": "Sat, 02 Jan 2027 06:21:06 +0000",
-      "published_utc": "2027-01-02T06:21:06+00:00",
-      "summary": "<p>ASUS has disclosed a local privilege escalation flaw in a legacy Windows touchpad driver package that could allow a low-privileged user to execute arbitrary code as NT AUTHORITY\\SYSTEM. Tracked as CVE-2026-137719, the flaw affects ASGCoInstaller, a component bundled with certain ASUS touchpad driver packages. ASUS lists the issue under advisory ASUS-SA-26-052 and says the affected [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/asus-touchpad-driver-flaw/\">ASUS Touchpad Driver Flaw Lets Attackers Execute Code With SYSTEM Privileges</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=222060",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/asus-touchpad-driver-flaw",
-      "content_hash": "705e94ffd87f26be0e90148417bca583593879a2fe3ad2e6a92f00d9fc293212",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "url": "http://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "published": "Sat, 02 Jan 2027 12:30:52 +0000",
+      "published_utc": "2027-01-02T12:30:52+00:00",
+      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.\n\nAs a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6777901597494475121",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "content_hash": "e2532aae5b363b95259218ea71d27a0e415860c4f941d0f77c0a79b44a5621d8",
       "detected_via": [
-        "ORIGINAL"
+        "ORIGINAL",
+        "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "705e94ffd87f26be0e90148417bca583593879a2fe3ad2e6a92f00d9fc293212"
+        "ORIGINAL": "e2532aae5b363b95259218ea71d27a0e415860c4f941d0f77c0a79b44a5621d8",
+        "FEEDBURNER": "e2532aae5b363b95259218ea71d27a0e415860c4f941d0f77c0a79b44a5621d8"
       },
-      "feed_comparison": "SINGLE_ENDPOINT",
+      "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2027-01-02T07:02:46.631443+00:00",
-      "first_seen_local": "2027-01-02T02:02:46.631440-05:00",
-      "last_updated_utc": "2027-01-02T07:02:46.631443+00:00",
-      "last_updated_local": "2027-01-02T02:02:46.631440-05:00"
+      "first_seen_utc": "2027-01-02T14:23:31.304623+00:00",
+      "first_seen_local": "2027-01-02T09:23:31.304620-05:00",
+      "last_updated_utc": "2027-01-02T14:23:31.304623+00:00",
+      "last_updated_local": "2027-01-02T09:23:31.304620-05:00"
     },
     {
-      "title": "Tire Manufacturing Giant Michelin Confirms Cybersecurity Incident, Isolates Affected IT Systems",
-      "url": "https://gbhackers.com/michelin-confirms-cybersecurity-incident/",
-      "published": "Sat, 02 Jan 2027 06:06:44 +0000",
-      "published_utc": "2027-01-02T06:06:44+00:00",
-      "summary": "<p>Michelin disclosed on January 1, 2027, that a cybersecurity incident has compromised part of its information systems. The French tire manufacturer said its teams isolated the affected systems as soon as the incident was detected. The company warned that these containment measures could disrupt certain IT environments and applications, and with them the services delivered [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/michelin-confirms-cybersecurity-incident/\">Tire Manufacturing Giant Michelin Confirms Cybersecurity Incident, Isolates Affected IT Systems</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-      "id": "https://gbhackers.com/?p=222050",
-      "source": "GBHackers",
-      "source_slug": "gbhackers",
-      "article_key": "gbhackers.com/michelin-confirms-cybersecurity-incident",
-      "content_hash": "9f39543906211ee1cc66d219ebab238066e418efe04cadac407b49bdb632fd85",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "url": "http://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "published": "Sat, 02 Jan 2027 12:25:16 +0000",
+      "published_utc": "2027-01-02T12:25:16+00:00",
+      "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today.\n\nA message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-6921883595155481949",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "content_hash": "3aa00d3719f213c66b30425e1d4ec74861c2d192abef230bfbe4712fd92ef591",
       "detected_via": [
-        "ORIGINAL"
+        "ORIGINAL",
+        "FEEDBURNER"
       ],
       "endpoint_content_hashes": {
-        "ORIGINAL": "9f39543906211ee1cc66d219ebab238066e418efe04cadac407b49bdb632fd85"
+        "ORIGINAL": "3aa00d3719f213c66b30425e1d4ec74861c2d192abef230bfbe4712fd92ef591",
+        "FEEDBURNER": "3aa00d3719f213c66b30425e1d4ec74861c2d192abef230bfbe4712fd92ef591"
       },
-      "feed_comparison": "SINGLE_ENDPOINT",
+      "feed_comparison": "MATCH",
       "canonical_endpoint": "ORIGINAL",
       "event_type": "NEW",
       "version": 1,
-      "first_seen_utc": "2027-01-02T07:02:46.631443+00:00",
-      "first_seen_local": "2027-01-02T02:02:46.631440-05:00",
-      "last_updated_utc": "2027-01-02T07:02:46.631443+00:00",
-      "last_updated_local": "2027-01-02T02:02:46.631440-05:00"
+      "first_seen_utc": "2027-01-02T14:23:31.304623+00:00",
+      "first_seen_local": "2027-01-02T09:23:31.304620-05:00",
+      "last_updated_utc": "2027-01-02T14:23:31.304623+00:00",
+      "last_updated_local": "2027-01-02T09:23:31.304620-05:00"
+    },
+    {
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "url": "http://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "published": "Sat, 02 Jan 2027 12:00:38 +0000",
+      "published_utc": "2027-01-02T12:00:38+00:00",
+      "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday.\n\nThose users must set a new password before they can sign in to their central AlmaLinux account again.\n\nNone of the tracker's",
+      "id": "tag:blogger.com,1999:blog-4802841478634147276.post-8136534810767559880",
+      "source": "The Hacker News",
+      "source_slug": "thehackernews",
+      "article_key": "thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "content_hash": "d9ca179f55f4b71d8e65eaeb3610cc3c7cc369edfb2224e421fe6419db1ac650",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "d9ca179f55f4b71d8e65eaeb3610cc3c7cc369edfb2224e421fe6419db1ac650",
+        "FEEDBURNER": "d9ca179f55f4b71d8e65eaeb3610cc3c7cc369edfb2224e421fe6419db1ac650"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-02T14:23:31.304623+00:00",
+      "first_seen_local": "2027-01-02T09:23:31.304620-05:00",
+      "last_updated_utc": "2027-01-02T14:23:31.304623+00:00",
+      "last_updated_local": "2027-01-02T09:23:31.304620-05:00"
+    },
+    {
+      "title": "Hackers Hide Malware Command-and-Control Servers on Blockchain to Evade Security Takedowns",
+      "url": "https://gbhackers.com/hide-malware-command-and-control-servers/",
+      "published": "Sat, 02 Jan 2027 09:09:30 +0000",
+      "published_utc": "2027-01-02T09:09:30+00:00",
+      "summary": "<p>Malware operators are using public blockchain smart contracts to publish command-and-control (C2) configuration, allowing infected systems to find replacement servers after defenders seize domains or dismantle hosting infrastructure. In a December 31 report, Palo Alto Networks Unit 42 examined how Aeternum, Smargaft, ClearFake and ErrTraffic use Ethereum-compatible networks, including Polygon and BNB Smart Chain, as [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hide-malware-command-and-control-servers/\">Hackers Hide Malware Command-and-Control Servers on Blockchain to Evade Security Takedowns</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=222086",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/hide-malware-command-and-control-servers",
+      "content_hash": "b544811ce925292630031786caa87c4b11cafd56b1701fa550a4949b009a556f",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "b544811ce925292630031786caa87c4b11cafd56b1701fa550a4949b009a556f",
+        "FEEDBURNER": "b544811ce925292630031786caa87c4b11cafd56b1701fa550a4949b009a556f"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-02T14:23:26.023174+00:00",
+      "first_seen_local": "2027-01-02T09:23:26.023171-05:00",
+      "last_updated_utc": "2027-01-02T14:23:26.023174+00:00",
+      "last_updated_local": "2027-01-02T09:23:26.023171-05:00"
+    },
+    {
+      "title": "Microsoft’s MAI Cyber 2 Flash AI Finds Software Vulnerabilities at One-Tenth the Cost",
+      "url": "https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/",
+      "published": "Sat, 02 Jan 2027 08:57:23 +0000",
+      "published_utc": "2027-01-02T08:57:23+00:00",
+      "summary": "<p>Microsoft has brought MAI Cyber 2 Flash to its MDASH software security scanner, giving some preview customers access to a cheaper AI model for finding vulnerabilities in code. In a December 31 announcement, Microsoft said the model found 85.14% of known vulnerabilities in an internal test, compared with 90.70% for GPT-6 Cyber. It did so [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-mai-cyber-2-flash/\">Microsoft&#8217;s MAI Cyber 2 Flash AI Finds Software Vulnerabilities at One-Tenth the Cost</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+      "id": "https://cybersecuritynews.com/?p=190350",
+      "source": "Cyber Security News",
+      "source_slug": "cybersecuritynews",
+      "article_key": "cybersecuritynews.com/microsoft-mai-cyber-2-flash",
+      "content_hash": "c4322bb45fb3593481cd5f7001057fc80c33baec1f693afe66f07cca606247e1",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "c4322bb45fb3593481cd5f7001057fc80c33baec1f693afe66f07cca606247e1",
+        "FEEDBURNER": "c4322bb45fb3593481cd5f7001057fc80c33baec1f693afe66f07cca606247e1"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-02T14:23:26.576498+00:00",
+      "first_seen_local": "2027-01-02T09:23:26.576495-05:00",
+      "last_updated_utc": "2027-01-02T14:23:26.576498+00:00",
+      "last_updated_local": "2027-01-02T09:23:26.576495-05:00"
+    },
+    {
+      "title": "Microsoft Launches MAI Cyber 2 Flash AI Model to Find Security Vulnerabilities at 11% of the Cost",
+      "url": "https://gbhackers.com/microsoft-launches-mai-cyber-2-flash-ai-model/",
+      "published": "Sat, 02 Jan 2027 08:28:15 +0000",
+      "published_utc": "2027-01-02T08:28:15+00:00",
+      "summary": "<p>Microsoft has rolled out MAI Cyber 2 Flash to its Multi-Model Agentic Scanning Harness (MDASH) preview, bringing a purpose-built cybersecurity model to source-code analysis and remediation workflows. In Microsoft’s internal evaluation, the model recovered 85.14% of known security defects across complex software projects, compared with 90.70% for GPT-6 Cyber, while incurring approximately 11% of the [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-launches-mai-cyber-2-flash-ai-model/\">Microsoft Launches MAI Cyber 2 Flash AI Model to Find Security Vulnerabilities at 11% of the Cost</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=222071",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/microsoft-launches-mai-cyber-2-flash-ai-model",
+      "content_hash": "ed6bfd32adb506be2af69aa214209d9edbaa61f8005d7d8e6bcf897206e3c3dc",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "ed6bfd32adb506be2af69aa214209d9edbaa61f8005d7d8e6bcf897206e3c3dc",
+        "FEEDBURNER": "ed6bfd32adb506be2af69aa214209d9edbaa61f8005d7d8e6bcf897206e3c3dc"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-02T14:23:26.023174+00:00",
+      "first_seen_local": "2027-01-02T09:23:26.023171-05:00",
+      "last_updated_utc": "2027-01-02T14:23:26.023174+00:00",
+      "last_updated_local": "2027-01-02T09:23:26.023171-05:00"
     }
   ]
 }

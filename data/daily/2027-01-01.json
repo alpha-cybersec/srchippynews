@@ -1,12 +1,68 @@
 {
   "date": "2027-01-01",
-  "article_count": 12,
+  "article_count": 14,
   "sources": {
-    "gbhackers": 2,
+    "gbhackers": 4,
     "cybersecuritynews": 4,
     "thehackernews": 6
   },
   "articles": [
+    {
+      "title": "Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets",
+      "url": "https://gbhackers.com/projectdiscovery-nuclei-attack/",
+      "published": "Fri, 01 Jan 2027 20:15:36 +0000",
+      "published_utc": "2027-01-01T20:15:36+00:00",
+      "summary": "<p>A pull request from an hour-old GitHub account ran code in the CI of projectdiscovery/nuclei-templates on 1 January 2027 and leaked a personal access token. The token was then used across ProjectDiscovery repositories to push modified GitHub Actions and &#8220;attacker probe templates&#8221;. Those templates were signed and released automatically, so they carried valid signatures. ProjectDiscovery [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/projectdiscovery-nuclei-attack/\">Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=222026",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/projectdiscovery-nuclei-attack",
+      "content_hash": "f7a3a1b9457e5c5c78911edcb3619be611c6f4aa623fdfb25331208a61644cd3",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "f7a3a1b9457e5c5c78911edcb3619be611c6f4aa623fdfb25331208a61644cd3",
+        "FEEDBURNER": "f7a3a1b9457e5c5c78911edcb3619be611c6f4aa623fdfb25331208a61644cd3"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-02T00:35:35.807500+00:00",
+      "first_seen_local": "2027-01-01T19:35:35.807497-05:00",
+      "last_updated_utc": "2027-01-02T00:35:35.807500+00:00",
+      "last_updated_local": "2027-01-01T19:35:35.807497-05:00"
+    },
+    {
+      "title": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+      "url": "https://gbhackers.com/stolen-foxit-credentials/",
+      "published": "Fri, 01 Jan 2027 17:42:29 +0000",
+      "published_utc": "2027-01-01T17:42:29+00:00",
+      "summary": "<p>Foxit has disclosed a data security incident in which attackers accessed customer integration settings and credentials in the Foxit Admin Console. The attackers then signed in to customers&#8217; Microsoft Entra ID applications, according to the company&#8217;s status page. Stolen Foxit Credentials Used to Breach Microsoft Entra ID Apps Foxit found unauthorized access to certain customer [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/stolen-foxit-credentials/\">Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+      "id": "https://gbhackers.com/?p=222019",
+      "source": "GBHackers",
+      "source_slug": "gbhackers",
+      "article_key": "gbhackers.com/stolen-foxit-credentials",
+      "content_hash": "0cb9ef402e33c1041579fb67f8058e4eec095f2be13cb23a20667c8437b764f9",
+      "detected_via": [
+        "ORIGINAL",
+        "FEEDBURNER"
+      ],
+      "endpoint_content_hashes": {
+        "ORIGINAL": "0cb9ef402e33c1041579fb67f8058e4eec095f2be13cb23a20667c8437b764f9",
+        "FEEDBURNER": "0cb9ef402e33c1041579fb67f8058e4eec095f2be13cb23a20667c8437b764f9"
+      },
+      "feed_comparison": "MATCH",
+      "canonical_endpoint": "ORIGINAL",
+      "event_type": "NEW",
+      "version": 1,
+      "first_seen_utc": "2027-01-02T00:35:35.807500+00:00",
+      "first_seen_local": "2027-01-01T19:35:35.807497-05:00",
+      "last_updated_utc": "2027-01-02T00:35:35.807500+00:00",
+      "last_updated_local": "2027-01-01T19:35:35.807497-05:00"
+    },
     {
       "title": "d0wnp0ur Exploit Kit Targets iOS 27 Safari Vulnerabilities to Hijack iPhone Login Sessions",
       "url": "https://gbhackers.com/d0wnp0ur-exploit-kit/",
